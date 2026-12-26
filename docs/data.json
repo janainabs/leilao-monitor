@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-26T02:02:55Z",
-  "last_scan": null,
+  "updated_at": "2026-12-26T02:37:57Z",
+  "last_scan": {
+    "id": 1,
+    "ran_at": "2026-12-26T02:02:55Z",
+    "collected_count": 9,
+    "new_count": 9,
+    "updated_count": 0,
+    "alerts_sent": 0,
+    "notes": "fipe_hits=7"
+  },
   "stats": {
     "lotes": {
       "total_lotes": 9,
@@ -15,7 +23,15 @@
       "avg_martelo_fipe_pct": null,
       "avg_total_fipe_pct": null
     },
-    "ultima_varredura": null
+    "ultima_varredura": {
+      "id": 1,
+      "ran_at": "2026-12-26T02:02:55Z",
+      "collected_count": 9,
+      "new_count": 9,
+      "updated_count": 0,
+      "alerts_sent": 0,
+      "notes": "fipe_hits=7"
+    }
   },
   "active_sources": [
     {
@@ -103,12 +119,12 @@
       "cambio_tier": "desconhecido",
       "score": 76,
       "veredicto": "ESTICAR SE IMPECAVEL",
-      "notified_at": null,
-      "notified_lance": null,
-      "last_seen_at": "2026-12-26T02:02:50Z",
+      "notified_at": "2026-12-26T02:37:57Z",
+      "notified_lance": 14000.0,
+      "last_seen_at": "2026-12-26T02:37:54Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:02:50Z",
-      "updated_at": "2026-12-26T02:02:50Z",
+      "updated_at": "2026-12-26T02:37:54Z",
       "red_flags": [
         "Acima do teto de R$ 20,000 (entra na margem esticada)"
       ],
@@ -160,10 +176,10 @@
       "veredicto": "DESCARTAR",
       "notified_at": null,
       "notified_lance": null,
-      "last_seen_at": "2026-12-26T02:02:51Z",
+      "last_seen_at": "2026-12-26T02:37:54Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:02:51Z",
-      "updated_at": "2026-12-26T02:02:51Z",
+      "updated_at": "2026-12-26T02:37:54Z",
       "red_flags": [
         "Média monta (consta sinistro no documento e maior risco estrutural)",
         "Prazo de documento longo (60 dias)"
@@ -216,10 +232,10 @@
       "veredicto": "DESCARTAR",
       "notified_at": null,
       "notified_lance": null,
-      "last_seen_at": "2026-12-26T02:02:51Z",
+      "last_seen_at": "2026-12-26T02:37:54Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:02:51Z",
-      "updated_at": "2026-12-26T02:02:51Z",
+      "updated_at": "2026-12-26T02:37:54Z",
       "red_flags": [
         "Média monta (consta sinistro no documento e maior risco estrutural)",
         "Prazo de documento longo (60 dias)"
@@ -272,10 +288,10 @@
       "veredicto": "DESCARTAR",
       "notified_at": null,
       "notified_lance": null,
-      "last_seen_at": "2026-12-26T02:02:49Z",
+      "last_seen_at": "2026-12-26T02:37:54Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:02:49Z",
-      "updated_at": "2026-12-26T02:02:49Z",
+      "updated_at": "2026-12-26T02:37:54Z",
       "red_flags": [
         "Acima do teto esticado (R$ 28,950 > R$ 22,000)"
       ],
@@ -327,10 +343,10 @@
       "veredicto": "DESCARTAR",
       "notified_at": null,
       "notified_lance": null,
-      "last_seen_at": "2026-12-26T02:02:50Z",
+      "last_seen_at": "2026-12-26T02:37:54Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:02:50Z",
-      "updated_at": "2026-12-26T02:02:50Z",
+      "updated_at": "2026-12-26T02:37:54Z",
       "red_flags": [
         "Acima do teto esticado (R$ 22,678 > R$ 22,000)"
       ],
@@ -382,10 +398,10 @@
       "veredicto": "DESCARTAR",
       "notified_at": null,
       "notified_lance": null,
-      "last_seen_at": "2026-12-26T02:02:52Z",
+      "last_seen_at": "2026-12-26T02:37:54Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:02:52Z",
-      "updated_at": "2026-12-26T02:02:52Z",
+      "updated_at": "2026-12-26T02:37:54Z",
       "red_flags": [
         "Enchente/incêndio ou dano grave (ex.: motor desmontado/peças faltando)",
         "Prazo de documento longo (60 dias)",
@@ -439,10 +455,10 @@
       "veredicto": "DESCARTAR",
       "notified_at": null,
       "notified_lance": null,
-      "last_seen_at": "2026-12-26T02:02:55Z",
+      "last_seen_at": "2026-12-26T02:37:54Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:02:55Z",
-      "updated_at": "2026-12-26T02:02:55Z",
+      "updated_at": "2026-12-26T02:37:54Z",
       "red_flags": [
         "Airbag estourado (custo alto de reparo e dano estrutural provável)",
         "Acima do teto esticado (R$ 25,850 > R$ 22,000)"
@@ -495,10 +511,10 @@
       "veredicto": "DESCARTAR",
       "notified_at": null,
       "notified_lance": null,
-      "last_seen_at": "2026-12-26T02:02:55Z",
+      "last_seen_at": "2026-12-26T02:37:54Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:02:55Z",
-      "updated_at": "2026-12-26T02:02:55Z",
+      "updated_at": "2026-12-26T02:37:54Z",
       "red_flags": [
         "Airbag estourado (custo alto de reparo e dano estrutural provável)",
         "Média monta (consta sinistro no documento e maior risco estrutural)",
@@ -552,10 +568,10 @@
       "veredicto": "DESCARTAR",
       "notified_at": null,
       "notified_lance": null,
-      "last_seen_at": "2026-12-26T02:02:54Z",
+      "last_seen_at": "2026-12-26T02:37:54Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:02:54Z",
-      "updated_at": "2026-12-26T02:02:54Z",
+      "updated_at": "2026-12-26T02:37:54Z",
       "red_flags": [
         "Enchente/incêndio ou dano grave (ex.: motor desmontado/peças faltando)",
         "Média monta (consta sinistro no documento e maior risco estrutural)",
