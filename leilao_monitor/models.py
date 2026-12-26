@@ -35,8 +35,8 @@ class LotInput:
     data_leilao: str = ""
     km: int | None = None
     cambio_desc: str = ""
-    origem: str = "financeira"  # financeira | frota | detran_conservado | seguradora
-    monta: str = "sem_sinistro"  # sem_sinistro | pequena_monta | media_monta | grande_monta
+    origem: str = "financeira"
+    monta: str = "sem_sinistro"
     taxa_adm: float | None = None
     comissao_pct: float = 0.05
     frete: float | None = None
@@ -50,7 +50,7 @@ class LotInput:
     chassi_remarcado: bool = False
     airbag_estourado: bool = False
     observacoes: str = ""
-    status: str = "monitorando"  # monitorando | visitar | descartado | arrematado
+    status: str = "monitorando"
 
 
 @dataclass
@@ -67,11 +67,15 @@ class EvaluationResult:
     margem_lance_ate_teto: float
     desconto_fipe_pct: float
     desconto_minimo_recomendado_pct: float
-    cambio_tier: str  # verde | amarelo | vermelho | desconhecido
+    fipe_ajustada: float
+    margem_revenda: float
+    proximidade_tier: str  # perto | medio | interior
+    cambio_tier: str       # verde | amarelo | vermelho | desconhecido
+    cambio_confirmado: str # confirmado | verificar | automatizado_risco
     cambio_motivo: str
     distancia_km: float
     score: int
-    veredicto: str  # VISITAR / CANDIDATO | ESTICAR SE IMPECAVEL | CAUTELA | DESCARTAR
+    veredicto: str         # VISITAR / CANDIDATO | ESTICAR SE IMPECAVEL | CAUTELA | DESCARTAR
     red_flags: list[str] = field(default_factory=list)
     bonus_notes: list[str] = field(default_factory=list)
 

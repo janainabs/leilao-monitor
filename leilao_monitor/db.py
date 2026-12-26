@@ -40,6 +40,7 @@ class AuctionDB:
                     patio_id TEXT NOT NULL,
                     city TEXT,
                     distancia_km REAL,
+                    proximidade_tier TEXT,
                     url TEXT,
                     thumbnail_url TEXT,
                     data_leilao TEXT,
@@ -49,11 +50,17 @@ class AuctionDB:
                     ano_mod INTEGER NOT NULL,
                     km INTEGER,
                     cambio_desc TEXT,
+                    cambio_confirmado TEXT,
                     origem TEXT NOT NULL,
                     monta TEXT NOT NULL,
                     fipe REAL NOT NULL,
+                    fipe_ajustada REAL DEFAULT 0,
+                    margem_revenda REAL DEFAULT 0,
                     fipe_matched_name TEXT,
                     lance_atual REAL NOT NULL,
+                    bid_trend TEXT DEFAULT 'novo',
+                    bids_count INTEGER DEFAULT 0,
+                    views_count INTEGER DEFAULT 0,
                     taxa_adm REAL,
                     comissao_pct REAL DEFAULT 0.05,
                     frete REAL,
@@ -79,10 +86,19 @@ class AuctionDB:
                     bonus_notes_json TEXT,
                     notified_at TEXT,
                     notified_lance REAL,
+                    close_alerted_at TEXT,
                     last_seen_at TEXT,
                     is_demo INTEGER DEFAULT 0,
                     created_at TEXT NOT NULL,
                     updated_at TEXT NOT NULL
+                );
+
+                CREATE TABLE IF NOT EXISTS bid_history (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    lot_id INTEGER NOT NULL,
+                    lance REAL NOT NULL,
+                    recorded_at TEXT NOT NULL,
+                    FOREIGN KEY (lot_id) REFERENCES lots (id)
                 );
 
                 CREATE TABLE IF NOT EXISTS hammer_history (
@@ -114,19 +130,31 @@ class AuctionDB:
                     alerts_sent INTEGER DEFAULT 0,
                     notes TEXT
                 );
+
+                CREATE TABLE IF NOT EXISTS app_meta (
+                    key TEXT PRIMARY KEY,
+                    value TEXT
+                );
                 """
             )
-            # Safe migrations for pre-existing v1 databases
             existing_cols = {r["name"] for r in conn.execute("PRAGMA table_info(lots)").fetchall()}
             migrations = [
                 ("external_id", "TEXT"),
                 ("source", "TEXT DEFAULT 'manual'"),
                 ("city", "TEXT"),
                 ("distancia_km", "REAL"),
+                ("proximidade_tier", "TEXT"),
                 ("thumbnail_url", "TEXT"),
+                ("fipe_ajustada", "REAL DEFAULT 0"),
+                ("margem_revenda", "REAL DEFAULT 0"),
                 ("fipe_matched_name", "TEXT"),
+                ("cambio_confirmado", "TEXT"),
+                ("bid_trend", "TEXT DEFAULT 'novo'"),
+                ("bids_count", "INTEGER DEFAULT 0"),
+                ("views_count", "INTEGER DEFAULT 0"),
                 ("notified_at", "TEXT"),
                 ("notified_lance", "REAL"),
+                ("close_alerted_at", "TEXT"),
                 ("last_seen_at", "TEXT"),
                 ("is_demo", "INTEGER DEFAULT 0"),
             ]
@@ -134,6 +162,15 @@ class AuctionDB:
                 if col not in existing_cols:
                     conn.execute(f"ALTER TABLE lots ADD COLUMN {col} {col_type}")
             conn.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_lots_external_id ON lots(external_id) WHERE external_id IS NOT NULL")
+
+    def get_meta(self, key: str, default: str = "") -> str:
+        with self._connect() as conn:
+            row = conn.execute("SELECT value FROM app_meta WHERE key = ?", (key,)).fetchone()
+        return str(row["value"]) if row else default
+
+    def set_meta(self, key: str, value: str) -> None:
+        with self._connect() as conn:
+            conn.execute("INSERT OR REPLACE INTO app_meta (key, value) VALUES (?, ?)", (key, value))
 
     def add_lot(
         self,
@@ -147,6 +184,8 @@ class AuctionDB:
         distancia_km_override: float | None = None,
         thumbnail_url: str = "",
         fipe_matched_name: str = "",
+        bids_count: int = 0,
+        views_count: int = 0,
         is_demo: bool = False,
     ) -> tuple[int, EvaluationResult]:
         yards = load_yards()
@@ -165,10 +204,11 @@ class AuctionDB:
             cur = conn.execute(
                 """
                 INSERT INTO lots (
-                    external_id, source, titulo, leiloeiro, patio_id, city, distancia_km,
+                    external_id, source, titulo, leiloeiro, patio_id, city, distancia_km, proximidade_tier,
                     url, thumbnail_url, data_leilao,
-                    marca, modelo, versao, ano_mod, km, cambio_desc,
-                    origem, monta, fipe, fipe_matched_name, lance_atual,
+                    marca, modelo, versao, ano_mod, km, cambio_desc, cambio_confirmado,
+                    origem, monta, fipe, fipe_ajustada, margem_revenda, fipe_matched_name,
+                    lance_atual, bid_trend, bids_count, views_count,
                     taxa_adm, comissao_pct, frete, doc_debitos, reserva_revisao, prazo_doc_dias,
                     tem_chave, liga_anda, tem_camera_re, enchente, chassi_remarcado, airbag_estourado,
                     observacoes, status,
@@ -176,10 +216,11 @@ class AuctionDB:
                     desconto_fipe_pct, cambio_tier, score, veredicto,
                     red_flags_json, bonus_notes_json, last_seen_at, is_demo, created_at, updated_at
                 ) VALUES (
-                    ?, ?, ?, ?, ?, ?, ?,
+                    ?, ?, ?, ?, ?, ?, ?, ?,
                     ?, ?, ?,
+                    ?, ?, ?, ?, ?, ?, ?,
                     ?, ?, ?, ?, ?, ?,
-                    ?, ?, ?, ?, ?,
+                    ?, ?, ?, ?,
                     ?, ?, ?, ?, ?, ?,
                     ?, ?, ?, ?, ?, ?,
                     ?, ?,
@@ -189,10 +230,11 @@ class AuctionDB:
                 )
                 """,
                 (
-                    external_id, source, lot.titulo, lot.leiloeiro, lot.patio_id, city, ev.distancia_km,
+                    external_id, source, lot.titulo, lot.leiloeiro, lot.patio_id, city, ev.distancia_km, ev.proximidade_tier,
                     lot.url, thumbnail_url, lot.data_leilao,
-                    lot.marca, lot.modelo, lot.versao, lot.ano_mod, lot.km, lot.cambio_desc,
-                    lot.origem, lot.monta, lot.fipe, fipe_matched_name, lot.lance_atual,
+                    lot.marca, lot.modelo, lot.versao, lot.ano_mod, lot.km, lot.cambio_desc, ev.cambio_confirmado,
+                    lot.origem, lot.monta, lot.fipe, ev.fipe_ajustada, ev.margem_revenda, fipe_matched_name,
+                    lot.lance_atual, "novo", bids_count, views_count,
                     ev.custo_taxa_adm, lot.comissao_pct, ev.custo_frete, lot.doc_debitos, lot.reserva_revisao, lot.prazo_doc_dias,
                     int(lot.tem_chave), int(lot.liga_anda), int(lot.tem_camera_re), int(lot.enchente),
                     int(lot.chassi_remarcado), int(lot.airbag_estourado),
@@ -204,7 +246,9 @@ class AuctionDB:
                     now, int(is_demo), now, now,
                 ),
             )
-            return int(cur.lastrowid), ev
+            lot_id = int(cur.lastrowid)
+            conn.execute("INSERT INTO bid_history (lot_id, lance, recorded_at) VALUES (?, ?, ?)", (lot_id, lot.lance_atual, now))
+            return lot_id, ev
 
     def upsert_scraped_lot(
         self,
@@ -217,10 +261,11 @@ class AuctionDB:
         fipe_matched_name: str,
         teto_padrao: float = 20000.0,
         teto_esticado: float = 22000.0,
+        bids_count: int = 0,
+        views_count: int = 0,
     ) -> tuple[int, EvaluationResult, str]:
-        """Insere novo lote ou atualiza lance/score de existente. Retorna (id, eval, change_type)."""
         with self._connect() as conn:
-            row = conn.execute("SELECT id, lance_atual, fipe FROM lots WHERE external_id = ?", (external_id,)).fetchone()
+            row = conn.execute("SELECT id, lance_atual, fipe, bid_trend FROM lots WHERE external_id = ?", (external_id,)).fetchone()
 
         if row is None:
             lot_id, ev = self.add_lot(
@@ -233,13 +278,15 @@ class AuctionDB:
                 distancia_km_override=distancia_km,
                 thumbnail_url=thumbnail_url,
                 fipe_matched_name=fipe_matched_name,
+                bids_count=bids_count,
+                views_count=views_count,
                 is_demo=False,
             )
             return lot_id, ev, "new"
 
+        lot_id = int(row["id"])
         old_lance = float(row["lance_atual"])
         old_fipe = float(row["fipe"] or 0)
-        # Preserve previous manual/cached FIPE if current pass didn't resolve
         effective_fipe = lot.fipe if lot.fipe > 0 else old_fipe
         lot_eff = LotInput(**{**lot.__dict__, "fipe": effective_fipe})
 
@@ -255,14 +302,26 @@ class AuctionDB:
         )
         now = _now_iso()
 
+        if lot.lance_atual < old_lance - 50:
+            change, trend = "price_drop", "caiu"
+        elif lot.lance_atual > old_lance + 50:
+            change, trend = "price_rise", "subindo"
+        else:
+            change, trend = "unchanged", "estavel"
+
         with self._connect() as conn:
+            if change in {"price_drop", "price_rise"}:
+                conn.execute("INSERT INTO bid_history (lot_id, lance, recorded_at) VALUES (?, ?, ?)", (lot_id, lot.lance_atual, now))
             conn.execute(
                 """
                 UPDATE lots SET
-                    titulo=?, leiloeiro=?, patio_id=?, city=?, distancia_km=?,
-                    url=?, thumbnail_url=?, data_leilao=?,
-                    fipe=?, fipe_matched_name=COALESCE(NULLIF(?, ''), fipe_matched_name),
-                    lance_atual=?, taxa_adm=?, comissao_pct=?, frete=?, doc_debitos=?,
+                    titulo=?, leiloeiro=?, patio_id=?, city=?, distancia_km=?, proximidade_tier=?,
+                    url=?, thumbnail_url=?, data_leilao=COALESCE(NULLIF(?, ''), data_leilao),
+                    cambio_desc=?, cambio_confirmado=?,
+                    fipe=?, fipe_ajustada=?, margem_revenda=?,
+                    fipe_matched_name=COALESCE(NULLIF(?, ''), fipe_matched_name),
+                    lance_atual=?, bid_trend=?, bids_count=?, views_count=?,
+                    taxa_adm=?, comissao_pct=?, frete=?, doc_debitos=?, prazo_doc_dias=?,
                     tem_chave=?, liga_anda=?, tem_camera_re=?, enchente=?, chassi_remarcado=?, airbag_estourado=?,
                     observacoes=?, custo_total_atual=?, lance_max_teto=?, lance_max_esticado=?,
                     desconto_fipe_pct=?, cambio_tier=?, score=?, veredicto=?,
@@ -270,27 +329,31 @@ class AuctionDB:
                 WHERE id=?
                 """,
                 (
-                    lot_eff.titulo, lot_eff.leiloeiro, lot_eff.patio_id, city, ev.distancia_km,
+                    lot_eff.titulo, lot_eff.leiloeiro, lot_eff.patio_id, city, ev.distancia_km, ev.proximidade_tier,
                     lot_eff.url, thumbnail_url, lot_eff.data_leilao,
-                    lot_eff.fipe, fipe_matched_name,
-                    lot_eff.lance_atual, ev.custo_taxa_adm, lot_eff.comissao_pct, ev.custo_frete, lot_eff.doc_debitos,
+                    lot_eff.cambio_desc, ev.cambio_confirmado,
+                    lot_eff.fipe, ev.fipe_ajustada, ev.margem_revenda,
+                    fipe_matched_name,
+                    lot_eff.lance_atual, trend, bids_count, views_count,
+                    ev.custo_taxa_adm, lot_eff.comissao_pct, ev.custo_frete, lot_eff.doc_debitos, lot_eff.prazo_doc_dias,
                     int(lot_eff.tem_chave), int(lot_eff.liga_anda), int(lot_eff.tem_camera_re),
                     int(lot_eff.enchente), int(lot_eff.chassi_remarcado), int(lot_eff.airbag_estourado),
                     lot_eff.observacoes, ev.custo_total_atual, ev.lance_max_teto, ev.lance_max_esticado,
                     ev.desconto_fipe_pct, ev.cambio_tier, ev.score, ev.veredicto,
                     json.dumps(ev.red_flags, ensure_ascii=False),
                     json.dumps(ev.bonus_notes, ensure_ascii=False),
-                    now, now, int(row["id"]),
+                    now, now, lot_id,
                 ),
             )
+        return lot_id, ev, change
 
-        if lot.lance_atual < old_lance - 50:
-            change = "price_drop"
-        elif lot.lance_atual > old_lance + 50:
-            change = "price_rise"
-        else:
-            change = "unchanged"
-        return int(row["id"]), ev, change
+    def get_bid_history_map(self) -> dict[int, list[dict[str, Any]]]:
+        with self._connect() as conn:
+            rows = conn.execute("SELECT lot_id, lance, recorded_at FROM bid_history ORDER BY id ASC").fetchall()
+        out: dict[int, list[dict[str, Any]]] = {}
+        for r in rows:
+            out.setdefault(int(r["lot_id"]), []).append({"lance": float(r["lance"]), "at": r["recorded_at"]})
+        return out
 
     def prune_demo_lots(self) -> int:
         with self._connect() as conn:
@@ -306,18 +369,38 @@ class AuctionDB:
               AND score >= ?
               AND is_demo = 0
               AND (notified_at IS NULL OR lance_atual < COALESCE(notified_lance, 9999999) - 200)
-            ORDER BY score DESC, custo_total_atual ASC
+            ORDER BY score DESC, distancia_km ASC, custo_total_atual ASC
         """
         with self._connect() as conn:
             rows = conn.execute(query, (*allowed, min_score)).fetchall()
         return self._decode_rows(rows)
 
+    def get_closing_soon(self, hours_ahead: int = 48) -> list[dict[str, Any]]:
+        today = datetime.now(timezone.utc).date()
+        candidates = self.list_lots(only_valid=True)
+        out: list[dict[str, Any]] = []
+        for lot in candidates:
+            if lot.get("close_alerted_at"):
+                continue
+            ds = str(lot.get("data_leilao") or "")[:10]
+            if not ds:
+                continue
+            try:
+                d = datetime.strptime(ds, "%Y-%m-%d").date()
+                delta_days = (d - today).days
+                if 0 <= delta_days <= max(1, hours_ahead // 24):
+                    out.append(lot)
+            except ValueError:
+                continue
+        return out
+
+    def mark_close_alerted(self, lot_id: int) -> None:
+        with self._connect() as conn:
+            conn.execute("UPDATE lots SET close_alerted_at = ? WHERE id = ?", (_now_iso(), lot_id))
+
     def mark_notified(self, lot_id: int, lance: float) -> None:
         with self._connect() as conn:
-            conn.execute(
-                "UPDATE lots SET notified_at = ?, notified_lance = ? WHERE id = ?",
-                (_now_iso(), lance, lot_id),
-            )
+            conn.execute("UPDATE lots SET notified_at = ?, notified_lance = ? WHERE id = ?", (_now_iso(), lance, lot_id))
 
     def log_scan_run(self, collected: int, new_count: int, updated_count: int, alerts_sent: int, notes: str = "") -> None:
         with self._connect() as conn:
@@ -343,7 +426,7 @@ class AuctionDB:
         if max_total is not None:
             query += " AND custo_total_atual <= ?"
             params.append(max_total)
-        query += " ORDER BY score DESC, custo_total_atual ASC"
+        query += " ORDER BY score DESC, distancia_km ASC, custo_total_atual ASC"
         with self._connect() as conn:
             rows = conn.execute(query, params).fetchall()
         return self._decode_rows(rows)
@@ -433,6 +516,7 @@ class AuctionDB:
                     SUM(CASE WHEN veredicto = 'ESTICAR SE IMPECAVEL' THEN 1 ELSE 0 END) AS esticar,
                     SUM(CASE WHEN veredicto = 'CAUTELA' THEN 1 ELSE 0 END) AS cautela,
                     SUM(CASE WHEN veredicto = 'DESCARTAR' THEN 1 ELSE 0 END) AS descartar,
+                    SUM(CASE WHEN proximidade_tier = 'perto' AND veredicto != 'DESCARTAR' THEN 1 ELSE 0 END) AS perto_validos,
                     ROUND(AVG(score), 1) AS score_medio
                 FROM lots
                 """

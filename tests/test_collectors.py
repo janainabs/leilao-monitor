@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from leilao_monitor.collectors.base import detect_automatic
+from leilao_monitor.collectors.base import detect_automatic, has_airbag_damage
 from leilao_monitor.collectors.freitas import _parse_brand_model, _parse_year
 from leilao_monitor.db import AuctionDB
 from leilao_monitor.geo import estimate_distance_from_guaianases, estimate_towing_cost
@@ -15,6 +15,11 @@ class TestCollectorsAndGeo(unittest.TestCase):
         self.assertEqual(detect_automatic("FIAT PUNTO 1.6 DUALOGIC"), (True, "automatizado_risco"))
         self.assertEqual(detect_automatic("VW GOL 1.0 MANUAL"), (False, "manual"))
         self.assertEqual(detect_automatic("HONDA/FIT LX FLEX, 10/11")[0], True)
+        self.assertEqual(detect_automatic("Ford Fiesta Sedan Flex - 2008"), (False, "indefinido"))
+        self.assertEqual(detect_automatic("CHEVROLET CELTA 2P SPIRIT, 2007/2008"), (False, "indefinido"))
+        self.assertEqual(detect_automatic("Peugeot 2008 Allure AT 2017"), (True, "automatico"))
+        self.assertFalse(has_airbag_damage("podendo apresentar avarias decorrentes de sinistro, airbags acionados ou ausentes, falhas eletricas."))
+        self.assertTrue(has_airbag_damage("SISTEMA DE AIR BAGS AVARIADO / PARA BRISA DANIFICADO"))
 
     def test_freitas_parsers(self):
         self.assertEqual(_parse_brand_model("JEEP/RENEGADE LNGTD AT, 15/16"), ("Jeep", "Renegade", "LNGTD AT"))

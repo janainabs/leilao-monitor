@@ -7,6 +7,8 @@
     "powershift",
     "power shift",
     "freechoice",
+    "easy r",
+    "easy-r",
     "smart drive"
   ],
   "caution_keywords": [
@@ -16,9 +18,12 @@
     "tipronic al4",
     "c4 pallas",
     "c4 hatch",
+    "c4 lounge",
     "megane",
     "307",
     "207",
+    "308",
+    "408",
     "peugeot",
     "citroen",
     "citroën",
@@ -29,29 +34,55 @@
     "idea",
     "stilo",
     "agile",
-    "meriva"
+    "meriva",
+    "freelander",
+    "captiva"
   ],
   "reliable_models": [
     {
       "modelo": "Honda Fit",
-      "anos_tipicos": "2004–2010",
+      "anos_tipicos": "2004–2013",
       "cambio": "CVT / AT 5m",
       "tier": "verde",
-      "keywords": ["fit", "honda fit"],
+      "keywords": ["fit"],
       "nota": "Muito confiável se o fluido CVT/AT foi trocado. Alta liquidez e ótimo consumo."
     },
     {
+      "modelo": "Honda City",
+      "anos_tipicos": "2009–2016",
+      "cambio": "AT 5m / CVT",
+      "tier": "verde",
+      "keywords": ["city"],
+      "nota": "Mesma mecânica confiável do Fit; ótimo sedã econômico."
+    },
+    {
+      "modelo": "Honda CR-V",
+      "anos_tipicos": "2007–2012",
+      "cambio": "AT 5m",
+      "tier": "amarelo",
+      "keywords": ["cr-v", "crv"],
+      "nota": "Câmbio muito robusto, mas consumo e manutenção de SUV pesam."
+    },
+    {
       "modelo": "Toyota Corolla",
-      "anos_tipicos": "2003–2008",
+      "anos_tipicos": "2003–2010",
       "cambio": "AT 4m",
       "tier": "verde",
       "keywords": ["corolla"],
-      "nota": "Mecânica extremamente robusta. Raramente cai dentro de R$ 20k all-in em ótimo estado, mas quando aparece compensa."
+      "nota": "Mecânica extremamente robusta e ótima liquidez."
+    },
+    {
+      "modelo": "Toyota Etios / Yaris",
+      "anos_tipicos": "2016–2020",
+      "cambio": "AT 4m / CVT",
+      "tier": "verde",
+      "keywords": ["etios", "yaris"],
+      "nota": "Conjunto muito confiável e barato de manter."
     },
     {
       "modelo": "Honda Civic",
-      "anos_tipicos": "2001–2006",
-      "cambio": "AT 4m",
+      "anos_tipicos": "2001–2011",
+      "cambio": "AT 4m / 5m",
       "tier": "verde",
       "keywords": ["civic"],
       "nota": "Robusto; conferir suspensão traseira, vazamentos e fluido do câmbio."
@@ -62,15 +93,23 @@
       "cambio": "AT 4m",
       "tier": "verde",
       "keywords": ["tiida"],
-      "nota": "Excelente custo-benefício em leilão; câmbio convencional robusto e bem menos visado."
+      "nota": "Excelente custo-benefício em leilão; câmbio convencional robusto."
+    },
+    {
+      "modelo": "Nissan Livina",
+      "anos_tipicos": "2009–2014",
+      "cambio": "AT 4m",
+      "tier": "verde",
+      "keywords": ["livina"],
+      "nota": "Mesma mecânica confiável Nissan; ótimo espaço e pouco visado (bom desconto)."
     },
     {
       "modelo": "Nissan Sentra",
-      "anos_tipicos": "2007–2013",
+      "anos_tipicos": "2007–2017",
       "cambio": "CVT",
       "tier": "verde",
       "keywords": ["sentra"],
-      "nota": "Confortável; checar histórico de óleo CVT e eventual superaquecimento."
+      "nota": "Confortável; checar histórico de óleo CVT e arrefecimento."
     },
     {
       "modelo": "Kia Picanto",
@@ -82,19 +121,43 @@
     },
     {
       "modelo": "Kia Cerato / Soul",
-      "anos_tipicos": "2009–2012",
+      "anos_tipicos": "2009–2013",
       "cambio": "AT 4m / 6m",
       "tier": "verde",
       "keywords": ["cerato", "soul"],
-      "nota": "Câmbio convencional confiável; conferir disponibilidade de acabamento/funilaria."
+      "nota": "Câmbio convencional confiável; conferir acabamento/funilaria."
     },
     {
-      "modelo": "Chevrolet Astra / Vectra",
+      "modelo": "Hyundai HB20 / HB20S",
+      "anos_tipicos": "2013–2021",
+      "cambio": "AT 4m / 6m",
+      "tier": "verde",
+      "keywords": ["hb20"],
+      "nota": "Automático convencional robusto e ótimo mercado de revenda."
+    },
+    {
+      "modelo": "Hyundai Tucson",
+      "anos_tipicos": "2008–2015",
+      "cambio": "AT 4m",
+      "tier": "amarelo",
+      "keywords": ["tucson"],
+      "nota": "Mecânica resistente, mas consumo alto em uso urbano."
+    },
+    {
+      "modelo": "Ford EcoSport",
+      "anos_tipicos": "2007–2012",
+      "cambio": "AT 4m (verificar — antes de 2013!)",
+      "tier": "amarelo",
+      "keywords": ["ecosport"],
+      "nota": "Até 2012 o AT 4m é convencional (ok). A partir de 2013 virou Powershift (EVITAR!). Confirme no anúncio."
+    },
+    {
+      "modelo": "Chevrolet Astra / Vectra / Zafira",
       "anos_tipicos": "2005–2011",
       "cambio": "AT 4m (Aisin)",
       "tier": "amarelo",
       "keywords": ["astra", "vectra", "zafira"],
-      "nota": "Câmbio confiável, mas consumo alto — reserve folga para combustível e arrefecimento."
+      "nota": "Câmbio confiável, mas consumo alto."
     },
     {
       "modelo": "Hyundai i30",
@@ -102,7 +165,7 @@
       "cambio": "AT 4m",
       "tier": "amarelo",
       "keywords": ["i30"],
-      "nota": "Bom câmbio, mas seguro/suspensão/consumo pesam no orçamento de R$ 20k."
+      "nota": "Bom câmbio, mas seguro/suspensão/consumo pesam no orçamento."
     }
   ],
   "fipe_discount_thresholds": {
@@ -111,5 +174,14 @@
     "detran_conservado": 0.32,
     "pequena_monta": 0.35,
     "media_monta": 0.45
+  },
+  "resale_retention_factors": {
+    "financeira_sem_sinistro": 0.88,
+    "frota_sem_sinistro": 0.82,
+    "detran_conservado_sem_sinistro": 0.78,
+    "seguradora_sem_sinistro": 0.82,
+    "pequena_monta": 0.78,
+    "media_monta": 0.65,
+    "grande_monta": 0.35
   }
 }

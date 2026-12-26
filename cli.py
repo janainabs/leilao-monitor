@@ -49,6 +49,7 @@ def cmd_scan(args: argparse.Namespace) -> None:
         min_alert_score=args.min_score,
         prune_demo=not args.keep_demo,
         build_site=not args.no_site,
+        force_digest=args.digest,
     )
     print("\nResumo da varredura:", json.dumps(res, ensure_ascii=False))
 
@@ -188,10 +189,11 @@ def build_parser() -> argparse.ArgumentParser:
     pscan = sub.add_parser("scan", help="Executa busca automática ao vivo + FIPE + alertas Telegram + PWA")
     pscan.add_argument("--teto", type=float, default=DEFAULT_TETO_PADRAO)
     pscan.add_argument("--esticado", type=float, default=DEFAULT_TETO_ESTICADO)
-    pscan.add_argument("--max-dist", type=float, default=95.0, help="Raio máximo em km de Guaianases")
+    pscan.add_argument("--max-dist", type=float, default=180.0, help="Raio máximo em km de Guaianases")
     pscan.add_argument("--max-alerts", type=int, default=8)
     pscan.add_argument("--min-score", type=int, default=58)
     pscan.add_argument("--dry-run", action="store_true", help="Mostra prévia dos alertas sem enviar ao Telegram")
+    pscan.add_argument("--digest", action="store_true", help="Força envio do resumo diário")
     pscan.add_argument("--no-telegram", action="store_true")
     pscan.add_argument("--no-site", action="store_true")
     pscan.add_argument("--keep-demo", action="store_true")

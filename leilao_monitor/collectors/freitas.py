@@ -5,7 +5,15 @@ import re
 from typing import Callable
 
 from ..geo import estimate_distance_from_guaianases, estimate_towing_cost
-from .base import RawScrapedLot, detect_automatic, parse_brl, polite_get, strip_accents
+from .base import (
+    RawScrapedLot,
+    detect_automatic,
+    has_airbag_damage,
+    has_severe_damage,
+    parse_brl,
+    polite_get,
+    strip_accents,
+)
 
 BASE_URL = "https://www.freitasleiloeiro.com.br"
 
@@ -127,12 +135,8 @@ def fetch_detail_info(url: str) -> dict:
     elif "pequena monta" in low:
         monta_override = "pequena_monta"
 
-    has_airbag_issue = ("airbag" in obs_low or "air bag" in obs_low) and any(
-        k in obs_low for k in ["estourado", "acionado", "deflagrado", "danificado", "avariado"]
-    )
-    has_fire_or_severe = any(
-        k in obs_low for k in ["incendio", "queimado", "fogo", "motor desmontado", "faltando pecas"]
-    )
+    has_airbag_issue = has_airbag_damage(obs_low)
+    has_fire_or_severe = has_severe_damage(obs_low)
     prazo_doc_dias = 30
     m_prazo = re.search(r"prazo\s+p/\s*entrega\s+da\s+documentacao\s+sera\s+de\s+(\d+)\s+dias", obs_low)
     if m_prazo:
@@ -145,7 +149,7 @@ def fetch_detail_info(url: str) -> dict:
         "obs_resumo": obs_clean,
         "doc_debitos": doc_debitos,
         "prazo_doc_dias": prazo_doc_dias,
-        "enchente": any(k in obs_low for k in ["enchente", "alagamento", "alagado", "inundacao"]) or has_fire_or_severe,
+        "enchente": has_fire_or_severe,
         "chassi_remarcado": "chassi remarcado" in obs_low or "remarcacao de chassi" in obs_low,
         "airbag_estourado": has_airbag_issue,
         "tem_chave": "sem chave" not in obs_low,

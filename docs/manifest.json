@@ -1,10 +1,24 @@
 {
   "name": "Monitor de Leilão SP — Guaianases",
   "short_name": "Leilão SP",
-  "description": "Monitor automático de carros automáticos de leilão em SP (teto R$ 20k–22k).",
+  "description": "Radar automático de carros automáticos de leilão em SP (teto R$ 20k–22k).",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0b1120",
   "theme_color": "#16a34a",
-  "lang": "pt-BR"
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }

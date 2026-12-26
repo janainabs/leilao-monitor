@@ -54,6 +54,17 @@ def get_recommended_discount_pct(origem: str, monta: str, rules: dict[str, Any])
     return float(thresholds.get(origem, 0.30)) * 100.0
 
 
+def get_resale_retention(origem: str, monta: str, rules: dict[str, Any]) -> float:
+    factors = rules.get("resale_retention_factors", {})
+    if monta == "grande_monta":
+        return float(factors.get("grande_monta", 0.35))
+    if monta == "media_monta":
+        return float(factors.get("media_monta", 0.65))
+    if monta == "pequena_monta":
+        return float(factors.get("pequena_monta", 0.78))
+    return float(factors.get(f"{origem}_sem_sinistro", 0.84))
+
+
 def evaluate_lot(
     lot: LotInput,
     yards: dict[str, YardConfig] | None = None,
@@ -71,6 +82,13 @@ def evaluate_lot(
     frete = lot.frete if lot.frete is not None else (yard.frete_estimado if yard else 550.0)
     comissao_pct = lot.comissao_pct if lot.comissao_pct is not None else (yard.comissao_pct if yard else 0.05)
 
+    if distancia_km <= 45:
+        proximidade_tier = "perto"
+    elif distancia_km <= 95:
+        proximidade_tier = "medio"
+    else:
+        proximidade_tier = "interior"
+
     custo_comissao = round(lot.lance_atual * comissao_pct, 2)
     custo_fixo_extra = round(taxa_adm + frete + lot.doc_debitos + lot.reserva_revisao, 2)
     custo_total_atual = round(lot.lance_atual + custo_comissao + custo_fixo_extra, 2)
@@ -81,18 +99,28 @@ def evaluate_lot(
 
     if lot.fipe > 0:
         desconto_fipe_pct = round(((lot.fipe - custo_total_atual) / lot.fipe) * 100.0, 1)
+        fipe_ajustada = round(lot.fipe * get_resale_retention(lot.origem, lot.monta, rules), 2)
+        margem_revenda = round(fipe_ajustada - custo_total_atual, 2)
     else:
         desconto_fipe_pct = 0.0
+        fipe_ajustada = 0.0
+        margem_revenda = 0.0
 
     desconto_min_pct = round(get_recommended_discount_pct(lot.origem, lot.monta, rules), 1)
     cambio_tier, cambio_motivo = classify_transmission(
         lot.marca, lot.modelo, lot.versao, lot.cambio_desc, rules
     )
 
+    if lot.cambio_desc == "automatizado_risco" or cambio_tier == "vermelho":
+        cambio_confirmado = "automatizado_risco"
+    elif lot.cambio_desc == "possivel_automatico":
+        cambio_confirmado = "verificar"
+    else:
+        cambio_confirmado = "confirmado"
+
     red_flags: list[str] = []
     bonus_notes: list[str] = []
 
-    # Hard risk checks
     hard_reject = False
     if lot.enchente:
         red_flags.append("Enchente/incêndio ou dano grave (ex.: motor desmontado/peças faltando)")
@@ -114,21 +142,23 @@ def evaluate_lot(
     elif cambio_tier == "amarelo":
         red_flags.append("Câmbio/modelo de atenção — orçamento de manutenção pode subir")
 
+    if cambio_confirmado == "verificar":
+        red_flags.append("Confirmar no anúncio se este exemplar é realmente automático (modelo existe manual e AT)")
+
     if not lot.tem_chave:
         red_flags.append("Sem chave (custo extra de chaveiro + risco de não conseguir testar)")
     if not lot.liga_anda:
         red_flags.append("Não liga/não anda (risco elevado em motor/câmbio automático)")
-    if lot.prazo_doc_dias > 45:
+    if lot.prazo_doc_dias > 35:
         red_flags.append(f"Prazo de documento longo ({lot.prazo_doc_dias} dias)")
+    if proximidade_tier == "interior":
+        red_flags.append(f"Interior SP ({distancia_km:.0f} km de Guaianases) — avaliar frete e visita")
     if custo_total_atual > teto_esticado:
         red_flags.append(f"Acima do teto esticado (R$ {custo_total_atual:,.0f} > R$ {teto_esticado:,.0f})")
     elif custo_total_atual > teto_padrao:
         red_flags.append(f"Acima do teto de R$ {teto_padrao:,.0f} (entra na margem esticada)")
 
-    # Score (0-100)
     score = 0.0
-
-    # 1. Desconto líquido vs FIPE (35 pts)
     if lot.fipe > 0:
         ratio = desconto_fipe_pct / max(desconto_min_pct, 1.0)
         if ratio >= 1.35:
@@ -143,7 +173,6 @@ def evaluate_lot(
         red_flags.append("FIPE não casada automaticamente — conferir valor de mercado manualmente")
         score += 10
 
-    # 2. Origem & Monta (25 pts)
     if lot.monta == "sem_sinistro":
         if lot.origem == "financeira":
             score += 25
@@ -158,48 +187,43 @@ def evaluate_lot(
     elif lot.monta == "media_monta":
         score += 5
 
-    # 3. Confiabilidade de câmbio (20 pts)
     if cambio_tier == "verde":
-        score += 20
+        score += 20 if cambio_confirmado == "confirmado" else 17
     elif cambio_tier == "desconhecido":
         score += 10
     elif cambio_tier == "amarelo":
         score += 6
 
-    # 4. Estado operacional informado (10 pts)
     if lot.tem_chave:
         score += 4
     if lot.liga_anda:
         score += 6
 
-    # 5. Proximidade de Guaianases (10 pts)
     if distancia_km <= 20:
         score += 10
-    elif distancia_km <= 32:
+    elif distancia_km <= 35:
         score += 8
     elif distancia_km <= 50:
-        score += 5
-    elif distancia_km <= 90:
-        score += 2
+        score += 6
+    elif distancia_km <= 95:
+        score += 3
 
-    # Bônus câmera de ré / multimídia (+5, capped at 100)
     if lot.tem_camera_re:
         score += 5
         bonus_notes.append("Já possui câmera de ré / multimídia (+5 pts; economia ~R$ 350–600)")
+    if lot.fipe > 0 and margem_revenda >= 6000:
+        bonus_notes.append(f"Folga real pós-deságio estimada: R$ {margem_revenda:,.0f} abaixo da FIPE ajustada")
 
-    # Penalidade leve se estourar teto padrão
     if teto_padrao < custo_total_atual <= teto_esticado:
         score -= 4
     elif custo_total_atual > teto_esticado:
         score -= 22
 
-    # Hard reject cap
     if hard_reject:
         score = min(score, 28)
 
     final_score = int(round(max(0.0, min(100.0, score))))
 
-    # Veredicto
     if hard_reject or custo_total_atual > teto_esticado or lot.monta == "media_monta":
         veredicto = "DESCARTAR"
     elif lot.fipe <= 0:
@@ -227,7 +251,11 @@ def evaluate_lot(
         margem_lance_ate_teto=margem_lance_ate_teto,
         desconto_fipe_pct=desconto_fipe_pct,
         desconto_minimo_recomendado_pct=desconto_min_pct,
+        fipe_ajustada=fipe_ajustada,
+        margem_revenda=margem_revenda,
+        proximidade_tier=proximidade_tier,
         cambio_tier=cambio_tier,
+        cambio_confirmado=cambio_confirmado,
         cambio_motivo=cambio_motivo,
         distancia_km=distancia_km,
         score=final_score,
