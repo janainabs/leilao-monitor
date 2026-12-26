@@ -1,0 +1,46 @@
+name: Monitor Leilão SP (24/7)
+
+on:
+  schedule:
+    # A cada 2 horas entre 08h e 22h (horário de Brasília, UTC-3)
+    - cron: "0 11,13,15,17,19,21,23,1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan-and-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run live scan + FIPE + Telegram alerts + build PWA
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FIPE_API_TOKEN: ${{ secrets.FIPE_API_TOKEN }}
+          TETO_PADRAO: ${{ vars.TETO_PADRAO || '20000' }}
+          TETO_ESTICADO: ${{ vars.TETO_ESTICADO || '22000' }}
+          MAX_DIST_KM: ${{ vars.MAX_DIST_KM || '95' }}
+          SITE_URL: ${{ vars.SITE_URL || '' }}
+        run: |
+          python3 cli.py scan --min-score 58 --max-alerts 8
+
+      - name: Commit updated database and mobile PWA
+        run: |
+          git config user.name "leilao-monitor-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/leilao.db data/fipe_cache.json docs/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: atualiza lotes SP e painel mobile [skip ci]"
+            git push
+          else
+            echo "Sem alterações para commitar."
+          fi

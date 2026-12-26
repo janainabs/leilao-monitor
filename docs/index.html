@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#16a34a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>Monitor de Leilão SP — Automáticos</title>
+  <style>
+    :root {
+      --bg: #0b1120; --card: #111827; --card2: #1f2937; --border: #334155;
+      --fg: #f1f5f9; --muted: #94a3b8; --green: #22c55e; --blue: #38bdf8;
+      --amber: #f59e0b; --red: #ef4444; --accent: #16a34a;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc; --card: #ffffff; --card2: #f1f5f9; --border: #cbd5e1;
+        --fg: #0f172a; --muted: #475569; --green: #15803d; --blue: #0369a1;
+        --amber: #b45309; --red: #b91c1c; --accent: #15803d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.45; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 14px; }
+    header { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; }
+    h1 { margin: 0 0 4px; font-size: 18px; }
+    .sub { color: var(--muted); font-size: 12px; margin: 0; }
+    .kpis { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 12px; }
+    @media (min-width: 640px) { .kpis { grid-template-columns: repeat(4, 1fr); } }
+    .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+    .kpi small { color: var(--muted); font-size: 11px; display: block; }
+    .kpi strong { font-size: 22px; font-variant-numeric: tabular-nums; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    input, select { background: var(--card); color: var(--fg); border: 1px solid var(--border); border-radius: 10px; padding: 9px 10px; font-size: 13px; }
+    input { flex: 1; min-width: 180px; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 720px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .card img { width: 100%; height: 170px; object-fit: cover; background: var(--card2); }
+    .cbody { padding: 12px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .row { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .title { font-weight: 600; font-size: 14px; }
+    .score { font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1; }
+    .badges { display: flex; flex-wrap: wrap; gap: 5px; }
+    .badge { font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--card2); }
+    .ok { color: var(--green); border-color: var(--green); }
+    .info { color: var(--blue); border-color: var(--blue); }
+    .warn { color: var(--amber); border-color: var(--amber); }
+    .err { color: var(--red); border-color: var(--red); }
+    .nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; font-size: 12px; font-variant-numeric: tabular-nums; background: var(--card2); padding: 8px; border-radius: 10px; }
+    .nums span { display: block; color: var(--muted); font-size: 10px; }
+    .flags { font-size: 11px; color: var(--amber); margin: 0; padding-left: 16px; }
+    .obs { font-size: 11px; color: var(--muted); margin: 0; }
+    .btn { display: inline-block; text-align: center; text-decoration: none; background: var(--accent); color: #fff; font-weight: 600; font-size: 13px; padding: 9px 12px; border-radius: 10px; margin-top: auto; }
+    .sources { margin-top: 16px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; font-size: 12px; }
+    .sources ul { margin: 6px 0 0; padding-left: 18px; color: var(--muted); }
+    .empty { background: var(--card); border: 1px dashed var(--border); border-radius: 12px; padding: 24px; text-align: center; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Monitor de Leilão SP — Automáticos</h1>
+      <p class="sub" id="updated-line">Carregando...</p>
+    </header>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="filters">
+      <input id="q" type="text" placeholder="Buscar marca, modelo, cidade..." />
+      <select id="fv">
+        <option value="validos">Ocultar descartados</option>
+        <option value="todos">Todos os lotes</option>
+        <option value="VISITAR / CANDIDATO">Visitar / Candidato</option>
+        <option value="ESTICAR SE IMPECAVEL">Esticar até 22k</option>
+        <option value="CAUTELA">Cautela</option>
+        <option value="DESCARTAR">Descartar</option>
+      </select>
+      <select id="fs">
+        <option value="todos">Todas fontes</option>
+        <option value="freitas">Freitas</option>
+        <option value="superbid">Superbid</option>
+      </select>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" style="display:none">Nenhum lote encontrado com os filtros atuais.</div>
+
+    <div class="sources" id="sources"></div>
+  </div>
+
+  <script>
+    const SNAPSHOT = {"updated_at": "2026-12-26T02:02:55Z", "last_scan": null, "stats": {"lotes": {"total_lotes": 9, "candidatos": 0, "esticar": 1, "cautela": 0, "descartar": 8, "score_medio": 47.3}, "historico_arremates": {"total_vendas": 0, "avg_martelo_fipe_pct": null, "avg_total_fipe_pct": null}, "ultima_varredura": null}, "active_sources": [{"id": "freitas", "name": "Freitas Leiloeiro (SP)", "mode": "HTML público + taxas exatas do edital", "status": "ativo"}, {"id": "superbid", "name": "Superbid Marketplace (SP)", "mode": "API JSON pública + GPS", "status": "ativo"}], "manual_sources": [{"id": "copart", "name": "Copart (Itaquaquecetuba)", "reason": "Proteção anti-bot (Incapsula) — usar alerta oficial no site / colar link"}, {"id": "sodre", "name": "Sodré Santoro (Guarulhos)", "reason": "HTTP 403 para clientes automatizados — usar alerta oficial / colar link"}, {"id": "loop", "name": "Loop Leilões (Mogi/Imigrantes)", "reason": "HTTP 429 (rate-limit) — usar alerta oficial / colar link"}, {"id": "milan", "name": "Milan Leilões (Raposo)", "reason": "HTTP 403 — usar alerta oficial / colar link"}, {"id": "guariglia", "name": "Guariglia Leilões (Caçapava)", "reason": "HTTP 403 — usar alerta oficial / colar link"}], "lots": [{"id": 2, "external_id": "freitas:8255:5", "source": "freitas", "titulo": "Ford Ecosport XLT2.0FLEX 2012", "leiloeiro": "Freitas Leiloeiro", "patio_id": "freitas_sbo", "city": "Santa Bárbara d'Oeste - SP", "distancia_km": 165.0, "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8255&loteNumero=5", "thumbnail_url": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/005/LT005_01.JPG", "data_leilao": "2027-01-06", "marca": "Ford", "modelo": "Ecosport", "versao": "XLT2.0FLEX", "ano_mod": 2012, "km": null, "cambio_desc": "possivel_automatico", "origem": "financeira", "monta": "sem_sinistro", "fipe": 41152.0, "fipe_matched_name": "Ford EcoSport XLT 2.0/ 2.0 Flex 16V 5p Aut. (2012)", "lance_atual": 14000.0, "taxa_adm": 2350.0, "comissao_pct": 0.05, "frete": 1528.0, "doc_debitos": 850.0, "reserva_revisao": 2200.0, "prazo_doc_dias": 40, "tem_chave": 1, "liga_anda": 1, "tem_camera_re": 0, "enchente": 0, "chassi_remarcado": 0, "airbag_estourado": 0, "observacoes": "PARA-BRISA TRINCADO / IPVA, DPVAT E LICENCIAMENTO 2027 P/C O COMPRADOR / PRAZO P/ ENTREGA DA DOCUMENTAÇÃO SERÁ DE 40 DIAS ÚTEIS / A CONCRETIZAÇÃO DA ARREMATAÇÃO, MEDIANTE EMISSÃO DA NOTA DE VENDA DE ARREMATAÇÃO, SOMENTE SERÁ REALIZADA EM NOME DA PESSOA QUE EFETUOU O LANCE POR MEIO DO SITE DO LEILOEIRO E TENDO A MESMA REALIZADO O PAGAMENTO, NÃO SENDO PERMITIDO A FORMALIZAÇÃO DE TRANSFERÊNCIA DA PROPRIEDADE EM NOME DE ", "status": "monitorando", "custo_total_atual": 21628.0, "lance_max_teto": 12449.52, "lance_max_esticado": 14354.29, "desconto_fipe_pct": 47.4, "cambio_tier": "desconhecido", "score": 76, "veredicto": "ESTICAR SE IMPECAVEL", "notified_at": null, "notified_lance": null, "last_seen_at": "2026-12-26T02:02:50Z", "is_demo": 0, "created_at": "2026-12-26T02:02:50Z", "updated_at": "2026-12-26T02:02:50Z", "red_flags": ["Acima do teto de R$ 20,000 (entra na margem esticada)"], "bonus_notes": []}, {"id": 4, "external_id": "freitas:8244:9", "source": "freitas", "titulo": "Nissan Sentra 20S FLEX 2013", "leiloeiro": "Freitas Leiloeiro", "patio_id": "freitas_sbo", "city": "Santa Bárbara d'Oeste - SP", "distancia_km": 165.0, "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8244&loteNumero=9", "thumbnail_url": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/009/LT009_01.JPG", "data_leilao": "2027-01-07", "marca": "Nissan", "modelo": "Sentra", "versao": "20S FLEX", "ano_mod": 2013, "km": null, "cambio_desc": "possivel_automatico", "origem": "seguradora", "monta": "media_monta", "fipe": 38820.0, "fipe_matched_name": "Nissan Sentra 2.0/ 2.0 Flex Fuel 16V Aut. (2013)", "lance_atual": 9000.0, "taxa_adm": 2700.0, "comissao_pct": 0.05, "frete": 1528.0, "doc_debitos": 850.0, "reserva_revisao": 2200.0, "prazo_doc_dias": 60, "tem_chave": 1, "liga_anda": 1, "tem_camera_re": 0, "enchente": 0, "chassi_remarcado": 0, "airbag_estourado": 0, "observacoes": "SEGURADORA / SINISTRO/MÉDIA MONTA / IPVA 2027 PAGO / SINISTRADO / MEDIA MONTA CIRCUL. VEDADA / FALTANDO 01 SELO DE SEGURANÇA, REGULARIZAÇÕES P/C DO COMPRADOR / IPVA 2027 POR CONTA DA COMPANHIA (ALLIANZ SEGUROS), COM QUITAÇÃO ATÉ A DATA DE VENCIMENTO / PRAZO P/ ENTREGA DA DOCUMENTAÇÃO SERÁ DE 60 DIAS ÚTEIS / O COMPRADOR DECLARA QUE TEM CIÊNCIA DA DETERMINAÇÃO LEGAL DA PORTARIA DETRAN/SP Nº1218 DE 25/07/14 / VEICULO VE", "status": "monitorando", "custo_total_atual": 16728.0, "lance_max_teto": 12116.19, "lance_max_esticado": 14020.95, "desconto_fipe_pct": 56.9, "cambio_tier": "verde", "score": 68, "veredicto": "DESCARTAR", "notified_at": null, "notified_lance": null, "last_seen_at": "2026-12-26T02:02:51Z", "is_demo": 0, "created_at": "2026-12-26T02:02:51Z", "updated_at": "2026-12-26T02:02:51Z", "red_flags": ["Média monta (consta sinistro no documento e maior risco estrutural)", "Prazo de documento longo (60 dias)"], "bonus_notes": []}, {"id": 5, "external_id": "freitas:8244:13", "source": "freitas", "titulo": "Honda Fit LX FLEX 2010", "leiloeiro": "Freitas Leiloeiro", "patio_id": "freitas_sbo", "city": "Santa Bárbara d'Oeste - SP", "distancia_km": 165.0, "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8244&loteNumero=13", "thumbnail_url": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/013/LT013_01.JPG", "data_leilao": "2027-01-07", "marca": "Honda", "modelo": "Fit", "versao": "LX FLEX", "ano_mod": 2010, "km": null, "cambio_desc": "possivel_automatico", "origem": "seguradora", "monta": "media_monta", "fipe": 42781.0, "fipe_matched_name": "Honda Fit LX 1.4/ 1.4 Flex 8V/16V 5p Aut. (2010)", "lance_atual": 11000.0, "taxa_adm": 2700.0, "comissao_pct": 0.05, "frete": 1528.0, "doc_debitos": 850.0, "reserva_revisao": 2200.0, "prazo_doc_dias": 60, "tem_chave": 1, "liga_anda": 1, "tem_camera_re": 0, "enchente": 0, "chassi_remarcado": 0, "airbag_estourado": 0, "observacoes": "SEGURADORA / SINISTRO/MÉDIA MONTA / IPVA 2027 PAGO / SINISTRADO/MEDIA MONTA CIRCUL VEDADA / PARA-BRISA TRINCADO / FALTANDO 01 SELO DE SEGURANÇA, REGULARIZAÇÕES P/C DO COMPRADOR / IPVA 2027 POR CONTA DA COMPANHIA (ALLIANZ SEGUROS), COM QUITAÇÃO ATÉ A DATA DE VENCIMENTO / PRAZO P/ ENTREGA DA DOCUMENTAÇÃO SERÁ DE 60 DIAS ÚTEIS / O COMPRADOR DECLARA QUE TEM CIÊNCIA DA DETERMINAÇÃO LEGAL DA PORTARIA DETRAN/SP Nº1218 DE 25", "status": "monitorando", "custo_total_atual": 18828.0, "lance_max_teto": 12116.19, "lance_max_esticado": 14020.95, "desconto_fipe_pct": 56.0, "cambio_tier": "verde", "score": 68, "veredicto": "DESCARTAR", "notified_at": null, "notified_lance": null, "last_seen_at": "2026-12-26T02:02:51Z", "is_demo": 0, "created_at": "2026-12-26T02:02:51Z", "updated_at": "2026-12-26T02:02:51Z", "red_flags": ["Média monta (consta sinistro no documento e maior risco estrutural)", "Prazo de documento longo (60 dias)"], "bonus_notes": []}, {"id": 1, "external_id": "freitas:8252:15", "source": "freitas", "titulo": "Hyundai Tucson GLSB 2014", "leiloeiro": "Freitas Leiloeiro", "patio_id": "freitas_utinga", "city": "Santo André - Utinga", "distancia_km": 28.0, "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8252&loteNumero=15", "thumbnail_url": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8252/FOTOS/015/LT015_01.JPG", "data_leilao": "2027-01-05", "marca": "Hyundai", "modelo": "Tucson", "versao": "GLSB", "ano_mod": 2014, "km": null, "cambio_desc": "possivel_automatico", "origem": "financeira", "monta": "sem_sinistro", "fipe": 50894.0, "fipe_matched_name": "Hyundai Tucson 2.0 16V Flex Aut. (2014)", "lance_atual": 22000.0, "taxa_adm": 2350.0, "comissao_pct": 0.05, "frete": 450.0, "doc_debitos": 850.0, "reserva_revisao": 2200.0, "prazo_doc_dias": 40, "tem_chave": 1, "liga_anda": 1, "tem_camera_re": 0, "enchente": 0, "chassi_remarcado": 0, "airbag_estourado": 0, "observacoes": "PARA BRISA DANIFICADO / IPVA, DPVAT E LICENCIAMENTO 2027 P/C O COMPRADOR / PRAZO P/ ENTREGA DA DOCUMENTAÇÃO SERÁ DE 40 DIAS ÚTEIS / A CONCRETIZAÇÃO DA ARREMATAÇÃO, MEDIANTE EMISSÃO DA NOTA DE VENDA DE ARREMATAÇÃO, SOMENTE SERÁ REALIZADA EM NOME DA PESSOA QUE EFETUOU O LANCE POR MEIO DO SITE DO LEILOEIRO E TENDO A MESMA REALIZADO O PAGAMENTO, NÃO SENDO PERMITIDO A FORMALIZAÇÃO DE TRANSFERÊNCIA DA PROPRIEDADE EM NOME D", "status": "monitorando", "custo_total_atual": 28950.0, "lance_max_teto": 13476.19, "lance_max_esticado": 15380.95, "desconto_fipe_pct": 43.1, "cambio_tier": "desconhecido", "score": 66, "veredicto": "DESCARTAR", "notified_at": null, "notified_lance": null, "last_seen_at": "2026-12-26T02:02:49Z", "is_demo": 0, "created_at": "2026-12-26T02:02:49Z", "updated_at": "2026-12-26T02:02:49Z", "red_flags": ["Acima do teto esticado (R$ 28,950 > R$ 22,000)"], "bonus_notes": []}, {"id": 3, "external_id": "freitas:8255:6", "source": "freitas", "titulo": "Honda Fit LX FLEX 2011", "leiloeiro": "Freitas Leiloeiro", "patio_id": "freitas_sbo", "city": "Santa Bárbara d'Oeste - SP", "distancia_km": 165.0, "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8255&loteNumero=6", "thumbnail_url": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8255/FOTOS/006/LT006_01.JPG", "data_leilao": "2027-01-06", "marca": "Honda", "modelo": "Fit", "versao": "LX FLEX", "ano_mod": 2011, "km": null, "cambio_desc": "possivel_automatico", "origem": "financeira", "monta": "pequena_monta", "fipe": 43851.0, "fipe_matched_name": "Honda Fit LX 1.4/ 1.4 Flex 8V/16V 5p Aut. (2011)", "lance_atual": 15000.0, "taxa_adm": 2350.0, "comissao_pct": 0.05, "frete": 1528.0, "doc_debitos": 850.0, "reserva_revisao": 2200.0, "prazo_doc_dias": 40, "tem_chave": 1, "liga_anda": 1, "tem_camera_re": 0, "enchente": 0, "chassi_remarcado": 0, "airbag_estourado": 0, "observacoes": "FINANCEIRA / SINISTRO / SINISTRADO / O COMPRADOR DECLARA QUE TEM CIÊNCIA DA DETERMINAÇÃO LEGAL PORTARIA DETRAN/SP Nº1218 DE 25/07/2014 / PARA-BRISA TRINCADO / SEM ESTEPE / IPVA, DPVAT E LICENCIAMENTO 2027 P/C O COMPRADOR / PRAZO P/ ENTREGA DA DOCUMENTAÇÃO SERÁ DE 40 DIAS ÚTEIS / A CONCRETIZAÇÃO DA ARREMATAÇÃO, MEDIANTE EMISSÃO DA NOTA DE VENDA DE ARREMATAÇÃO, SOMENTE SERÁ REALIZADA EM NOME DA PESSOA QUE EFETUOU O LAN", "status": "monitorando", "custo_total_atual": 22678.0, "lance_max_teto": 12449.52, "lance_max_esticado": 14354.29, "desconto_fipe_pct": 48.3, "cambio_tier": "verde", "score": 57, "veredicto": "DESCARTAR", "notified_at": null, "notified_lance": null, "last_seen_at": "2026-12-26T02:02:50Z", "is_demo": 0, "created_at": "2026-12-26T02:02:50Z", "updated_at": "2026-12-26T02:02:50Z", "red_flags": ["Acima do teto esticado (R$ 22,678 > R$ 22,000)"], "bonus_notes": []}, {"id": 6, "external_id": "freitas:8244:14", "source": "freitas", "titulo": "Toyota Corolla SEG18 VVT 2005", "leiloeiro": "Freitas Leiloeiro", "patio_id": "freitas_sbo", "city": "Santa Bárbara d'Oeste - SP", "distancia_km": 165.0, "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8244&loteNumero=14", "thumbnail_url": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/014/LT014_01.JPG", "data_leilao": "2027-01-07", "marca": "Toyota", "modelo": "Corolla", "versao": "SEG18 VVT", "ano_mod": 2005, "km": null, "cambio_desc": "possivel_automatico", "origem": "seguradora", "monta": "pequena_monta", "fipe": 0.0, "fipe_matched_name": "", "lance_atual": 11000.0, "taxa_adm": 2700.0, "comissao_pct": 0.05, "frete": 1528.0, "doc_debitos": 850.0, "reserva_revisao": 2200.0, "prazo_doc_dias": 60, "tem_chave": 1, "liga_anda": 1, "tem_camera_re": 0, "enchente": 1, "chassi_remarcado": 0, "airbag_estourado": 0, "observacoes": "SEGURADORA / SINISTRO/PEQUENA MONTA / IPVA 2027 PAGO / SINISTRADO / PEQ MONTA / PARTE ELÉTRICA DANIFICADA / VEÍCULO COM PRINCÍPIO DE INCÊNDIO / CADASTRAMENTO INTEGRAL DO N° DO MOTOR, SE NECESSARIO P/C DO COMPRADOR / IPVA 2027 POR CONTA DA COMPANHIA (ALLIANZ SEGUROS), COM QUITAÇÃO ATÉ A DATA DE VENCIMENTO / PRAZO P/ ENTREGA DA DOCUMENTAÇÃO SERÁ DE 60 DIAS ÚTEIS / O COMPRADOR DECLARA QUE TEM CIÊNCIA DA DETERMINAÇÃO LEG", "status": "monitorando", "custo_total_atual": 18828.0, "lance_max_teto": 12116.19, "lance_max_esticado": 14020.95, "desconto_fipe_pct": 0.0, "cambio_tier": "verde", "score": 28, "veredicto": "DESCARTAR", "notified_at": null, "notified_lance": null, "last_seen_at": "2026-12-26T02:02:52Z", "is_demo": 0, "created_at": "2026-12-26T02:02:52Z", "updated_at": "2026-12-26T02:02:52Z", "red_flags": ["Enchente/incêndio ou dano grave (ex.: motor desmontado/peças faltando)", "Prazo de documento longo (60 dias)", "FIPE não casada automaticamente — conferir valor de mercado manualmente"], "bonus_notes": []}, {"id": 9, "external_id": "freitas:8251:35", "source": "freitas", "titulo": "Honda Cr-V LX 2011", "leiloeiro": "Freitas Leiloeiro", "patio_id": "freitas_utinga", "city": "Santo André - Utinga", "distancia_km": 28.0, "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8251&loteNumero=35", "thumbnail_url": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8251/FOTOS/035/LT035_01.JPG", "data_leilao": "2027-01-08", "marca": "Honda", "modelo": "Cr-V", "versao": "LX", "ano_mod": 2011, "km": null, "cambio_desc": "possivel_automatico", "origem": "financeira", "monta": "sem_sinistro", "fipe": 53755.0, "fipe_matched_name": "Honda CR-V LX 2.0 16V 2WD/2.0 Flexone Aut. (2011)", "lance_atual": 19000.0, "taxa_adm": 2400.0, "comissao_pct": 0.05, "frete": 450.0, "doc_debitos": 850.0, "reserva_revisao": 2200.0, "prazo_doc_dias": 30, "tem_chave": 1, "liga_anda": 1, "tem_camera_re": 0, "enchente": 0, "chassi_remarcado": 0, "airbag_estourado": 1, "observacoes": "PARA BRISA DANIFICADO / SISTEMA DE AIR BAGS AVARIADO / FALTANDO ETIQ. DE IDENTIFICACAO REGULARIZACAO POR CONTA DO COMPRADOR / IPVA, DPVAT E LICENCIAMENTO 2027 P/C O COMPRADOR / VEICULO VENDIDO NO ESTADO / MECÂNICA SEM TESTE / SEM GARANTIAS QUANTO A ESTRUTURA, FUNCIONAMENTO, CARACTERÍSTICAS, REPAROS, REPOSIÇÕES, APROVEITAMENTO, SUBSTITUIÇÕES E/OU AUSÊNCIAS DE PEÇAS, DANOS E/OU NECESSIDADE DE COMPOSIÇÃO/SUBSTITUIÇÕES/R", "status": "monitorando", "custo_total_atual": 25850.0, "lance_max_teto": 13428.57, "lance_max_esticado": 15333.33, "desconto_fipe_pct": 51.9, "cambio_tier": "desconhecido", "score": 28, "veredicto": "DESCARTAR", "notified_at": null, "notified_lance": null, "last_seen_at": "2026-12-26T02:02:55Z", "is_demo": 0, "created_at": "2026-12-26T02:02:55Z", "updated_at": "2026-12-26T02:02:55Z", "red_flags": ["Airbag estourado (custo alto de reparo e dano estrutural provável)", "Acima do teto esticado (R$ 25,850 > R$ 22,000)"], "bonus_notes": []}, {"id": 8, "external_id": "freitas:8244:46", "source": "freitas", "titulo": "Toyota Yaris HB XLS15 AT 2019", "leiloeiro": "Freitas Leiloeiro", "patio_id": "freitas_sbo", "city": "Santa Bárbara d'Oeste - SP", "distancia_km": 165.0, "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8244&loteNumero=46", "thumbnail_url": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/046/LT046_01.JPG", "data_leilao": "2027-01-07", "marca": "Toyota", "modelo": "Yaris", "versao": "HB XLS15 AT", "ano_mod": 2019, "km": null, "cambio_desc": "automatico", "origem": "seguradora", "monta": "media_monta", "fipe": 77790.0, "fipe_matched_name": "Toyota YARIS XLS 1.5 Flex 16V 5p Aut. (2019)", "lance_atual": 21000.0, "taxa_adm": 2700.0, "comissao_pct": 0.05, "frete": 1528.0, "doc_debitos": 850.0, "reserva_revisao": 2200.0, "prazo_doc_dias": 30, "tem_chave": 1, "liga_anda": 1, "tem_camera_re": 0, "enchente": 0, "chassi_remarcado": 0, "airbag_estourado": 1, "observacoes": "SEGURADORA / SINISTRO/MÉDIA MONTA / IPVA 2027 PAGO / SINISTRADO / MEDIA MONTA CIRCUL. VEDADA / PARA-BRISA QUEBRADO / SISTEMA DE ARREFECIMENTO DANIFICADO / RADIADOR DANIFICADO / AIR BAGS E VOLANTE DANIFICADOS / AR CONDICIONADO DANIFICADO / CADASTRAMENTO INTEGRAL DO Nº DO MOTOR, SE NEC. REGULARIZAÇÕES P/C DO COMPRADOR / IPVA 2027 POR CONTA DA COMPANHIA (ALLIANZ SEGUROS), COM QUITAÇÃO ATÉ A DATA DE VENCIMENTO / PRAZO P/", "status": "monitorando", "custo_total_atual": 29328.0, "lance_max_teto": 12116.19, "lance_max_esticado": 14020.95, "desconto_fipe_pct": 62.3, "cambio_tier": "desconhecido", "score": 28, "veredicto": "DESCARTAR", "notified_at": null, "notified_lance": null, "last_seen_at": "2026-12-26T02:02:55Z", "is_demo": 0, "created_at": "2026-12-26T02:02:55Z", "updated_at": "2026-12-26T02:02:55Z", "red_flags": ["Airbag estourado (custo alto de reparo e dano estrutural provável)", "Média monta (consta sinistro no documento e maior risco estrutural)", "Acima do teto esticado (R$ 29,328 > R$ 22,000)"], "bonus_notes": []}, {"id": 7, "external_id": "freitas:8244:37", "source": "freitas", "titulo": "Hyundai Hb20S 16A FE.VIS 2021", "leiloeiro": "Freitas Leiloeiro", "patio_id": "freitas_sbo", "city": "Santa Bárbara d'Oeste - SP", "distancia_km": 165.0, "url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8244&loteNumero=37", "thumbnail_url": "https://cdn3.freitasleiloeiro.com.br/LEILOES/8244/FOTOS/037/LT037_01.JPG", "data_leilao": "2027-01-07", "marca": "Hyundai", "modelo": "Hb20S", "versao": "16A FE.VIS", "ano_mod": 2021, "km": null, "cambio_desc": "automatico", "origem": "seguradora", "monta": "media_monta", "fipe": 0.0, "fipe_matched_name": "", "lance_atual": 18000.0, "taxa_adm": 2700.0, "comissao_pct": 0.05, "frete": 1528.0, "doc_debitos": 850.0, "reserva_revisao": 2200.0, "prazo_doc_dias": 60, "tem_chave": 1, "liga_anda": 0, "tem_camera_re": 0, "enchente": 1, "chassi_remarcado": 0, "airbag_estourado": 0, "observacoes": "SEGURADORA / SINISTRO/MÉDIA MONTA / IPVA 2027 PAGO / SINISTRADO / MEDIA MONTA CIRCUL. VEDADA / MOTOR DESMONTADO FALTANDO PEÇAS / IPVA 2027 POR CONTA DA COMPANHIA (ALLIANZ SEGUROS), COM QUITAÇÃO ATÉ A DATA DE VENCIMENTO / PRAZO P/ ENTREGA DA DOCUMENTAÇÃO SERÁ DE 60 DIAS ÚTEIS / O COMPRADOR DECLARA QUE TEM CIÊNCIA DA DETERMINAÇÃO LEGAL DA PORTARIA DETRAN/SP Nº1218 DE 25/07/14 / VEICULO VENDIDO NO ESTADO / MECÂNICA SEM ", "status": "monitorando", "custo_total_atual": 26178.0, "lance_max_teto": 12116.19, "lance_max_esticado": 14020.95, "desconto_fipe_pct": 0.0, "cambio_tier": "desconhecido", "score": 7, "veredicto": "DESCARTAR", "notified_at": null, "notified_lance": null, "last_seen_at": "2026-12-26T02:02:54Z", "is_demo": 0, "created_at": "2026-12-26T02:02:54Z", "updated_at": "2026-12-26T02:02:54Z", "red_flags": ["Enchente/incêndio ou dano grave (ex.: motor desmontado/peças faltando)", "Média monta (consta sinistro no documento e maior risco estrutural)", "Não liga/não anda (risco elevado em motor/câmbio automático)", "Prazo de documento longo (60 dias)", "Acima do teto esticado (R$ 26,178 > R$ 22,000)", "FIPE não casada automaticamente — conferir valor de mercado manualmente"], "bonus_notes": []}], "history": []};
+    const brl = (v) => "R$ " + Math.round(Number(v || 0)).toLocaleString("pt-BR");
+    const vClass = (v) => v === "VISITAR / CANDIDATO" ? "ok" : v === "ESTICAR SE IMPECAVEL" ? "info" : v === "CAUTELA" ? "warn" : "err";
+    const cClass = (c) => c === "verde" ? "ok" : c === "amarelo" ? "warn" : c === "vermelho" ? "err" : "";
+
+    function render() {
+      const lots = SNAPSHOT.lots || [];
+      const u = SNAPSHOT.updated_at ? new Date(SNAPSHOT.updated_at).toLocaleString("pt-BR") : "—";
+      const last = SNAPSHOT.last_scan;
+      document.getElementById("updated-line").textContent =
+        `Base: Guaianases/SP • Teto R$ 20k (esticável 22k) • Atualizado em ${u}` +
+        (last ? ` • Última varredura: ${last.collected_count} coletados, ${last.new_count} novos` : "");
+
+      const cnt = { cand: 0, est: 0, cau: 0, desc: 0 };
+      lots.forEach(l => {
+        if (l.veredicto === "VISITAR / CANDIDATO") cnt.cand++;
+        else if (l.veredicto === "ESTICAR SE IMPECAVEL") cnt.est++;
+        else if (l.veredicto === "CAUTELA") cnt.cau++;
+        else cnt.desc++;
+      });
+      document.getElementById("kpis").innerHTML = `
+        <div class="kpi"><small>Candidatos (≤20k)</small><strong style="color:var(--green)">${cnt.cand}</strong></div>
+        <div class="kpi"><small>Esticar (≤22k)</small><strong style="color:var(--blue)">${cnt.est}</strong></div>
+        <div class="kpi"><small>Cautela</small><strong style="color:var(--amber)">${cnt.cau}</strong></div>
+        <div class="kpi"><small>Descartados</small><strong style="color:var(--red)">${cnt.desc}</strong></div>
+      `;
+
+      const q = document.getElementById("q").value.trim().toLowerCase();
+      const fv = document.getElementById("fv").value;
+      const fs = document.getElementById("fs").value;
+
+      const filtered = lots.filter(l => {
+        if (fv === "validos" && l.veredicto === "DESCARTAR") return false;
+        if (fv !== "todos" && fv !== "validos" && l.veredicto !== fv) return false;
+        if (fs !== "todos" && l.source !== fs) return false;
+        if (q && !`${l.titulo} ${l.marca} ${l.modelo} ${l.city || ""} ${l.leiloeiro}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      document.getElementById("empty").style.display = filtered.length ? "none" : "block";
+      document.getElementById("grid").innerHTML = filtered.map(l => {
+        const flags = (l.red_flags || []).slice(0, 3);
+        const fipeTxt = l.fipe > 0 ? `${brl(l.fipe)} (${Number(l.desconto_fipe_pct || 0).toFixed(0)}%)` : "conferir";
+        return `
+          <article class="card">
+            ${l.thumbnail_url ? `<img src="${l.thumbnail_url}" alt="${l.titulo}" loading="lazy" onerror="this.style.display='none'" />` : ""}
+            <div class="cbody">
+              <div class="row">
+                <div>
+                  <div class="title">${l.titulo}</div>
+                  <div class="sub">${l.leiloeiro} • ${l.city || "SP"} (~${Math.round(l.distancia_km || 0)} km) • ${l.data_leilao || "ver data"}</div>
+                </div>
+                <div class="score">${l.score}</div>
+              </div>
+              <div class="badges">
+                <span class="badge ${vClass(l.veredicto)}">${l.veredicto}</span>
+                <span class="badge ${cClass(l.cambio_tier)}">câmbio: ${l.cambio_tier}</span>
+                <span class="badge">${(l.origem || "").replace("_", " ")} / ${(l.monta || "").replace("_", " ")}</span>
+                ${l.tem_camera_re ? `<span class="badge info">câmera de ré</span>` : ""}
+              </div>
+              <div class="nums">
+                <div><span>Lance atual</span><strong>${brl(l.lance_atual)}</strong></div>
+                <div><span>Total garagem</span><strong>${brl(l.custo_total_atual)}</strong></div>
+                <div><span>Lance máx 20k</span><strong>${brl(l.lance_max_teto)}</strong></div>
+                <div><span>Taxa + Frete</span><strong>${brl((l.taxa_adm || 0) + (l.frete || 0))}</strong></div>
+                <div><span>Doc + Revisão</span><strong>${brl((l.doc_debitos || 0) + (l.reserva_revisao || 0))}</strong></div>
+                <div><span>FIPE / Desc.</span><strong>${fipeTxt}</strong></div>
+              </div>
+              ${flags.length ? `<ul class="flags">${flags.map(f => `<li>${f}</li>`).join("")}</ul>` : ""}
+              ${l.observacoes ? `<p class="obs">${l.observacoes.slice(0, 170)}</p>` : ""}
+              ${l.url ? `<a class="btn" href="${l.url}" target="_blank" rel="noopener">Abrir lote oficial e averiguar ↗</a>` : ""}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      const active = (SNAPSHOT.active_sources || []).map(s => `<li><strong>${s.name}</strong> — ${s.mode}</li>`).join("");
+      const manual = (SNAPSHOT.manual_sources || []).map(s => `<li>${s.name} — ${s.reason}</li>`).join("");
+      document.getElementById("sources").innerHTML = `
+        <strong>Fontes automáticas ativas:</strong><ul>${active}</ul>
+        <strong style="display:block;margin-top:8px">Somente alerta oficial / manual:</strong><ul>${manual}</ul>
+      `;
+    }
+
+    ["q", "fv", "fs"].forEach(id => document.getElementById(id).addEventListener("input", render));
+    render();
+    if ("serviceWorker" in navigator) { navigator.serviceWorker.register("./sw.js").catch(() => {}); }
+  </script>
+</body>
+</html>

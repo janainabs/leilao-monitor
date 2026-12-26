@@ -1,0 +1,22 @@
+services:
+  bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./docs:/app/docs
+    command: ["python3", "cli.py", "bot"]
+
+  scanner:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./docs:/app/docs
+    command: >
+      sh -c "while true; do
+        python3 cli.py scan --min-score 58 --max-alerts 8;
+        sleep 7200;
+      done"

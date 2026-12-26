@@ -1,0 +1,115 @@
+{
+  "blacklist_keywords": [
+    "dualogic",
+    "i-motion",
+    "imotion",
+    "easytronic",
+    "powershift",
+    "power shift",
+    "freechoice",
+    "smart drive"
+  ],
+  "caution_keywords": [
+    "al4",
+    "at8",
+    "dp0",
+    "tipronic al4",
+    "c4 pallas",
+    "c4 hatch",
+    "megane",
+    "307",
+    "207",
+    "peugeot",
+    "citroen",
+    "citroën",
+    "fluence",
+    "linea",
+    "bravo",
+    "punto",
+    "idea",
+    "stilo",
+    "agile",
+    "meriva"
+  ],
+  "reliable_models": [
+    {
+      "modelo": "Honda Fit",
+      "anos_tipicos": "2004–2010",
+      "cambio": "CVT / AT 5m",
+      "tier": "verde",
+      "keywords": ["fit", "honda fit"],
+      "nota": "Muito confiável se o fluido CVT/AT foi trocado. Alta liquidez e ótimo consumo."
+    },
+    {
+      "modelo": "Toyota Corolla",
+      "anos_tipicos": "2003–2008",
+      "cambio": "AT 4m",
+      "tier": "verde",
+      "keywords": ["corolla"],
+      "nota": "Mecânica extremamente robusta. Raramente cai dentro de R$ 20k all-in em ótimo estado, mas quando aparece compensa."
+    },
+    {
+      "modelo": "Honda Civic",
+      "anos_tipicos": "2001–2006",
+      "cambio": "AT 4m",
+      "tier": "verde",
+      "keywords": ["civic"],
+      "nota": "Robusto; conferir suspensão traseira, vazamentos e fluido do câmbio."
+    },
+    {
+      "modelo": "Nissan Tiida",
+      "anos_tipicos": "2008–2013",
+      "cambio": "AT 4m",
+      "tier": "verde",
+      "keywords": ["tiida"],
+      "nota": "Excelente custo-benefício em leilão; câmbio convencional robusto e bem menos visado."
+    },
+    {
+      "modelo": "Nissan Sentra",
+      "anos_tipicos": "2007–2013",
+      "cambio": "CVT",
+      "tier": "verde",
+      "keywords": ["sentra"],
+      "nota": "Confortável; checar histórico de óleo CVT e eventual superaquecimento."
+    },
+    {
+      "modelo": "Kia Picanto",
+      "anos_tipicos": "2008–2014",
+      "cambio": "AT 4m",
+      "tier": "verde",
+      "keywords": ["picanto"],
+      "nota": "Ótimo carro urbano econômico com AT convencional de 4 marchas."
+    },
+    {
+      "modelo": "Kia Cerato / Soul",
+      "anos_tipicos": "2009–2012",
+      "cambio": "AT 4m / 6m",
+      "tier": "verde",
+      "keywords": ["cerato", "soul"],
+      "nota": "Câmbio convencional confiável; conferir disponibilidade de acabamento/funilaria."
+    },
+    {
+      "modelo": "Chevrolet Astra / Vectra",
+      "anos_tipicos": "2005–2011",
+      "cambio": "AT 4m (Aisin)",
+      "tier": "amarelo",
+      "keywords": ["astra", "vectra", "zafira"],
+      "nota": "Câmbio confiável, mas consumo alto — reserve folga para combustível e arrefecimento."
+    },
+    {
+      "modelo": "Hyundai i30",
+      "anos_tipicos": "2009–2012",
+      "cambio": "AT 4m",
+      "tier": "amarelo",
+      "keywords": ["i30"],
+      "nota": "Bom câmbio, mas seguro/suspensão/consumo pesam no orçamento de R$ 20k."
+    }
+  ],
+  "fipe_discount_thresholds": {
+    "financeira": 0.25,
+    "frota": 0.28,
+    "detran_conservado": 0.32,
+    "pequena_monta": 0.35,
+    "media_monta": 0.45
+  }
+}

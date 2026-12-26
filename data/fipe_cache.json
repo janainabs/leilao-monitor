@@ -1,0 +1,6197 @@
+{
+  "/cars/brands": [
+    {
+      "code": "4",
+      "name": "AM Gen"
+    },
+    {
+      "code": "269",
+      "name": "ARROW"
+    },
+    {
+      "code": "189",
+      "name": "ASTON MARTIN"
+    },
+    {
+      "code": "1",
+      "name": "Acura"
+    },
+    {
+      "code": "2",
+      "name": "Agrale"
+    },
+    {
+      "code": "3",
+      "name": "Alfa Romeo"
+    },
+    {
+      "code": "5",
+      "name": "Asia Motors"
+    },
+    {
+      "code": "6",
+      "name": "Audi"
+    },
+    {
+      "code": "271",
+      "name": "BAIC"
+    },
+    {
+      "code": "7",
+      "name": "BMW"
+    },
+    {
+      "code": "8",
+      "name": "BRM"
+    },
+    {
+      "code": "238",
+      "name": "BYD"
+    },
+    {
+      "code": "207",
+      "name": "Baby"
+    },
+    {
+      "code": "123",
+      "name": "Bugre"
+    },
+    {
+      "code": "236",
+      "name": "CAB Motors"
+    },
+    {
+      "code": "11",
+      "name": "CBT Jipe"
+    },
+    {
+      "code": "136",
+      "name": "CHANA"
+    },
+    {
+      "code": "182",
+      "name": "CHANGAN"
+    },
+    {
+      "code": "10",
+      "name": "Cadillac"
+    },
+    {
+      "code": "265",
+      "name": "Caoa Changan"
+    },
+    {
+      "code": "245",
+      "name": "Caoa Chery"
+    },
+    {
+      "code": "161",
+      "name": "Caoa Chery/Chery"
+    },
+    {
+      "code": "12",
+      "name": "Chrysler"
+    },
+    {
+      "code": "13",
+      "name": "Citroën"
+    },
+    {
+      "code": "14",
+      "name": "Cross Lander"
+    },
+    {
+      "code": "241",
+      "name": "D2D Motors"
+    },
+    {
+      "code": "246",
+      "name": "DFSK"
+    },
+    {
+      "code": "15",
+      "name": "Daewoo"
+    },
+    {
+      "code": "16",
+      "name": "Daihatsu"
+    },
+    {
+      "code": "263",
+      "name": "Denza"
+    },
+    {
+      "code": "17",
+      "name": "Dodge"
+    },
+    {
+      "code": "147",
+      "name": "EFFA"
+    },
+    {
+      "code": "18",
+      "name": "Engesa"
+    },
+    {
+      "code": "19",
+      "name": "Envemo"
+    },
+    {
+      "code": "249",
+      "name": "FEVER"
+    },
+    {
+      "code": "190",
+      "name": "FOTON"
+    },
+    {
+      "code": "20",
+      "name": "Ferrari"
+    },
+    {
+      "code": "21",
+      "name": "Fiat"
+    },
+    {
+      "code": "149",
+      "name": "Fibravan"
+    },
+    {
+      "code": "22",
+      "name": "Ford"
+    },
+    {
+      "code": "170",
+      "name": "Fyber"
+    },
+    {
+      "code": "254",
+      "name": "GAC"
+    },
+    {
+      "code": "199",
+      "name": "GEELY"
+    },
+    {
+      "code": "23",
+      "name": "GM - Chevrolet"
+    },
+    {
+      "code": "153",
+      "name": "GREAT WALL"
+    },
+    {
+      "code": "240",
+      "name": "GWM"
+    },
+    {
+      "code": "24",
+      "name": "Gurgel"
+    },
+    {
+      "code": "152",
+      "name": "HAFEI"
+    },
+    {
+      "code": "214",
+      "name": "HITECH ELECTRIC"
+    },
+    {
+      "code": "25",
+      "name": "Honda"
+    },
+    {
+      "code": "26",
+      "name": "Hyundai"
+    },
+    {
+      "code": "208",
+      "name": "IVECO"
+    },
+    {
+      "code": "27",
+      "name": "Isuzu"
+    },
+    {
+      "code": "177",
+      "name": "JAC"
+    },
+    {
+      "code": "154",
+      "name": "JINBEI"
+    },
+    {
+      "code": "30",
+      "name": "JPX"
+    },
+    {
+      "code": "251",
+      "name": "Jaecoo"
+    },
+    {
+      "code": "28",
+      "name": "Jaguar"
+    },
+    {
+      "code": "29",
+      "name": "Jeep"
+    },
+    {
+      "code": "264",
+      "name": "Jetour"
+    },
+    {
+      "code": "31",
+      "name": "Kia Motors"
+    },
+    {
+      "code": "171",
+      "name": "LAMBORGHINI"
+    },
+    {
+      "code": "168",
+      "name": "LIFAN"
+    },
+    {
+      "code": "127",
+      "name": "LOBINI"
+    },
+    {
+      "code": "32",
+      "name": "Lada"
+    },
+    {
+      "code": "33",
+      "name": "Land Rover"
+    },
+    {
+      "code": "260",
+      "name": "Leapmotor"
+    },
+    {
+      "code": "34",
+      "name": "Lexus"
+    },
+    {
+      "code": "35",
+      "name": "Lotus"
+    },
+    {
+      "code": "167",
+      "name": "MG"
+    },
+    {
+      "code": "156",
+      "name": "MINI"
+    },
+    {
+      "code": "140",
+      "name": "Mahindra"
+    },
+    {
+      "code": "36",
+      "name": "Maserati"
+    },
+    {
+      "code": "37",
+      "name": "Matra"
+    },
+    {
+      "code": "38",
+      "name": "Mazda"
+    },
+    {
+      "code": "211",
+      "name": "Mclaren"
+    },
+    {
+      "code": "39",
+      "name": "Mercedes-Benz"
+    },
+    {
+      "code": "40",
+      "name": "Mercury"
+    },
+    {
+      "code": "41",
+      "name": "Mitsubishi"
+    },
+    {
+      "code": "42",
+      "name": "Miura"
+    },
+    {
+      "code": "250",
+      "name": "NETA"
+    },
+    {
+      "code": "43",
+      "name": "Nissan"
+    },
+    {
+      "code": "252",
+      "name": "Omoda"
+    },
+    {
+      "code": "44",
+      "name": "Peugeot"
+    },
+    {
+      "code": "45",
+      "name": "Plymouth"
+    },
+    {
+      "code": "46",
+      "name": "Pontiac"
+    },
+    {
+      "code": "47",
+      "name": "Porsche"
+    },
+    {
+      "code": "185",
+      "name": "RAM"
+    },
+    {
+      "code": "186",
+      "name": "RELY"
+    },
+    {
+      "code": "48",
+      "name": "Renault"
+    },
+    {
+      "code": "195",
+      "name": "Rolls-Royce"
+    },
+    {
+      "code": "49",
+      "name": "Rover"
+    },
+    {
+      "code": "247",
+      "name": "SERES"
+    },
+    {
+      "code": "183",
+      "name": "SHINERAY"
+    },
+    {
+      "code": "125",
+      "name": "SSANGYONG"
+    },
+    {
+      "code": "50",
+      "name": "Saab"
+    },
+    {
+      "code": "51",
+      "name": "Saturn"
+    },
+    {
+      "code": "52",
+      "name": "Seat"
+    },
+    {
+      "code": "54",
+      "name": "Subaru"
+    },
+    {
+      "code": "55",
+      "name": "Suzuki"
+    },
+    {
+      "code": "165",
+      "name": "TAC"
+    },
+    {
+      "code": "56",
+      "name": "Toyota"
+    },
+    {
+      "code": "57",
+      "name": "Troller"
+    },
+    {
+      "code": "59",
+      "name": "VW - VolksWagen"
+    },
+    {
+      "code": "58",
+      "name": "Volvo"
+    },
+    {
+      "code": "163",
+      "name": "Wake"
+    },
+    {
+      "code": "120",
+      "name": "Walk"
+    },
+    {
+      "code": "253",
+      "name": "ZEEKR"
+    },
+    {
+      "code": "157",
+      "name": "smart"
+    }
+  ],
+  "/cars/brands/26/models": [
+    {
+      "code": "5726",
+      "name": "AZERA 3.0 V6 24V 4p Aut."
+    },
+    {
+      "code": "4403",
+      "name": "AZERA GLS 3.3 V6 24V 4p Aut."
+    },
+    {
+      "code": "1286",
+      "name": "Accent GLS 1.5 12V/16V Aut."
+    },
+    {
+      "code": "1287",
+      "name": "Accent GLS 1.5 12V/16V Mec."
+    },
+    {
+      "code": "1288",
+      "name": "Accent GS 3p Mec."
+    },
+    {
+      "code": "1289",
+      "name": "Accent L/ LR 1.5 2/4p"
+    },
+    {
+      "code": "1290",
+      "name": "Accent LS 4p"
+    },
+    {
+      "code": "1291",
+      "name": "Atos Prime GL 1.0 Mec."
+    },
+    {
+      "code": "1292",
+      "name": "Atos Prime GLS 1.0 Aut."
+    },
+    {
+      "code": "1293",
+      "name": "Atos Prime GLS 1.0 Mec."
+    },
+    {
+      "code": "1294",
+      "name": "Atos Prime GLS 1.0 Semi-Aut."
+    },
+    {
+      "code": "1295",
+      "name": "Coupe FX 2.0 Aut."
+    },
+    {
+      "code": "1296",
+      "name": "Coupe FX 2.0 Mec."
+    },
+    {
+      "code": "1297",
+      "name": "Coupe FX 2.7 V6 24V 180cv Aut."
+    },
+    {
+      "code": "1298",
+      "name": "Coupe FX 2.7 V6 24V 180cv Mec."
+    },
+    {
+      "code": "8451",
+      "name": "Creta 1 Million 1.6 16V Flex Aut."
+    },
+    {
+      "code": "11991",
+      "name": "Creta Action 1.0 TB 12V Aut."
+    },
+    {
+      "code": "9113",
+      "name": "Creta Action 1.6 16V Flex Aut."
+    },
+    {
+      "code": "9589",
+      "name": "Creta Attitude 1.6 16V Flex Aut."
+    },
+    {
+      "code": "7829",
+      "name": "Creta Attitude 1.6 16V Flex Mec."
+    },
+    {
+      "code": "8895",
+      "name": "Creta Attitude Plus 1.6 16V Flex Aut."
+    },
+    {
+      "code": "9601",
+      "name": "Creta Comfort 1.0 TB 12V Flex Aut."
+    },
+    {
+      "code": "10857",
+      "name": "Creta Comfort Plus 1.0 TB 12V Flex Aut."
+    },
+    {
+      "code": "11792",
+      "name": "Creta Comfort Safety 1.0 TB 12V Aut."
+    },
+    {
+      "code": "8749",
+      "name": "Creta Launch Edition 1.6 16V Flex Aut."
+    },
+    {
+      "code": "10858",
+      "name": "Creta Limit. Safety 1.0 TB 12V Flex Aut."
+    },
+    {
+      "code": "9602",
+      "name": "Creta Limited 1.0 TB 12V Flex Aut."
+    },
+    {
+      "code": "9114",
+      "name": "Creta Limited Edition 1.6 16V Flex Aut."
+    },
+    {
+      "code": "9855",
+      "name": "Creta N Line 1.0 TB 12V Flex Aut."
+    },
+    {
+      "code": "11874",
+      "name": "Creta N Line 1.6 TB 12V Flex Aut."
+    },
+    {
+      "code": "10559",
+      "name": "Creta N Line Night Ed. 2.0 16V Flex Aut."
+    },
+    {
+      "code": "10812",
+      "name": "Creta Plat. Safety 1.0 TB 12V Flex Aut."
+    },
+    {
+      "code": "9603",
+      "name": "Creta Platinum 1.0 TB 12V Flex Aut."
+    },
+    {
+      "code": "7830",
+      "name": "Creta Prestige 2.0 16V Flex Aut."
+    },
+    {
+      "code": "7831",
+      "name": "Creta Pulse 1.6 16V Flex Aut."
+    },
+    {
+      "code": "7832",
+      "name": "Creta Pulse 1.6 16V Flex Mec."
+    },
+    {
+      "code": "7833",
+      "name": "Creta Pulse 2.0 16V Flex Aut."
+    },
+    {
+      "code": "8051",
+      "name": "Creta Pulse Plus 1.6 16V Flex Aut."
+    },
+    {
+      "code": "8521",
+      "name": "Creta Smart 1.6 16V Flex Aut."
+    },
+    {
+      "code": "9115",
+      "name": "Creta Smart Plus 1.6 16V Flex Aut."
+    },
+    {
+      "code": "8125",
+      "name": "Creta Sport 2.0 16V Flex Aut."
+    },
+    {
+      "code": "11219",
+      "name": "Creta Ultimate 1.6 TB 16V Aut."
+    },
+    {
+      "code": "11916",
+      "name": "Creta Ultimate 1.6 TB 16V Flex Aut."
+    },
+    {
+      "code": "9604",
+      "name": "Creta Ultimate 2.0 16V Flex Aut."
+    },
+    {
+      "code": "1299",
+      "name": "Cupê 2.0"
+    },
+    {
+      "code": "6176",
+      "name": "EQUUS 4.6 V8 32V 366cv 4p Aut."
+    },
+    {
+      "code": "7756",
+      "name": "Elantra 2.0 16V Flex Aut."
+    },
+    {
+      "code": "1300",
+      "name": "Elantra GL"
+    },
+    {
+      "code": "1301",
+      "name": "Elantra GLS 1.6"
+    },
+    {
+      "code": "1302",
+      "name": "Elantra GLS 1.8 16V"
+    },
+    {
+      "code": "5638",
+      "name": "Elantra GLS 1.8 16V Aut."
+    },
+    {
+      "code": "5639",
+      "name": "Elantra GLS 1.8 16V Mec."
+    },
+    {
+      "code": "1303",
+      "name": "Elantra GLS 2.0 16V Aut."
+    },
+    {
+      "code": "6433",
+      "name": "Elantra GLS 2.0 16V Flex Aut."
+    },
+    {
+      "code": "1304",
+      "name": "Elantra GLS 2.0 16V Mec."
+    },
+    {
+      "code": "7757",
+      "name": "Elantra Special Edit. 2.0 16V Flex Aut."
+    },
+    {
+      "code": "1305",
+      "name": "Elantra Wagon 1.8 16V"
+    },
+    {
+      "code": "1306",
+      "name": "Excel GLS"
+    },
+    {
+      "code": "1307",
+      "name": "Excel GS"
+    },
+    {
+      "code": "1308",
+      "name": "Excel L"
+    },
+    {
+      "code": "1309",
+      "name": "Excel LS/ GL"
+    },
+    {
+      "code": "5930",
+      "name": "GENESIS 3.8 V6 24V 290cv 4p Aut."
+    },
+    {
+      "code": "1310",
+      "name": "Galloper 2.5 Luxo Turbo Diesel"
+    },
+    {
+      "code": "1311",
+      "name": "Galloper 2.5 Super Luxo Turbo Diesel"
+    },
+    {
+      "code": "1312",
+      "name": "Galloper 3.0 V6 Luxo"
+    },
+    {
+      "code": "1313",
+      "name": "Galloper 3.0 V6 Super Luxo Aut"
+    },
+    {
+      "code": "1314",
+      "name": "Galloper 3.0 V6 Super Luxo Mec"
+    },
+    {
+      "code": "6694",
+      "name": "Grand Santa Fé  3.3 V6 4X4 Tiptronic"
+    },
+    {
+      "code": "1315",
+      "name": "H1 Starex HSV 2.4 16V 137cv  Aut."
+    },
+    {
+      "code": "1316",
+      "name": "H1 Starex HSV 2.5 Diesel"
+    },
+    {
+      "code": "4801",
+      "name": "H1 Starex SVX 2.4 16V"
+    },
+    {
+      "code": "3957",
+      "name": "H1 Starex SVX 2.5 TDI 100cv Diesel"
+    },
+    {
+      "code": "1317",
+      "name": "H1 Starex SVX 2.6 85cv Diesel"
+    },
+    {
+      "code": "1318",
+      "name": "H100 DLX Furgão Diesel"
+    },
+    {
+      "code": "1319",
+      "name": "H100 DLX/ Panel Diesel"
+    },
+    {
+      "code": "1320",
+      "name": "H100 GL Diesel"
+    },
+    {
+      "code": "1321",
+      "name": "H100 GL Furgão Extra-Longo Diesel"
+    },
+    {
+      "code": "1322",
+      "name": "H100 GLS Diesel"
+    },
+    {
+      "code": "1323",
+      "name": "H100 GS (12 lugares)"
+    },
+    {
+      "code": "1324",
+      "name": "H100 GS Diesel (12 lugares)"
+    },
+    {
+      "code": "1325",
+      "name": "H100 Porter Truck Diesel"
+    },
+    {
+      "code": "1326",
+      "name": "H100 SPR Diesel (15 lugares)"
+    },
+    {
+      "code": "1327",
+      "name": "H100 Top Diesel"
+    },
+    {
+      "code": "8452",
+      "name": "HB20 1 Million 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "8011",
+      "name": "HB20 5 Anos 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "8012",
+      "name": "HB20 5 Anos 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "6207",
+      "name": "HB20 C./C.Plus/C.Style 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "6206",
+      "name": "HB20 C.Style/C.Plus 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "11130",
+      "name": "HB20 Comf. Plus Tech 1.0 TB Flex 12V Aut"
+    },
+    {
+      "code": "6205",
+      "name": "HB20 Comf./C.Plus/C.Style 1.0 Flex 12V"
+    },
+    {
+      "code": "9906",
+      "name": "HB20 Comfort 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "9907",
+      "name": "HB20 Comfort 1.0 TB Flex 12V Aut"
+    },
+    {
+      "code": "9908",
+      "name": "HB20 Comfort 1.0 TB Flex 12V Mec"
+    },
+    {
+      "code": "10861",
+      "name": "HB20 Comfort Plus 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "10778",
+      "name": "HB20 Comfort Plus 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "7546",
+      "name": "HB20 Comfort Plus 1.0 TB Flex 12V Mec."
+    },
+    {
+      "code": "7547",
+      "name": "HB20 Comfort Style 1.0 TB Flex 12V Mec."
+    },
+    {
+      "code": "10167",
+      "name": "HB20 Copa Mundo Qatar 1.0 Flex Mec"
+    },
+    {
+      "code": "10168",
+      "name": "HB20 Copa Mundo Qatar 1.0 TB Flex Aut."
+    },
+    {
+      "code": "6739",
+      "name": "HB20 Copa do Mundo 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "6741",
+      "name": "HB20 Copa do Mundo 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "6740",
+      "name": "HB20 Copa do Mundo 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "8849",
+      "name": "HB20 Diamond 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "8850",
+      "name": "HB20 Diamond Plus 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "10212",
+      "name": "HB20 Edição Especial 1.0 Flex Mec."
+    },
+    {
+      "code": "10213",
+      "name": "HB20 Edição Especial 1.0 TB Flex Aut."
+    },
+    {
+      "code": "9472",
+      "name": "HB20 Evol. Bluelink 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "8851",
+      "name": "HB20 Evolution 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "8852",
+      "name": "HB20 Evolution 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "9473",
+      "name": "HB20 Evolution Bluelink 1.0 Flex 12V Mec"
+    },
+    {
+      "code": "6959",
+      "name": "HB20 For You 1.0 Flex 12V 5p"
+    },
+    {
+      "code": "8853",
+      "name": "HB20 Launch Edition 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "9909",
+      "name": "HB20 Limited 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "11458",
+      "name": "HB20 Limited 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "11019",
+      "name": "HB20 Limited Plus 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "7697",
+      "name": "HB20 Ocean 1.0 Flex 12V 5p Mec."
+    },
+    {
+      "code": "7698",
+      "name": "HB20 Ocean 1.6 Flex 16V 5p Aut."
+    },
+    {
+      "code": "7699",
+      "name": "HB20 Ocean 1.6 Flex 16V 5p Mec."
+    },
+    {
+      "code": "10780",
+      "name": "HB20 Plat. Safety 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "9617",
+      "name": "HB20 Platinum 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "9618",
+      "name": "HB20 Platinum 1.0 TB Flex 12V Mec."
+    },
+    {
+      "code": "9619",
+      "name": "HB20 Platinum Plus 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "6208",
+      "name": "HB20 Premium 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "6209",
+      "name": "HB20 Premium 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "7480",
+      "name": "HB20 R spec 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "7481",
+      "name": "HB20 R spec 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "8178",
+      "name": "HB20 R spec Limited 1.6 flex 16V Aut."
+    },
+    {
+      "code": "8854",
+      "name": "HB20 Sense 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "10819",
+      "name": "HB20 Sense 1.0 Turbo Flex 12V Aut."
+    },
+    {
+      "code": "11020",
+      "name": "HB20 Sense Plus 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "7154",
+      "name": "HB20 Spicy 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "7155",
+      "name": "HB20 Spicy 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "7156",
+      "name": "HB20 Spicy 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "9008",
+      "name": "HB20 Sport 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "8317",
+      "name": "HB20 Unique 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "8855",
+      "name": "HB20 Vision 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "9794",
+      "name": "HB20 Vision 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "8856",
+      "name": "HB20 Vision 1.6 Flex 16V Aut"
+    },
+    {
+      "code": "8857",
+      "name": "HB20 Vision 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "9474",
+      "name": "HB20 Vision Bluelink 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "9475",
+      "name": "HB20 Vision Bluelink 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "7260",
+      "name": "HB20S  Impress 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "7261",
+      "name": "HB20S  Impress 1.6 Flex 16v Mec."
+    },
+    {
+      "code": "8453",
+      "name": "HB20S 1 Million 1.6 Flex 16V Aut. 4p"
+    },
+    {
+      "code": "8013",
+      "name": "HB20S 5 Anos 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "8014",
+      "name": "HB20S 5 Anos 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "6436",
+      "name": "HB20S C.Plus/C.Style 1.6 Flex 16V Mec.4p"
+    },
+    {
+      "code": "6434",
+      "name": "HB20S C.Plus/C.Style1.0 Flex 12V Mec. 4P"
+    },
+    {
+      "code": "6435",
+      "name": "HB20S C.Style/C.Plus1.6 Flex 16V Aut. 4p"
+    },
+    {
+      "code": "11131",
+      "name": "HB20S Com. Plus Tech 1.0 TB Flex 12V Aut"
+    },
+    {
+      "code": "10012",
+      "name": "HB20S Comfort 1.0  Flex 12V Mec."
+    },
+    {
+      "code": "10013",
+      "name": "HB20S Comfort 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "10820",
+      "name": "HB20S Comfort Plus 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "10821",
+      "name": "HB20S Comfort Plus 1.0 TB Flex 12V Aut"
+    },
+    {
+      "code": "7548",
+      "name": "HB20S Comfort Plus 1.0 TB Flex 12V Mec."
+    },
+    {
+      "code": "7549",
+      "name": "HB20S Comfort Style 1.0 TB Flex 12V Mec."
+    },
+    {
+      "code": "10169",
+      "name": "HB20S Copa Mundo Qatar 1.0 Flex Mec."
+    },
+    {
+      "code": "10170",
+      "name": "HB20S Copa Mundo Qatar 1.0 TB Flex Aut."
+    },
+    {
+      "code": "6742",
+      "name": "HB20S Copa do Mundo 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "6744",
+      "name": "HB20S Copa do Mundo 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "6743",
+      "name": "HB20S Copa do Mundo 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "8896",
+      "name": "HB20S Diamond 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "8897",
+      "name": "HB20S Diamond Plus 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "10214",
+      "name": "HB20S Edição Especial 1.0 Flex Mec."
+    },
+    {
+      "code": "10215",
+      "name": "HB20S Edição Especial 1.0 TB Flex Aut."
+    },
+    {
+      "code": "9476",
+      "name": "HB20S Evol. Bluelink 1.0 Flex 12 Mec."
+    },
+    {
+      "code": "9477",
+      "name": "HB20S Evol. Bluelink 1.0 TB Flex 12V Aut"
+    },
+    {
+      "code": "8898",
+      "name": "HB20S Evolution 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "8899",
+      "name": "HB20S Evolution 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "9620",
+      "name": "HB20S For You 1.0 Flex 12V 4p"
+    },
+    {
+      "code": "10014",
+      "name": "HB20S Limited 1.0  Flex 12V Mec."
+    },
+    {
+      "code": "11459",
+      "name": "HB20S Limited 1.0  TB Flex 12V Aut."
+    },
+    {
+      "code": "10822",
+      "name": "HB20S Limited Plus 1.0  Flex 12V Mec."
+    },
+    {
+      "code": "7701",
+      "name": "HB20S Ocean 1.6 Flex 16V 4p Mec."
+    },
+    {
+      "code": "7700",
+      "name": "HB20S Ocean 1.6 Flex 16v 4p Aut."
+    },
+    {
+      "code": "10823",
+      "name": "HB20S Plat. Safety 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "9621",
+      "name": "HB20S Platinum 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "9622",
+      "name": "HB20S Platinum 1.0 TB Flex 12V Mec."
+    },
+    {
+      "code": "9623",
+      "name": "HB20S Platinum Plus 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "6437",
+      "name": "HB20S Premium 1.6 Flex 16V Aut. 4p"
+    },
+    {
+      "code": "6438",
+      "name": "HB20S Premium 1.6 Flex 16V Mec. 4p"
+    },
+    {
+      "code": "8240",
+      "name": "HB20S Style 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "8475",
+      "name": "HB20S Unique 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "8858",
+      "name": "HB20S Vision 1.0 Flex 12V Mec."
+    },
+    {
+      "code": "9795",
+      "name": "HB20S Vision 1.0 TB Flex 12V Aut."
+    },
+    {
+      "code": "8859",
+      "name": "HB20S Vision 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "8900",
+      "name": "HB20S Vision 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "9478",
+      "name": "HB20S Vision Bluelink 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "9479",
+      "name": "HB20S Vision Bluelink 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "8951",
+      "name": "HB20X Diamond 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "8952",
+      "name": "HB20X Diamond Plus 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "9480",
+      "name": "HB20X Evol. Bluelink 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "8953",
+      "name": "HB20X Evolution 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "6352",
+      "name": "HB20X Premium 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "6353",
+      "name": "HB20X Premium 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "6354",
+      "name": "HB20X Style 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "6355",
+      "name": "HB20X Style 1.6 Flex 16v Mec."
+    },
+    {
+      "code": "8954",
+      "name": "HB20X Vision 1.6 Flex 16V Aut."
+    },
+    {
+      "code": "8955",
+      "name": "HB20X Vision 1.6 Flex 16V Mec."
+    },
+    {
+      "code": "10635",
+      "name": "HR 2.5 4WD Diesel "
+    },
+    {
+      "code": "1328",
+      "name": "HR 2.5 TCI Diesel (RS/RD)"
+    },
+    {
+      "code": "12016",
+      "name": "I20 Comfort 1.0 12V Mec."
+    },
+    {
+      "code": "12017",
+      "name": "I20 Limited 1.0 12V Mec."
+    },
+    {
+      "code": "12018",
+      "name": "I20 Limited 1.0 Turbo 12V Aut."
+    },
+    {
+      "code": "12019",
+      "name": "I20 Platinum 1.0 Turbo 12V Aut."
+    },
+    {
+      "code": "12020",
+      "name": "I20 Ultimate 1.0 Turbo 12V Aut."
+    },
+    {
+      "code": "12021",
+      "name": "I20 X Line 1.0 Turbo 12V Aut."
+    },
+    {
+      "code": "10670",
+      "name": "IONIQ 1.6 16V Aut. (Híbrido)"
+    },
+    {
+      "code": "11227",
+      "name": "IONIQ 5 SIGNATURE (Elétrico)"
+    },
+    {
+      "code": "10756",
+      "name": "KONA 1.6 16V Aut. (Hibrido)"
+    },
+    {
+      "code": "10757",
+      "name": "KONA EV (Elétrico)"
+    },
+    {
+      "code": "11503",
+      "name": "KONA Signature GDI 1.6 16V Aut (Hibrido)"
+    },
+    {
+      "code": "11504",
+      "name": "KONA Ultimate GDI 1.6 16V Aut. (Hibrido)"
+    },
+    {
+      "code": "1329",
+      "name": "Matrix GLS 1.8 16V 123cv Aut."
+    },
+    {
+      "code": "1330",
+      "name": "Matrix GLS 1.8 16V 123cv Mec."
+    },
+    {
+      "code": "11194",
+      "name": "PALISADE Signature 3.8 GDI AWD Aut."
+    },
+    {
+      "code": "1331",
+      "name": "Porter GL 4x2 Curto/Longo Diesel"
+    },
+    {
+      "code": "1332",
+      "name": "Porter GLS CD 4x2 2.6 8V Diesel"
+    },
+    {
+      "code": "8860",
+      "name": "Santa Fe 3.5 V6 4X4 Aut."
+    },
+    {
+      "code": "5727",
+      "name": "Santa Fe GLS 2.4 Tiptronic"
+    },
+    {
+      "code": "1333",
+      "name": "Santa Fe GLS 2.7 V6 4x4TipTronic"
+    },
+    {
+      "code": "5212",
+      "name": "Santa Fe GLS 3.5 V6 4x4 Tiptronic"
+    },
+    {
+      "code": "6439",
+      "name": "Santa Fe/GLS 3.3 V6 4X4 Tiptronic"
+    },
+    {
+      "code": "1334",
+      "name": "Scoupe"
+    },
+    {
+      "code": "5398",
+      "name": "Sonata 2.4 16V 182cv 4p Aut."
+    },
+    {
+      "code": "1335",
+      "name": "Sonata GL 2.0 4p"
+    },
+    {
+      "code": "1336",
+      "name": "Sonata GLS 2.0 4p"
+    },
+    {
+      "code": "1337",
+      "name": "Sonata GLS 2.5 Aut."
+    },
+    {
+      "code": "1338",
+      "name": "Sonata GLS 2.7 V6 24V 179cv 4p Aut."
+    },
+    {
+      "code": "1339",
+      "name": "Sonata GLS 3.0 4p Aut."
+    },
+    {
+      "code": "3890",
+      "name": "Sonata GLS 3.3 V6 24V 235cv 4p Aut."
+    },
+    {
+      "code": "1340",
+      "name": "Terracan 2.5 8V 100cv TB Diesel Aut."
+    },
+    {
+      "code": "1341",
+      "name": "Terracan 2.5 8V 100cv TB Diesel Mec."
+    },
+    {
+      "code": "1342",
+      "name": "Terracan 2.9 CRDI 8V 163cv Diesel Aut."
+    },
+    {
+      "code": "1343",
+      "name": "Trajet GLS 2.7 V6 24v 179cv Aut."
+    },
+    {
+      "code": "1344",
+      "name": "Tucson 2.0 16V Aut."
+    },
+    {
+      "code": "6327",
+      "name": "Tucson 2.0 16V Flex Aut."
+    },
+    {
+      "code": "6696",
+      "name": "Tucson 2.0 16V Flex Mec."
+    },
+    {
+      "code": "1345",
+      "name": "Tucson 2.0 16V Mec."
+    },
+    {
+      "code": "1346",
+      "name": "Tucson 2.0 CRDi 16V 112cv Diesel Aut."
+    },
+    {
+      "code": "1347",
+      "name": "Tucson 2.7 MPFI 24V 175cv Aut."
+    },
+    {
+      "code": "7834",
+      "name": "Tucson Ed. Especial 1.6 Turbo 16V Aut."
+    },
+    {
+      "code": "7835",
+      "name": "Tucson GL 1.6 Turbo 16V Aut."
+    },
+    {
+      "code": "7836",
+      "name": "Tucson GLS 1.6 Turbo 16V Aut."
+    },
+    {
+      "code": "8052",
+      "name": "Tucson Limited 1.6 Turbo 16V Aut."
+    },
+    {
+      "code": "4384",
+      "name": "VERACRUZ GLS 3.8 4WD Aut."
+    },
+    {
+      "code": "5640",
+      "name": "Veloster 1.6 16V  140cv Aut."
+    },
+    {
+      "code": "6356",
+      "name": "i30 1.6 16V Flex 5p Aut."
+    },
+    {
+      "code": "6695",
+      "name": "i30 1.8 16V Aut. 5p"
+    },
+    {
+      "code": "4925",
+      "name": "i30 2.0 16V 145cv 5p Aut."
+    },
+    {
+      "code": "5071",
+      "name": "i30 2.0 16V 145cv 5p Mec."
+    },
+    {
+      "code": "7346",
+      "name": "i30 Serie Limitada 1.8 16V Aut. 5p"
+    },
+    {
+      "code": "5303",
+      "name": "i30cw 2.0 16V 145cv Aut. 5p"
+    },
+    {
+      "code": "5304",
+      "name": "i30cw 2.0 16V 145cv Mec. 5p"
+    },
+    {
+      "code": "5280",
+      "name": "ix35 2.0 16V 170cv 2WD/4WD Aut."
+    },
+    {
+      "code": "5279",
+      "name": "ix35 2.0 16V 170cv 2WD/4WD Mec."
+    },
+    {
+      "code": "7858",
+      "name": "ix35 2.0 16V 2WD Flex Aut."
+    },
+    {
+      "code": "5932",
+      "name": "ix35 2.0 16V 2WD Flex Mec."
+    },
+    {
+      "code": "7347",
+      "name": "ix35 2.0 Launching Edition 16V Flex Aut."
+    },
+    {
+      "code": "7859",
+      "name": "ix35 GL 2.0 16V 2WD Flex Aut."
+    },
+    {
+      "code": "5931",
+      "name": "ix35 GLS 2.0 16V 2WD Flex Aut."
+    }
+  ],
+  "/cars/brands/26/models/1344/years": [
+    {
+      "code": "2005-1",
+      "name": "2005 Gasolina"
+    },
+    {
+      "code": "2006-1",
+      "name": "2006 Gasolina"
+    },
+    {
+      "code": "2007-1",
+      "name": "2007 Gasolina"
+    },
+    {
+      "code": "2008-1",
+      "name": "2008 Gasolina"
+    },
+    {
+      "code": "2009-1",
+      "name": "2009 Gasolina"
+    },
+    {
+      "code": "2010-1",
+      "name": "2010 Gasolina"
+    },
+    {
+      "code": "2011-1",
+      "name": "2011 Gasolina"
+    },
+    {
+      "code": "2012-1",
+      "name": "2012 Gasolina"
+    },
+    {
+      "code": "2013-1",
+      "name": "2013 Gasolina"
+    }
+  ],
+  "/cars/brands/26/models/6327/years": [
+    {
+      "code": "2013-5",
+      "name": "2013 Flex"
+    },
+    {
+      "code": "2014-5",
+      "name": "2014 Flex"
+    },
+    {
+      "code": "2015-5",
+      "name": "2015 Flex"
+    },
+    {
+      "code": "2016-5",
+      "name": "2016 Flex"
+    },
+    {
+      "code": "2017-5",
+      "name": "2017 Flex"
+    },
+    {
+      "code": "2018-5",
+      "name": "2018 Flex"
+    },
+    {
+      "code": "2019-5",
+      "name": "2019 Flex"
+    }
+  ],
+  "/cars/brands/26/models/6327/years/2014-5": {
+    "vehicleType": 1,
+    "price": "R$ 50.894,00",
+    "brand": "Hyundai",
+    "model": "Tucson 2.0 16V Flex Aut.",
+    "modelYear": 2014,
+    "fuel": "Flex",
+    "codeFipe": "015093-2",
+    "referenceMonth": "dezembro de 2026",
+    "fuelAcronym": "F"
+  },
+  "lookup:hyundai|tucson|glsb|2014|1": {
+    "price": 50894.0,
+    "name": "Hyundai Tucson 2.0 16V Flex Aut. (2014)",
+    "code": "015093-2",
+    "ref_month": "dezembro de 2026"
+  },
+  "/cars/brands/22/models": [
+    {
+      "code": "655",
+      "name": "Aerostar Mini-Van 3.8"
+    },
+    {
+      "code": "656",
+      "name": "Aspire 1.3"
+    },
+    {
+      "code": "657",
+      "name": "Belina GL 1.8 / 1.6"
+    },
+    {
+      "code": "658",
+      "name": "Belina L 1.8/ 1.6"
+    },
+    {
+      "code": "11489",
+      "name": "Bronco Sport Badlands 2.0L TB 4WD Aut."
+    },
+    {
+      "code": "9452",
+      "name": "Bronco Sport Wildtrak 2.0 Tb 16V AWD Aut"
+    },
+    {
+      "code": "659",
+      "name": "Club Wagon V8"
+    },
+    {
+      "code": "660",
+      "name": "Club Wagon XLT 4.9 V6"
+    },
+    {
+      "code": "661",
+      "name": "Contour SE/ GL/ LX  2.0 16V"
+    },
+    {
+      "code": "662",
+      "name": "Contour SE/GL/ LX 2.5 24V"
+    },
+    {
+      "code": "663",
+      "name": "Corcel II GL/GT"
+    },
+    {
+      "code": "664",
+      "name": "Corcel II L"
+    },
+    {
+      "code": "665",
+      "name": "Courier 1.3i/Furgão"
+    },
+    {
+      "code": "666",
+      "name": "Courier 1.6 L/ 1.6 Flex"
+    },
+    {
+      "code": "667",
+      "name": "Courier CLX 1.4i 16V"
+    },
+    {
+      "code": "668",
+      "name": "Courier Si 1.4i 16V"
+    },
+    {
+      "code": "669",
+      "name": "Courier Sport 1.6 8v"
+    },
+    {
+      "code": "4134",
+      "name": "Courier Van 1.6/ 1.6 Flex 8V (Carga)"
+    },
+    {
+      "code": "670",
+      "name": "Courier XL/XL-RS 1.6/ XL 1.6 Flex"
+    },
+    {
+      "code": "671",
+      "name": "Crown Victoria LX 4.6"
+    },
+    {
+      "code": "673",
+      "name": "Del Rey Belina GL"
+    },
+    {
+      "code": "674",
+      "name": "Del Rey Belina GLX"
+    },
+    {
+      "code": "672",
+      "name": "Del Rey Belina Ghia"
+    },
+    {
+      "code": "675",
+      "name": "Del Rey Belina L"
+    },
+    {
+      "code": "677",
+      "name": "Del Rey GLX 1.6/1.8 / GL 1.6/1.8 2p e 4p"
+    },
+    {
+      "code": "676",
+      "name": "Del Rey Ghia 1.8 / 1.6 2p e 4p"
+    },
+    {
+      "code": "678",
+      "name": "Del Rey L 1.8 / 1.6 2p e 4p"
+    },
+    {
+      "code": "11611",
+      "name": "E-TRANSIT Furgão Longo Teto Alto (Elétrico)"
+    },
+    {
+      "code": "5413",
+      "name": "EDGE LIMITED 3.5 V6 24V AWD Aut."
+    },
+    {
+      "code": "5741",
+      "name": "EDGE LIMITED 3.5 V6 24V FWD Aut."
+    },
+    {
+      "code": "5742",
+      "name": "EDGE SEL 3.5 V6  24V FWD Aut."
+    },
+    {
+      "code": "4810",
+      "name": "EDGE SEL 3.5 V6 24V AWD Aut."
+    },
+    {
+      "code": "8589",
+      "name": "EDGE ST 2.7 V6 24V AWD Aut."
+    },
+    {
+      "code": "7718",
+      "name": "EDGE TITANIUM 3.5 V6 24V AWD Aut."
+    },
+    {
+      "code": "8743",
+      "name": "EcoSport  100 Anos 1.5 Flex 5p Aut."
+    },
+    {
+      "code": "679",
+      "name": "EcoSport 4WD 2.0/ 2.0 Flex 16V 5p"
+    },
+    {
+      "code": "8004",
+      "name": "EcoSport FREESTYLE 1.5 12V Flex 5p Aut."
+    },
+    {
+      "code": "8005",
+      "name": "EcoSport FREESTYLE 1.5 12V Flex 5p Mec."
+    },
+    {
+      "code": "6157",
+      "name": "EcoSport FREESTYLE 1.6 16V Flex 5p"
+    },
+    {
+      "code": "7371",
+      "name": "EcoSport FREESTYLE 1.6 16V Flex 5p Aut."
+    },
+    {
+      "code": "6464",
+      "name": "EcoSport FREESTYLE 2.0 16V 4WD Flex 5p"
+    },
+    {
+      "code": "6158",
+      "name": "EcoSport FREESTYLE 2.0 16V Flex 5p"
+    },
+    {
+      "code": "6913",
+      "name": "EcoSport FREESTYLE 2.0 16V Flex 5p Aut."
+    },
+    {
+      "code": "8210",
+      "name": "EcoSport FREESTYLE PLUS 1.5 Flex 5p Aut."
+    },
+    {
+      "code": "6159",
+      "name": "EcoSport S 1.6 16V Flex 5p"
+    },
+    {
+      "code": "8006",
+      "name": "EcoSport SE 1.5 12V Flex 5p Aut."
+    },
+    {
+      "code": "8007",
+      "name": "EcoSport SE 1.5 12V Flex 5p Mec."
+    },
+    {
+      "code": "7372",
+      "name": "EcoSport SE 1.6 16V Flex 5p Aut."
+    },
+    {
+      "code": "6160",
+      "name": "EcoSport SE 1.6 16V Flex 5p Mec."
+    },
+    {
+      "code": "6263",
+      "name": "EcoSport SE 2.0 16V Flex 5p Aut."
+    },
+    {
+      "code": "9593",
+      "name": "EcoSport SE Direct 1.5 Flex 5p Aut."
+    },
+    {
+      "code": "7686",
+      "name": "EcoSport SE Direct 1.6 16V Flex 5p Aut."
+    },
+    {
+      "code": "8211",
+      "name": "EcoSport STORM 2.0 4WD 16V Flex 5p Aut."
+    },
+    {
+      "code": "8588",
+      "name": "EcoSport TITANIUM 1.5 12V Flex 5p Aut."
+    },
+    {
+      "code": "6161",
+      "name": "EcoSport TITANIUM 1.6 16V Flex 5p"
+    },
+    {
+      "code": "6162",
+      "name": "EcoSport TITANIUM 2.0 16V Flex 5p"
+    },
+    {
+      "code": "6264",
+      "name": "EcoSport TITANIUM 2.0 16V Flex 5p Aut."
+    },
+    {
+      "code": "680",
+      "name": "EcoSport XL 1.6/ 1.6 Flex 8V 5p"
+    },
+    {
+      "code": "681",
+      "name": "EcoSport XL Supercharger 1.0 8V 95cv 5p"
+    },
+    {
+      "code": "682",
+      "name": "EcoSport XLS 1.6/ 1.6 Flex 8V 5p"
+    },
+    {
+      "code": "4256",
+      "name": "EcoSport XLS 2.0/2.0 Flex 16V 5p Aut."
+    },
+    {
+      "code": "3886",
+      "name": "EcoSport XLS FREESTYLE 1.6 Flex 8V 5p"
+    },
+    {
+      "code": "683",
+      "name": "EcoSport XLT 1.6/ 1.6 Flex 8V 5p"
+    },
+    {
+      "code": "4257",
+      "name": "EcoSport XLT 2.0/ 2.0 Flex 16V 5p Aut."
+    },
+    {
+      "code": "684",
+      "name": "EcoSport XLT 2.0/ 2.0 Flex 16V 5p Mec."
+    },
+    {
+      "code": "4258",
+      "name": "EcoSport XLT FREESTYLE 1.6 Flex 8V 5p"
+    },
+    {
+      "code": "4829",
+      "name": "EcoSport XLT FREESTYLE 2.0 Flex 16V 5p"
+    },
+    {
+      "code": "685",
+      "name": "Escort  Racer 2.0i"
+    },
+    {
+      "code": "688",
+      "name": "Escort GL 1.6 MPI"
+    },
+    {
+      "code": "689",
+      "name": "Escort GL 1.6i / 1.6"
+    },
+    {
+      "code": "690",
+      "name": "Escort GL 1.8i / 1.8"
+    },
+    {
+      "code": "691",
+      "name": "Escort GL 1.8i 16V 3p"
+    },
+    {
+      "code": "692",
+      "name": "Escort GL 1.8i 16V 4p"
+    },
+    {
+      "code": "693",
+      "name": "Escort GLX 1.6i"
+    },
+    {
+      "code": "694",
+      "name": "Escort GLX 1.8i 16V 4p"
+    },
+    {
+      "code": "695",
+      "name": "Escort GLX 1.8i 8v"
+    },
+    {
+      "code": "686",
+      "name": "Escort Ghia 1.8i / 1.8 / 1.6"
+    },
+    {
+      "code": "687",
+      "name": "Escort Ghia 2.0i / 2.0"
+    },
+    {
+      "code": "696",
+      "name": "Escort Guarujá 1.8 4p"
+    },
+    {
+      "code": "697",
+      "name": "Escort Hobby 1.0"
+    },
+    {
+      "code": "698",
+      "name": "Escort Hobby 1.6"
+    },
+    {
+      "code": "699",
+      "name": "Escort L 1.8i / 1.8"
+    },
+    {
+      "code": "700",
+      "name": "Escort L/LX 1.6"
+    },
+    {
+      "code": "701",
+      "name": "Escort RS 1.8i 16V"
+    },
+    {
+      "code": "702",
+      "name": "Escort S.W GL 1.8i 16V"
+    },
+    {
+      "code": "703",
+      "name": "Escort S.W. GLX 1.8i 16V"
+    },
+    {
+      "code": "704",
+      "name": "Escort SW 1.9 16v"
+    },
+    {
+      "code": "705",
+      "name": "Escort SW GL 1.6 MPI"
+    },
+    {
+      "code": "706",
+      "name": "Escort XR3 1.8 / 1.6 Beneton/Form./Laser"
+    },
+    {
+      "code": "707",
+      "name": "Escort XR3 1.8 / 1.6 Conversível"
+    },
+    {
+      "code": "708",
+      "name": "Escort XR3 2.0i"
+    },
+    {
+      "code": "709",
+      "name": "Escort XR3 2.0i Conversível"
+    },
+    {
+      "code": "710",
+      "name": "Expedition 5.4 V8"
+    },
+    {
+      "code": "711",
+      "name": "Explorer Limited 4.0 4x4 V6 213cv"
+    },
+    {
+      "code": "712",
+      "name": "Explorer Limited 5.0 4x4 V8"
+    },
+    {
+      "code": "713",
+      "name": "Explorer Sport 4.0 V6"
+    },
+    {
+      "code": "714",
+      "name": "Explorer XL 4x2 4.0 V6"
+    },
+    {
+      "code": "715",
+      "name": "Explorer XL 4x4 4.0 V6"
+    },
+    {
+      "code": "716",
+      "name": "Explorer XLT 4x2 4.0 V6"
+    },
+    {
+      "code": "717",
+      "name": "Explorer XLT 4x4 4.0 V6"
+    },
+    {
+      "code": "718",
+      "name": "F-100 2.3"
+    },
+    {
+      "code": "719",
+      "name": "F-100 Blazer 2.3"
+    },
+    {
+      "code": "720",
+      "name": "F-100 CD 2.3"
+    },
+    {
+      "code": "721",
+      "name": "F-100 Super 2.3"
+    },
+    {
+      "code": "722",
+      "name": "F-100 Super Série 2.3"
+    },
+    {
+      "code": "723",
+      "name": "F-1000 CD/Blazer 3.6"
+    },
+    {
+      "code": "724",
+      "name": "F-1000 CD/Blazer 3.9 Dies."
+    },
+    {
+      "code": "725",
+      "name": "F-1000 Lightning/ Super 4.9i"
+    },
+    {
+      "code": "726",
+      "name": "F-1000 Regular Cab. 4.9i"
+    },
+    {
+      "code": "727",
+      "name": "F-1000 S. S. Diesel / S.S. Diesel Turbo"
+    },
+    {
+      "code": "728",
+      "name": "F-1000 SR XK  Deserter Diesel"
+    },
+    {
+      "code": "729",
+      "name": "F-1000 SR XK Deserter"
+    },
+    {
+      "code": "730",
+      "name": "F-1000 Super 3.6 / Super Série 3.6"
+    },
+    {
+      "code": "731",
+      "name": "F-1000 Super CE 4.9i / 3.6"
+    },
+    {
+      "code": "732",
+      "name": "F-1000 Super Diesel / Super Diesel Turbo"
+    },
+    {
+      "code": "733",
+      "name": "F-1000 Super Diesel CE 3.9"
+    },
+    {
+      "code": "734",
+      "name": "F-1000 Super Série CE 4.9/3.6"
+    },
+    {
+      "code": "735",
+      "name": "F-1000 Super Série CE Diesel 3.9"
+    },
+    {
+      "code": "736",
+      "name": "F-1000 Super/ S.Série 4x4 3.9 Diesel"
+    },
+    {
+      "code": "738",
+      "name": "F-1000 Tropical CD 4.9i"
+    },
+    {
+      "code": "737",
+      "name": "F-1000 Tropical CD HSD 2.5/4.3 Diesel TB"
+    },
+    {
+      "code": "739",
+      "name": "F-1000 Tropical SL/ Van 4.9i"
+    },
+    {
+      "code": "740",
+      "name": "F-1000 Tropical SL/ Van T.Diesel (todas)"
+    },
+    {
+      "code": "741",
+      "name": "F-1000 XL 2.5 HSD Diesel TB"
+    },
+    {
+      "code": "742",
+      "name": "F-1000 XL 4.9i"
+    },
+    {
+      "code": "743",
+      "name": "F-1000 XL 4.9i CE"
+    },
+    {
+      "code": "744",
+      "name": "F-1000 XL 4x4 Diesel Turbo"
+    },
+    {
+      "code": "745",
+      "name": "F-1000 XL Diesel Turbo"
+    },
+    {
+      "code": "746",
+      "name": "F-1000 XLT 2.5 HSD Diesel TB"
+    },
+    {
+      "code": "747",
+      "name": "F-1000 XLT 4x4 Diesel Turbo"
+    },
+    {
+      "code": "748",
+      "name": "F-1000 XLT CE 4.9i"
+    },
+    {
+      "code": "749",
+      "name": "F-1000 XLT Diesel Turbo"
+    },
+    {
+      "code": "750",
+      "name": "F-1000 XLT/XL Lighting 4.9i"
+    },
+    {
+      "code": "10398",
+      "name": "F-150 Lariat 4x4 5.0 V8"
+    },
+    {
+      "code": "11223",
+      "name": "F-150 Lariat Black 4x4 5.0 V8"
+    },
+    {
+      "code": "10399",
+      "name": "F-150 Platinum 4x4 5.0 V8"
+    },
+    {
+      "code": "11494",
+      "name": "F-150 Tremor 4x4 5.0 V8"
+    },
+    {
+      "code": "751",
+      "name": "F-150 XL Triton 4.3 V6"
+    },
+    {
+      "code": "752",
+      "name": "F-150 XLT Triton 4.3"
+    },
+    {
+      "code": "753",
+      "name": "F-150 XLT Triton 4.6 V8"
+    },
+    {
+      "code": "754",
+      "name": "F-150 XLT Triton 5.8"
+    },
+    {
+      "code": "5191",
+      "name": "F-250 F-MILHA CD 3.9 TB Diesel"
+    },
+    {
+      "code": "4161",
+      "name": "F-250 TropiCab CE 3.9 TB Diesel"
+    },
+    {
+      "code": "6032",
+      "name": "F-250 Tropica./Tropmine Exec. 3.9 Diesel"
+    },
+    {
+      "code": "755",
+      "name": "F-250 Tropical 3.9 Diesel"
+    },
+    {
+      "code": "756",
+      "name": "F-250 Tropical 4.2 CE / CD Diesel TB"
+    },
+    {
+      "code": "757",
+      "name": "F-250 Tropical 4.2 V6"
+    },
+    {
+      "code": "758",
+      "name": "F-250 Tropical SL/ Van T.Diesel (todas)"
+    },
+    {
+      "code": "4162",
+      "name": "F-250 Tropicampo CD 3.9 TB Diesel"
+    },
+    {
+      "code": "4163",
+      "name": "F-250 Tropiclassic 3.9 TB Diesel"
+    },
+    {
+      "code": "4164",
+      "name": "F-250 Tropivan Executive 3.9 TB Diesel"
+    },
+    {
+      "code": "4165",
+      "name": "F-250 Tropivan/Tropi. Plus 3.9 TB Diesel"
+    },
+    {
+      "code": "762",
+      "name": "F-250 XL 3.9 4x2 Diesel"
+    },
+    {
+      "code": "4056",
+      "name": "F-250 XL 3.9 4x4 TB Diesel"
+    },
+    {
+      "code": "4057",
+      "name": "F-250 XL 3.9 CD TB Diesel"
+    },
+    {
+      "code": "759",
+      "name": "F-250 XL 4.2 180cv CD TB Diesel"
+    },
+    {
+      "code": "760",
+      "name": "F-250 XL 4.2 Turbo Diesel"
+    },
+    {
+      "code": "761",
+      "name": "F-250 XL 4.2 V6"
+    },
+    {
+      "code": "763",
+      "name": "F-250 XL Super Duty 3.9 Diesel"
+    },
+    {
+      "code": "764",
+      "name": "F-250 XL Super Duty 4.2 TB Diesel"
+    },
+    {
+      "code": "765",
+      "name": "F-250 XL Super Duty 4.2 V6"
+    },
+    {
+      "code": "4058",
+      "name": "F-250 XLT 3.9 4x2 CD TB Diesel"
+    },
+    {
+      "code": "766",
+      "name": "F-250 XLT 3.9 4x2 Diesel TB"
+    },
+    {
+      "code": "4059",
+      "name": "F-250 XLT 3.9 4x4 CD TB Diesel"
+    },
+    {
+      "code": "4060",
+      "name": "F-250 XLT 3.9 4x4 TB Diesel"
+    },
+    {
+      "code": "767",
+      "name": "F-250 XLT 4.2 180cv CD TB Diesel"
+    },
+    {
+      "code": "768",
+      "name": "F-250 XLT 4.2 TB Diesel"
+    },
+    {
+      "code": "769",
+      "name": "F-250 XLT 4.2 V6"
+    },
+    {
+      "code": "4135",
+      "name": "Fiesta 1.0 8V Flex/Class 1.0 8V Flex 5p"
+    },
+    {
+      "code": "770",
+      "name": "Fiesta 1.0i 3p e 5p"
+    },
+    {
+      "code": "771",
+      "name": "Fiesta 1.3  3p e 5p"
+    },
+    {
+      "code": "6422",
+      "name": "Fiesta 1.5 16V Flex Mec. 5p"
+    },
+    {
+      "code": "6423",
+      "name": "Fiesta 1.6 16V Flex Aut. 5p"
+    },
+    {
+      "code": "6424",
+      "name": "Fiesta 1.6 16V Flex Mec. 5p"
+    },
+    {
+      "code": "772",
+      "name": "Fiesta 1.6 8V Flex/Class 1.6 8V Flex 5p"
+    },
+    {
+      "code": "776",
+      "name": "Fiesta CLX 1.3i 3p"
+    },
+    {
+      "code": "777",
+      "name": "Fiesta CLX 1.3i 5p"
+    },
+    {
+      "code": "778",
+      "name": "Fiesta CLX 1.4i 16V 3p e 5p"
+    },
+    {
+      "code": "773",
+      "name": "Fiesta Class 1.0 2p"
+    },
+    {
+      "code": "774",
+      "name": "Fiesta Class 1.0 4p"
+    },
+    {
+      "code": "775",
+      "name": "Fiesta Class 1.6 8V 98cv 5p"
+    },
+    {
+      "code": "779",
+      "name": "Fiesta GL 1.0 3p"
+    },
+    {
+      "code": "780",
+      "name": "Fiesta GL 1.0 5p"
+    },
+    {
+      "code": "781",
+      "name": "Fiesta GL Class 1.0i 5p"
+    },
+    {
+      "code": "782",
+      "name": "Fiesta GLX 1.6 8V 3p"
+    },
+    {
+      "code": "783",
+      "name": "Fiesta GLX 1.6 8V 5p"
+    },
+    {
+      "code": "784",
+      "name": "Fiesta Personnalité 1.0 8V 66cv 5p"
+    },
+    {
+      "code": "6425",
+      "name": "Fiesta S 1.0 8V Flex 5p"
+    },
+    {
+      "code": "6426",
+      "name": "Fiesta SE 1.0 8V Flex 5p"
+    },
+    {
+      "code": "5668",
+      "name": "Fiesta SE 1.6 16V Flex 5p"
+    },
+    {
+      "code": "6427",
+      "name": "Fiesta SE 1.6 8V Flex 5p"
+    },
+    {
+      "code": "8148",
+      "name": "Fiesta SE Plus 1.6 16V Flex Aut. 5p"
+    },
+    {
+      "code": "8008",
+      "name": "Fiesta SE Plus Direct 1.6 16V Flex Aut."
+    },
+    {
+      "code": "7753",
+      "name": "Fiesta SE Style 1.6 16V Flex Mec. 5p"
+    },
+    {
+      "code": "8009",
+      "name": "Fiesta SEL 1.0 12V EcoBoost Aut. 5p"
+    },
+    {
+      "code": "7659",
+      "name": "Fiesta SEL 1.6 16V Flex  Aut. 5p"
+    },
+    {
+      "code": "7660",
+      "name": "Fiesta SEL 1.6 16V Flex Mec. 5p"
+    },
+    {
+      "code": "8177",
+      "name": "Fiesta SEL Style 1.0 EcoBoost Aut . 5p"
+    },
+    {
+      "code": "7754",
+      "name": "Fiesta SEL Style 1.6 16V Flex Mec. 5p"
+    },
+    {
+      "code": "785",
+      "name": "Fiesta Sed. 1.6 8V Flex 4p"
+    },
+    {
+      "code": "786",
+      "name": "Fiesta Sed. Personnalité 1.0 8V 4p"
+    },
+    {
+      "code": "787",
+      "name": "Fiesta Sed. Supercharger 1.0 8V 4p"
+    },
+    {
+      "code": "6523",
+      "name": "Fiesta Sed. TI./TI.Plus1.6 16V Flex Aut."
+    },
+    {
+      "code": "4136",
+      "name": "Fiesta Sedan 1.0 8V Flex 4p"
+    },
+    {
+      "code": "6521",
+      "name": "Fiesta Sedan 1.6 16V Flex Aut."
+    },
+    {
+      "code": "6522",
+      "name": "Fiesta Sedan 1.6 16V Flex Mec."
+    },
+    {
+      "code": "6428",
+      "name": "Fiesta Sedan S 1.0 8V Flex 4p"
+    },
+    {
+      "code": "6429",
+      "name": "Fiesta Sedan SE 1.0 8V Flex 4p"
+    },
+    {
+      "code": "5345",
+      "name": "Fiesta Sedan SE 1.6 16V Flex 4p"
+    },
+    {
+      "code": "6430",
+      "name": "Fiesta Sedan SE 1.6 8V Flex 4p"
+    },
+    {
+      "code": "8047",
+      "name": "Fiesta Sedan SEL 1.6 16V Flex Aut."
+    },
+    {
+      "code": "8048",
+      "name": "Fiesta Sedan SEL 1.6 16V Flex Mec."
+    },
+    {
+      "code": "788",
+      "name": "Fiesta Sedan Street 1.0 8v 4p"
+    },
+    {
+      "code": "789",
+      "name": "Fiesta Sedan Street 1.6 8v 4p"
+    },
+    {
+      "code": "6524",
+      "name": "Fiesta Sedan TITANIUM 1.6 16V Flex Mec"
+    },
+    {
+      "code": "790",
+      "name": "Fiesta Sport 1.0MPi 4p"
+    },
+    {
+      "code": "7184",
+      "name": "Fiesta Sport 1.6 16V Flex Mec."
+    },
+    {
+      "code": "791",
+      "name": "Fiesta Sport 1.6MPi 4p"
+    },
+    {
+      "code": "792",
+      "name": "Fiesta Street 1.0 8v 3p"
+    },
+    {
+      "code": "793",
+      "name": "Fiesta Street 1.6 8v 95cv 5p"
+    },
+    {
+      "code": "794",
+      "name": "Fiesta Street/ Action 1.0 8v 5p"
+    },
+    {
+      "code": "795",
+      "name": "Fiesta Supercharger 1.0 8V 95cv 5p"
+    },
+    {
+      "code": "6431",
+      "name": "Fiesta TIT./TIT.Plus 1.6 16V Flex Aut."
+    },
+    {
+      "code": "7661",
+      "name": "Fiesta TIT.Plus 1.0 12V EcoBoost Aut. 5p"
+    },
+    {
+      "code": "6432",
+      "name": "Fiesta TITANIUM 1.6 16V Flex Mec."
+    },
+    {
+      "code": "4409",
+      "name": "Fiesta TRAIL 1.0 8V Flex 5p"
+    },
+    {
+      "code": "4410",
+      "name": "Fiesta TRAIL 1.6 8V Flex 5p"
+    },
+    {
+      "code": "6610",
+      "name": "Focus 1.6 S/1.6 SE Flex 16v 5p Aut"
+    },
+    {
+      "code": "796",
+      "name": "Focus 1.6 S/SE/SE Plus Flex 8V/16V  5p"
+    },
+    {
+      "code": "797",
+      "name": "Focus 1.8 16V 5p"
+    },
+    {
+      "code": "798",
+      "name": "Focus 2.0 16V/ 2.0 16V Flex 5p"
+    },
+    {
+      "code": "799",
+      "name": "Focus 2.0 16V/SE/SE Plus Flex 5p Aut."
+    },
+    {
+      "code": "7284",
+      "name": "Focus Fastback SE/SE PLUS 2.0 Flex Aut."
+    },
+    {
+      "code": "7285",
+      "name": "Focus Fastback TIT./T.PLUS 2.0 Flex Aut."
+    },
+    {
+      "code": "800",
+      "name": "Focus Ghia  2.0 16V/ 2.0 16V Flex 5p Aut"
+    },
+    {
+      "code": "801",
+      "name": "Focus Ghia Sed. 2.0 16V/ 2.0 16V Flex 4p"
+    },
+    {
+      "code": "802",
+      "name": "Focus Ghia Sed. 2.0 16V/2.0 16V Flex Aut"
+    },
+    {
+      "code": "803",
+      "name": "Focus Ghia/ XR 2.0 /Ghia 2.0 16V Flex 5p"
+    },
+    {
+      "code": "5450",
+      "name": "Focus Sed. TI./TI.Plus 2.0 16V Flex  Aut"
+    },
+    {
+      "code": "7687",
+      "name": "Focus Sedan 1.6 16V Flex 4p Aut."
+    },
+    {
+      "code": "804",
+      "name": "Focus Sedan 1.6/1.6 Flex 8V/16V 4p Mec."
+    },
+    {
+      "code": "805",
+      "name": "Focus Sedan 1.8 16V 115cv 4p"
+    },
+    {
+      "code": "806",
+      "name": "Focus Sedan 2.0 16V/2.0 16V Flex 4p"
+    },
+    {
+      "code": "807",
+      "name": "Focus Sedan 2.0 16V/2.0 16V Flex 4p Aut."
+    },
+    {
+      "code": "5451",
+      "name": "Focus TITA/TITA Plus 2.0  Flex 5p Aut."
+    },
+    {
+      "code": "5452",
+      "name": "Focus TITANIUM 2.0 16V Flex 5p Mec."
+    },
+    {
+      "code": "808",
+      "name": "Furglaine 3.6"
+    },
+    {
+      "code": "809",
+      "name": "Furglaine 3.9 Diesel"
+    },
+    {
+      "code": "810",
+      "name": "Furglaine Chateaux/Exec. 3.9 Diesel"
+    },
+    {
+      "code": "10006",
+      "name": "Fusion 2.5 16V 193cv Aut. (Híbrido)"
+    },
+    {
+      "code": "6381",
+      "name": "Fusion 2.5L I-VCT Flex Aut."
+    },
+    {
+      "code": "7826",
+      "name": "Fusion SE 2.5 I-VCT Flex 16V Aut."
+    },
+    {
+      "code": "7755",
+      "name": "Fusion SEL 2.0 Ecobo. 16V 248cv Aut."
+    },
+    {
+      "code": "4061",
+      "name": "Fusion SEL 2.3 16V  162cv Aut."
+    },
+    {
+      "code": "4922",
+      "name": "Fusion SEL 2.5 16V 173cv Aut."
+    },
+    {
+      "code": "5622",
+      "name": "Fusion SEL 3.0 V6  24V 243cv Aut."
+    },
+    {
+      "code": "4923",
+      "name": "Fusion SEL 3.0 V6 AWD 24V 243cv Aut."
+    },
+    {
+      "code": "10007",
+      "name": "Fusion Titanium 2.0 145cv Aut. (Híbrido)"
+    },
+    {
+      "code": "6324",
+      "name": "Fusion Titanium 2.0 GTDI Eco. Awd Aut."
+    },
+    {
+      "code": "6382",
+      "name": "Fusion Titanium 2.0 GTDI Eco. Fwd Aut."
+    },
+    {
+      "code": "811",
+      "name": "Ibiza 3.9 Furgão Diesel"
+    },
+    {
+      "code": "812",
+      "name": "Ibiza Chat./Exec. 3.9 Diesel"
+    },
+    {
+      "code": "4514",
+      "name": "Ka 1.0 8V/1.0 8V ST Flex 3p"
+    },
+    {
+      "code": "8744",
+      "name": "Ka 1.0 FREESTYLE 12V Flex 5p Mec."
+    },
+    {
+      "code": "8149",
+      "name": "Ka 1.0 S TiVCT Flex 5p"
+    },
+    {
+      "code": "6915",
+      "name": "Ka 1.0 SE/SE Plus TiVCT Flex 5p"
+    },
+    {
+      "code": "6914",
+      "name": "Ka 1.0 SEL TiVCT Flex 5p"
+    },
+    {
+      "code": "8122",
+      "name": "Ka 1.0 TECNO 12V Flex 5p"
+    },
+    {
+      "code": "4789",
+      "name": "Ka 1.0 TECNO 8V Flex 3p"
+    },
+    {
+      "code": "813",
+      "name": "Ka 1.0i 3p"
+    },
+    {
+      "code": "8745",
+      "name": "Ka 1.5 100 Anos Flex 5p Aut."
+    },
+    {
+      "code": "8401",
+      "name": "Ka 1.5 FreeStyle 12V Flex 5p Aut."
+    },
+    {
+      "code": "8402",
+      "name": "Ka 1.5 FreeStyle 12V Flex 5p Mec."
+    },
+    {
+      "code": "8440",
+      "name": "Ka 1.5 SE 12V Flex 5p Aut."
+    },
+    {
+      "code": "8441",
+      "name": "Ka 1.5 SE 12V Flex 5p Mec."
+    },
+    {
+      "code": "8442",
+      "name": "Ka 1.5 SE Plus 12V Flex 5p Aut."
+    },
+    {
+      "code": "8443",
+      "name": "Ka 1.5 SE Plus 12V Flex 5p Mec."
+    },
+    {
+      "code": "6916",
+      "name": "Ka 1.5 SE/SE PLUS 16V Flex 5p"
+    },
+    {
+      "code": "8444",
+      "name": "Ka 1.5 Sedan SE 12V Flex 4p Aut."
+    },
+    {
+      "code": "8445",
+      "name": "Ka 1.5 Sedan SE 12V Flex 4p Mec."
+    },
+    {
+      "code": "8446",
+      "name": "Ka 1.5 Sedan SE Plus 12V Flex 4p Aut."
+    },
+    {
+      "code": "8447",
+      "name": "Ka 1.5 Sedan SE Plus 12V Flex 4p Mec."
+    },
+    {
+      "code": "8746",
+      "name": "Ka 1.5 Sedan SEL 12V Flex 4p Aut."
+    },
+    {
+      "code": "8448",
+      "name": "Ka 1.5 Sedan SEL 12V Flex 4p Mec."
+    },
+    {
+      "code": "8403",
+      "name": "Ka 1.5 Sedan TITANIUM 12V Flex 4p Aut."
+    },
+    {
+      "code": "8449",
+      "name": "Ka 1.5 TITANIUM 12V Flex 5p Aut."
+    },
+    {
+      "code": "4515",
+      "name": "Ka 1.6 8V Flex 3p"
+    },
+    {
+      "code": "4790",
+      "name": "Ka 1.6 TECNO 8V Flex 3p"
+    },
+    {
+      "code": "814",
+      "name": "Ka Action 1.6 MPI 8V 95cv"
+    },
+    {
+      "code": "815",
+      "name": "Ka Black 1.0 MPI 8v 65cv"
+    },
+    {
+      "code": "816",
+      "name": "Ka Black 1.6 MPI 8v 95cv"
+    },
+    {
+      "code": "817",
+      "name": "Ka CLX 1.3i 3p"
+    },
+    {
+      "code": "818",
+      "name": "Ka GL 1.0i Zetec Rocam"
+    },
+    {
+      "code": "819",
+      "name": "Ka GL Image 1.0i/ 1.0i Zetec Rocam"
+    },
+    {
+      "code": "820",
+      "name": "Ka Image 1.0i"
+    },
+    {
+      "code": "3887",
+      "name": "Ka MP3 1.0 MPI 8V 65cv"
+    },
+    {
+      "code": "3888",
+      "name": "Ka MP3 1.6 MPI 8V 95cv"
+    },
+    {
+      "code": "6917",
+      "name": "Ka SEL 1.5 16V Flex 5p"
+    },
+    {
+      "code": "5623",
+      "name": "Ka Sport 1.6 8V Flex 3p"
+    },
+    {
+      "code": "821",
+      "name": "Ka Street 1.0i"
+    },
+    {
+      "code": "7905",
+      "name": "Ka TRAIL 1.0 12V Flex Mec. 5p"
+    },
+    {
+      "code": "7904",
+      "name": "Ka TRAIL 1.5 16V Flex Mec. 5p"
+    },
+    {
+      "code": "822",
+      "name": "Ka Tecno 1.0i 8v Zetec Rocam"
+    },
+    {
+      "code": "823",
+      "name": "Ka XR 1.6 MPI 8V"
+    },
+    {
+      "code": "6919",
+      "name": "Ka+ Sedan 1.0 SE/SE PLUS TiVCT Flex 4p"
+    },
+    {
+      "code": "6918",
+      "name": "Ka+ Sedan 1.0 SEL TiCVT Flex 4p"
+    },
+    {
+      "code": "8123",
+      "name": "Ka+ Sedan 1.5 ADVANCED 16V Flex 4p"
+    },
+    {
+      "code": "6920",
+      "name": "Ka+ Sedan 1.5 SE/SE PLUS 16V Flex 4p"
+    },
+    {
+      "code": "6921",
+      "name": "Ka+ Sedan 1.5 SEL 16V Flex 4p"
+    },
+    {
+      "code": "11505",
+      "name": "Maverick L. Black 2.0 EcoBoost AWD Aut."
+    },
+    {
+      "code": "12281",
+      "name": "Maverick Lariat 2.0 EcoBoost AWD Aut."
+    },
+    {
+      "code": "9744",
+      "name": "Maverick Lariat FX4 2.0 EcoBoost Aut."
+    },
+    {
+      "code": "11775",
+      "name": "Maverick Lariat Hybrid 2.5 AWD Aut."
+    },
+    {
+      "code": "11776",
+      "name": "Maverick Lariat Hybrid 2.5 FWD Aut."
+    },
+    {
+      "code": "11506",
+      "name": "Maverick Tremor 2.0 EcoBoost 4WD Aut."
+    },
+    {
+      "code": "824",
+      "name": "Mondeo CLX 1.8 4p e 5p"
+    },
+    {
+      "code": "825",
+      "name": "Mondeo CLX 1.8i SW"
+    },
+    {
+      "code": "826",
+      "name": "Mondeo CLX 2.0i 4p Aut"
+    },
+    {
+      "code": "827",
+      "name": "Mondeo CLX 2.0i 4p Mec"
+    },
+    {
+      "code": "828",
+      "name": "Mondeo CLX 2.0i SW Aut"
+    },
+    {
+      "code": "829",
+      "name": "Mondeo CLX 2.0i SW Mec"
+    },
+    {
+      "code": "834",
+      "name": "Mondeo GLX 2.0 16V 4p Aut"
+    },
+    {
+      "code": "835",
+      "name": "Mondeo GLX 2.0 4p e 5p"
+    },
+    {
+      "code": "836",
+      "name": "Mondeo GLX 2.0i SW Mec./ Aut."
+    },
+    {
+      "code": "830",
+      "name": "Mondeo Ghia 2.0 16V 143cv 4p Aut"
+    },
+    {
+      "code": "831",
+      "name": "Mondeo Ghia 2.0 16V 143cv 4p Mec"
+    },
+    {
+      "code": "832",
+      "name": "Mondeo Ghia 2.5 V6 Aut"
+    },
+    {
+      "code": "833",
+      "name": "Mondeo Ghia 2.5 V6 Mec"
+    },
+    {
+      "code": "837",
+      "name": "Mustang 3.8 V6"
+    },
+    {
+      "code": "838",
+      "name": "Mustang 3.8 V6 Conv."
+    },
+    {
+      "code": "8987",
+      "name": "Mustang Black Shadow 5.0 V8"
+    },
+    {
+      "code": "839",
+      "name": "Mustang Cobra 5.7 V8"
+    },
+    {
+      "code": "11612",
+      "name": "Mustang Dark Horse 5.0 V8 Aut."
+    },
+    {
+      "code": "11613",
+      "name": "Mustang GT Performance 5.0 V8 Aut."
+    },
+    {
+      "code": "11614",
+      "name": "Mustang GT Performance 5.0 V8 Mec."
+    },
+    {
+      "code": "8238",
+      "name": "Mustang GT Premium 5.0 V8"
+    },
+    {
+      "code": "840",
+      "name": "Mustang GT V8"
+    },
+    {
+      "code": "841",
+      "name": "Mustang GT V8 Conversível"
+    },
+    {
+      "code": "9354",
+      "name": "Mustang MACH 1 5.0 V8"
+    },
+    {
+      "code": "10868",
+      "name": "Mustang Mach-E GT Performance (Elétrico)"
+    },
+    {
+      "code": "842",
+      "name": "Pampa 4x4 Jeep GL / L 1.6"
+    },
+    {
+      "code": "844",
+      "name": "Pampa GL 1.6/ 1.8"
+    },
+    {
+      "code": "843",
+      "name": "Pampa Ghia 1.6/1.8/DUO"
+    },
+    {
+      "code": "845",
+      "name": "Pampa L 1.6"
+    },
+    {
+      "code": "846",
+      "name": "Pampa L 1.8i / 1.8"
+    },
+    {
+      "code": "847",
+      "name": "Pampa S 1.8"
+    },
+    {
+      "code": "848",
+      "name": "Probe 2.0/2.2"
+    },
+    {
+      "code": "849",
+      "name": "Probe GT 2.5 V6"
+    },
+    {
+      "code": "850",
+      "name": "Ranger 2.5 4x2 CD TB Diesel"
+    },
+    {
+      "code": "851",
+      "name": "Ranger 2.5 4x2 CE Diesel"
+    },
+    {
+      "code": "852",
+      "name": "Ranger 2.5 4x2 TB Diesel"
+    },
+    {
+      "code": "853",
+      "name": "Ranger 2.5 4x4 CD TB Diesel"
+    },
+    {
+      "code": "854",
+      "name": "Ranger 2.5 4x4 CE TB Diesel"
+    },
+    {
+      "code": "855",
+      "name": "Ranger 2.5 4x4 TB Diesel"
+    },
+    {
+      "code": "856",
+      "name": "Ranger 2.5i CD"
+    },
+    {
+      "code": "857",
+      "name": "Ranger 2.5i CE"
+    },
+    {
+      "code": "858",
+      "name": "Ranger 2.5i CS"
+    },
+    {
+      "code": "11234",
+      "name": "Ranger Black 2.0 4x2 CD TB Diesel Aut."
+    },
+    {
+      "code": "9359",
+      "name": "Ranger Black 2.2 4x2 CD Diesel Aut."
+    },
+    {
+      "code": "9772",
+      "name": "Ranger FX4 3.2 20V 4x4 CD Diesel Aut."
+    },
+    {
+      "code": "4998",
+      "name": "Ranger Limited 2.3 150cv CD"
+    },
+    {
+      "code": "6163",
+      "name": "Ranger Limited 2.5 16V 4x2 CD Flex"
+    },
+    {
+      "code": "859",
+      "name": "Ranger Limited 3.0 PSE 4x4 CD TB Diesel"
+    },
+    {
+      "code": "10761",
+      "name": "Ranger Limited 3.0 V6 4x4 CD TB Die. Aut"
+    },
+    {
+      "code": "10741",
+      "name": "Ranger Limited 3.2 4x4 CD Diesel Aut."
+    },
+    {
+      "code": "10762",
+      "name": "Ranger Limited+ 3.0 V6 4x4 CD TB Die Aut"
+    },
+    {
+      "code": "10891",
+      "name": "Ranger Raptor 3.0 V6 Bi-Turbo 4WD AUT."
+    },
+    {
+      "code": "6746",
+      "name": "Ranger SPORT 2.5 Flex 16V 4x2 CS"
+    },
+    {
+      "code": "8079",
+      "name": "Ranger SPORTRAC 2.2 16V 4x4 CD Dies Aut."
+    },
+    {
+      "code": "862",
+      "name": "Ranger STX 4.0 CS/ CE"
+    },
+    {
+      "code": "860",
+      "name": "Ranger Splash CE"
+    },
+    {
+      "code": "861",
+      "name": "Ranger Splash CS"
+    },
+    {
+      "code": "9080",
+      "name": "Ranger Storm 3.2 20V 4x4 CD Diesel Aut."
+    },
+    {
+      "code": "6525",
+      "name": "Ranger TROPICAB 2.5 16V 4X2 Flex"
+    },
+    {
+      "code": "6526",
+      "name": "Ranger TROPICAB 3.2 20V 4X4 TB Diesel"
+    },
+    {
+      "code": "6527",
+      "name": "Ranger TROPIVAN 2.5 16V 4X2 Flex"
+    },
+    {
+      "code": "6528",
+      "name": "Ranger TROPIVAN 3.2 20V 4X4 TB Dies.Aut."
+    },
+    {
+      "code": "6529",
+      "name": "Ranger TROPIVAN 3.2 20V 4X4 TB Diesel"
+    },
+    {
+      "code": "5365",
+      "name": "Ranger TROPIVAN XLT 2.3 16V 150cv"
+    },
+    {
+      "code": "5366",
+      "name": "Ranger TROPIVAN XLT 3.0 PSE 4x2 TB Dies."
+    },
+    {
+      "code": "5367",
+      "name": "Ranger TROPIVAN XLT 3.0 PSE 4x4 TB Dies."
+    },
+    {
+      "code": "12032",
+      "name": "Ranger XL 2.0 4x4 CD Aut."
+    },
+    {
+      "code": "10828",
+      "name": "Ranger XL 2.0 4x4 CD Diesel Mec. "
+    },
+    {
+      "code": "12035",
+      "name": "Ranger XL 2.0 4x4 CS Aut."
+    },
+    {
+      "code": "12036",
+      "name": "Ranger XL 2.0 4x4 CS Mec."
+    },
+    {
+      "code": "12033",
+      "name": "Ranger XL 2.0 4x4 Chassi Aut."
+    },
+    {
+      "code": "12034",
+      "name": "Ranger XL 2.0 4x4 Chassi Mec."
+    },
+    {
+      "code": "7688",
+      "name": "Ranger XL 2.2 4x4 CD Diesel Mec."
+    },
+    {
+      "code": "7882",
+      "name": "Ranger XL 2.2 4x4 CS Diesel Mec."
+    },
+    {
+      "code": "863",
+      "name": "Ranger XL 2.3 16v 137cv 4x2 CD Repower."
+    },
+    {
+      "code": "864",
+      "name": "Ranger XL 2.3 16v 137cv 4x2 CE Repower."
+    },
+    {
+      "code": "865",
+      "name": "Ranger XL 2.3 16v 137cv 4x2 CS Repower."
+    },
+    {
+      "code": "866",
+      "name": "Ranger XL 2.3 CS"
+    },
+    {
+      "code": "867",
+      "name": "Ranger XL 2.8 8v 135cv 4x2 CD TB Diesel"
+    },
+    {
+      "code": "868",
+      "name": "Ranger XL 2.8 8v 135cv 4x2 CE TB Diesel"
+    },
+    {
+      "code": "869",
+      "name": "Ranger XL 2.8 8v 135cv 4x2 CS TB Diesel"
+    },
+    {
+      "code": "870",
+      "name": "Ranger XL 2.8 8v 135cv 4x4 CD TB Diesel"
+    },
+    {
+      "code": "871",
+      "name": "Ranger XL 2.8 8v 135cv 4x4 CE TB Diesel"
+    },
+    {
+      "code": "872",
+      "name": "Ranger XL 2.8 8v 135cv 4x4 CS TB Diesel"
+    },
+    {
+      "code": "3814",
+      "name": "Ranger XL 3.0 PSE 163cv 4x2 CD TB Diesel"
+    },
+    {
+      "code": "3815",
+      "name": "Ranger XL 3.0 PSE 163cv 4x2 CS TB Diesel"
+    },
+    {
+      "code": "3816",
+      "name": "Ranger XL 3.0 PSE 163cv 4x4 CD TB Diesel"
+    },
+    {
+      "code": "3817",
+      "name": "Ranger XL 3.0 PSE 163cv 4x4 CS TB Diesel"
+    },
+    {
+      "code": "873",
+      "name": "Ranger XL 4.0 12v V6 210cv 4x2 CS Repow."
+    },
+    {
+      "code": "874",
+      "name": "Ranger XL 4.0 CS"
+    },
+    {
+      "code": "10829",
+      "name": "Ranger XLS 2.0 4x2 CD Diesel Aut. "
+    },
+    {
+      "code": "10830",
+      "name": "Ranger XLS 2.0 4x4 CD Diesel Aut. "
+    },
+    {
+      "code": "8316",
+      "name": "Ranger XLS 2.2 4x2 CD Diesel Aut."
+    },
+    {
+      "code": "8049",
+      "name": "Ranger XLS 2.2 4x2 CD Diesel Mec."
+    },
+    {
+      "code": "7590",
+      "name": "Ranger XLS 2.2 4x4 CD Diesel Aut."
+    },
+    {
+      "code": "6693",
+      "name": "Ranger XLS 2.2 4x4 CD Diesel Mec."
+    },
+    {
+      "code": "875",
+      "name": "Ranger XLS 2.3 16V 145cv/150cv 4x2 CD"
+    },
+    {
+      "code": "876",
+      "name": "Ranger XLS 2.3 16V 145cv/150cv 4x2 CS"
+    },
+    {
+      "code": "6165",
+      "name": "Ranger XLS 2.5 16V 4x2 CD Flex"
+    },
+    {
+      "code": "6166",
+      "name": "Ranger XLS 2.5 16V 4x2 CS Flex"
+    },
+    {
+      "code": "877",
+      "name": "Ranger XLS 2.8 8V 135cv 4x2 CD TB Diesel"
+    },
+    {
+      "code": "878",
+      "name": "Ranger XLS 2.8 8V 135cv 4x2 CS TB Diesel"
+    },
+    {
+      "code": "879",
+      "name": "Ranger XLS 2.8 8V 135cv 4x4 CS TB Diesel"
+    },
+    {
+      "code": "880",
+      "name": "Ranger XLS 2.8/2.8 Storm  4x4 CD TB Dies"
+    },
+    {
+      "code": "881",
+      "name": "Ranger XLS 3.0 PSE 163cv 4x2 CD TB Dies."
+    },
+    {
+      "code": "882",
+      "name": "Ranger XLS 3.0 PSE 163cv 4x2 CS TB Dies."
+    },
+    {
+      "code": "883",
+      "name": "Ranger XLS 3.0 PSE 163cv 4x4 CD TB Dies."
+    },
+    {
+      "code": "4848",
+      "name": "Ranger XLS 3.0 PSE Storm 4x4 CD TB Dies."
+    },
+    {
+      "code": "10831",
+      "name": "Ranger XLS 3.0 V6 4x4 CD Diesel Aut. "
+    },
+    {
+      "code": "6562",
+      "name": "Ranger XLS 3.2 20V 4x4 CD Diesel Aut."
+    },
+    {
+      "code": "6167",
+      "name": "Ranger XLS 3.2 20V 4x4 CD Diesel Mec."
+    },
+    {
+      "code": "6168",
+      "name": "Ranger XLS 3.2 20V 4x4 CS Diesel"
+    },
+    {
+      "code": "4474",
+      "name": "Ranger XLS SPORT 2.3 16V 150cv CS"
+    },
+    {
+      "code": "4291",
+      "name": "Ranger XLT 2.3 16V 150cv CD Repower."
+    },
+    {
+      "code": "884",
+      "name": "Ranger XLT 2.3 CS"
+    },
+    {
+      "code": "6169",
+      "name": "Ranger XLT 2.5 16V 4x2 CD Flex"
+    },
+    {
+      "code": "885",
+      "name": "Ranger XLT 2.5 4x2 CD Diesel"
+    },
+    {
+      "code": "886",
+      "name": "Ranger XLT 2.5 4x2 CE Diesel"
+    },
+    {
+      "code": "887",
+      "name": "Ranger XLT 2.5 4x2 CS Diesel"
+    },
+    {
+      "code": "888",
+      "name": "Ranger XLT 2.5 4x4 CD Diesel"
+    },
+    {
+      "code": "889",
+      "name": "Ranger XLT 2.5 4x4 CE TB Diesel"
+    },
+    {
+      "code": "890",
+      "name": "Ranger XLT 2.5 4x4 CS TB Diesel"
+    },
+    {
+      "code": "891",
+      "name": "Ranger XLT 2.8 8v 135cv 4x2 CD TB Diesel"
+    },
+    {
+      "code": "892",
+      "name": "Ranger XLT 2.8 8v 135cv 4x4 CD TB Diesel"
+    },
+    {
+      "code": "893",
+      "name": "Ranger XLT 2.8 8v 135cv 4x4 CE TB Diesel"
+    },
+    {
+      "code": "894",
+      "name": "Ranger XLT 3.0 PSE 163cv 4x2 CD TB Dies."
+    },
+    {
+      "code": "895",
+      "name": "Ranger XLT 3.0 PSE 163cv 4x4 CD TB Dies."
+    },
+    {
+      "code": "10763",
+      "name": "Ranger XLT 3.0 V6 4x4 CD TB  Die. Aut."
+    },
+    {
+      "code": "6170",
+      "name": "Ranger XLT 3.2 20V 4x4 CD Diesel"
+    },
+    {
+      "code": "6171",
+      "name": "Ranger XLT 3.2 20V 4x4 CD Diesel Aut."
+    },
+    {
+      "code": "896",
+      "name": "Ranger XLT 4.0 12v V6 210cv 4x4 CD Repow"
+    },
+    {
+      "code": "897",
+      "name": "Ranger XLT 4.0 12v V6 210cv 4x4 CE Repow"
+    },
+    {
+      "code": "898",
+      "name": "Ranger XLT 4.0 4x2 CE"
+    },
+    {
+      "code": "899",
+      "name": "Ranger XLT 4.0 4x2 CS"
+    },
+    {
+      "code": "900",
+      "name": "Ranger XLT 4.0 4x4 CD"
+    },
+    {
+      "code": "901",
+      "name": "Ranger XLT 4.0 4x4 CE"
+    },
+    {
+      "code": "902",
+      "name": "Ranger XLT 4.0 4x4 CS"
+    },
+    {
+      "code": "903",
+      "name": "Ranger XLT Limit./L.Cent. 2.8 CD TB Dies"
+    },
+    {
+      "code": "905",
+      "name": "Royale GL 1.8/1.8i  2p e 4p"
+    },
+    {
+      "code": "906",
+      "name": "Royale GL 2.0/2.0i 2p e 4p"
+    },
+    {
+      "code": "904",
+      "name": "Royale Ghia 2.0/2.0i 2p e 4p"
+    },
+    {
+      "code": "9163",
+      "name": "TERRITORY SEL 1.5 GTDi EcoBoost Aut."
+    },
+    {
+      "code": "9164",
+      "name": "TERRITORY Titanium 1.5 GTDi EcoBo. Aut."
+    },
+    {
+      "code": "6202",
+      "name": "TRANSIT Chassi 2.2 TDCI Diesel"
+    },
+    {
+      "code": "5247",
+      "name": "TRANSIT Chassi 2.4 TDCI Diesel"
+    },
+    {
+      "code": "11110",
+      "name": "TRANSIT Chassi 350E 2.0 EcoBlue Diesel"
+    },
+    {
+      "code": "11111",
+      "name": "TRANSIT Chassi 470E 2.0 EcoBlue Diesel"
+    },
+    {
+      "code": "10638",
+      "name": "TRANSIT Furgão 2.0 Longo Turbo Die Aut."
+    },
+    {
+      "code": "9840",
+      "name": "TRANSIT Furgão 2.0 Longo Turbo Diesel "
+    },
+    {
+      "code": "11653",
+      "name": "TRANSIT Furgão 2.0 Medio Turbo Aut."
+    },
+    {
+      "code": "11470",
+      "name": "TRANSIT Furgão 2.0 Medio Turbo Diesel"
+    },
+    {
+      "code": "6383",
+      "name": "TRANSIT Furgão 2.2 TDCI Curto Diesel"
+    },
+    {
+      "code": "6296",
+      "name": "TRANSIT Furgão 2.2 TDCI Longa Diesel"
+    },
+    {
+      "code": "5884",
+      "name": "TRANSIT Furgão 2.2 TDCI Longo Jumbo Dies"
+    },
+    {
+      "code": "4838",
+      "name": "TRANSIT Furgão 3330 2.4 TDCI Curto Dies."
+    },
+    {
+      "code": "4839",
+      "name": "TRANSIT Furgão 3550 2.4 TDCI Longo Dies."
+    },
+    {
+      "code": "10639",
+      "name": "TRANSIT Minibus 15 Lug. 2.0 16V Die Aut."
+    },
+    {
+      "code": "9650",
+      "name": "TRANSIT Minibus 15 Lug. 2.0 16V Diesel"
+    },
+    {
+      "code": "10640",
+      "name": "TRANSIT Minibus 18 Lug. 2.0 16V Die Aut."
+    },
+    {
+      "code": "9651",
+      "name": "TRANSIT Minibus 18 Lug. 2.0 16V Diesel"
+    },
+    {
+      "code": "10641",
+      "name": "TRANSIT Minibus Vidrada 2.0 16V Die Aut."
+    },
+    {
+      "code": "9652",
+      "name": "TRANSIT Minibus Vidrada 2.0 16V Diesel"
+    },
+    {
+      "code": "6203",
+      "name": "TRANSIT Van 3550 2.2 TDCI 14/16lug. Dies"
+    },
+    {
+      "code": "4840",
+      "name": "TRANSIT Van 3550 2.4 TDCI 14lug. Diesel"
+    },
+    {
+      "code": "907",
+      "name": "Taurus GL 3.0 V6"
+    },
+    {
+      "code": "908",
+      "name": "Taurus GL SW 3.0 V6 24V"
+    },
+    {
+      "code": "909",
+      "name": "Taurus L/LX 3.0 V6"
+    },
+    {
+      "code": "910",
+      "name": "Taurus LX SW 3.0 V6 24V"
+    },
+    {
+      "code": "911",
+      "name": "Taurus SHO 3.0 V6"
+    },
+    {
+      "code": "912",
+      "name": "Thunderbird SC 3.8 V6"
+    },
+    {
+      "code": "914",
+      "name": "Verona GL 1.8i / LX 1.8i 4p"
+    },
+    {
+      "code": "915",
+      "name": "Verona GLX 1.8 (Modelo antigo)"
+    },
+    {
+      "code": "916",
+      "name": "Verona GLX 1.8i / 1.8 4p"
+    },
+    {
+      "code": "917",
+      "name": "Verona GLX 2.0i / 2.0 4p"
+    },
+    {
+      "code": "913",
+      "name": "Verona Ghia 2.0i 4p"
+    },
+    {
+      "code": "918",
+      "name": "Verona LX 1.6 (Modelo antigo)"
+    },
+    {
+      "code": "919",
+      "name": "Verona LX 1.8 (Modelo antigo)"
+    },
+    {
+      "code": "920",
+      "name": "Verona S 2.0i 4p"
+    },
+    {
+      "code": "922",
+      "name": "Versailles GL 1.8i / 1.8 2p e 4p"
+    },
+    {
+      "code": "923",
+      "name": "Versailles GL 2.0i / 2.0 2p e 4p"
+    },
+    {
+      "code": "921",
+      "name": "Versailles Ghia 2.0i / 2.0 2p e 4p"
+    },
+    {
+      "code": "924",
+      "name": "Windstar GL"
+    },
+    {
+      "code": "925",
+      "name": "Windstar LX"
+    }
+  ],
+  "/cars/brands/22/models/4257/years": [
+    {
+      "code": "2006-1",
+      "name": "2006 Gasolina"
+    },
+    {
+      "code": "2007-1",
+      "name": "2007 Gasolina"
+    },
+    {
+      "code": "2008-1",
+      "name": "2008 Gasolina"
+    },
+    {
+      "code": "2009-1",
+      "name": "2009 Gasolina"
+    },
+    {
+      "code": "2010-1",
+      "name": "2010 Gasolina"
+    },
+    {
+      "code": "2011-1",
+      "name": "2011 Gasolina"
+    },
+    {
+      "code": "2012-1",
+      "name": "2012 Gasolina"
+    }
+  ],
+  "/cars/brands/22/models/4257/years/2012-1": {
+    "vehicleType": 1,
+    "price": "R$ 41.152,00",
+    "brand": "Ford",
+    "model": "EcoSport XLT 2.0/ 2.0 Flex 16V 5p Aut.",
+    "modelYear": 2012,
+    "fuel": "Gasolina",
+    "codeFipe": "003320-0",
+    "referenceMonth": "dezembro de 2026",
+    "fuelAcronym": "G"
+  },
+  "lookup:ford|ecosport|xlt 2.0 flex|2012|1": {
+    "price": 41152.0,
+    "name": "Ford EcoSport XLT 2.0/ 2.0 Flex 16V 5p Aut. (2012)",
+    "code": "003320-0",
+    "ref_month": "dezembro de 2026"
+  },
+  "/cars/brands/25/models": [
+    {
+      "code": "1241",
+      "name": "Accord Coupe EX"
+    },
+    {
+      "code": "1246",
+      "name": "Accord SW EX"
+    },
+    {
+      "code": "1247",
+      "name": "Accord SW LX"
+    },
+    {
+      "code": "9600",
+      "name": "Accord Sedan 2.0 TB 16V Aut. (Híbrido)"
+    },
+    {
+      "code": "5211",
+      "name": "Accord Sedan EX 2.0 16V 156cv Aut."
+    },
+    {
+      "code": "1242",
+      "name": "Accord Sedan EX 2.4/2.3/ 2.2 16V"
+    },
+    {
+      "code": "1243",
+      "name": "Accord Sedan EX 2.7/3.0 24V"
+    },
+    {
+      "code": "4641",
+      "name": "Accord Sedan EX 3.5 V6 24V"
+    },
+    {
+      "code": "1244",
+      "name": "Accord Sedan EXR"
+    },
+    {
+      "code": "1245",
+      "name": "Accord Sedan LX  2.2/2.4 16V"
+    },
+    {
+      "code": "3889",
+      "name": "Accord Sedan LX 2.0 16V 150/156cv Aut."
+    },
+    {
+      "code": "8520",
+      "name": "Accord Sedan Touring 2.0 TB 16V Aut."
+    },
+    {
+      "code": "10964",
+      "name": "CITY Hatchback EX 1.5 Flex 16V Aut."
+    },
+    {
+      "code": "9732",
+      "name": "CITY Hatchback EXL 1.5 Flex 16V Aut."
+    },
+    {
+      "code": "10965",
+      "name": "CITY Hatchback LX 1.5 Flex 16V Aut."
+    },
+    {
+      "code": "12309",
+      "name": "CITY Hatchback RS 1.5 Flex 16V Aut."
+    },
+    {
+      "code": "9733",
+      "name": "CITY Hatchback Touring 1.5 Flex 16V Aut"
+    },
+    {
+      "code": "11634",
+      "name": "CITY Hatchback Touring Sport 1.5 16V Aut"
+    },
+    {
+      "code": "5372",
+      "name": "CITY Sedan DX 1.5 Flex 16V Aut."
+    },
+    {
+      "code": "5373",
+      "name": "CITY Sedan DX 1.5 Flex 16V Mec."
+    },
+    {
+      "code": "4971",
+      "name": "CITY Sedan EX 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "4972",
+      "name": "CITY Sedan EX 1.5 Flex 16V 4p Mec."
+    },
+    {
+      "code": "4973",
+      "name": "CITY Sedan EXL 1.5 Flex  16V 4p Aut."
+    },
+    {
+      "code": "4974",
+      "name": "CITY Sedan EXL 1.5 Flex 16V 4p Mec."
+    },
+    {
+      "code": "4975",
+      "name": "CITY Sedan LX 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "4976",
+      "name": "CITY Sedan LX 1.5 Flex 16V 4p Mec."
+    },
+    {
+      "code": "8212",
+      "name": "CITY Sedan Personal 1.5 Flex 16V Aut."
+    },
+    {
+      "code": "6534",
+      "name": "CITY Sedan SPORT 1.5 FLEX 16V 4p Mec."
+    },
+    {
+      "code": "9678",
+      "name": "CITY Sedan Touring 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "1270",
+      "name": "CR-V 2.0 16V Aut."
+    },
+    {
+      "code": "1271",
+      "name": "CR-V 2.0 16V Mec."
+    },
+    {
+      "code": "1272",
+      "name": "CR-V 2.4 16V 156cv Aut. 4p"
+    },
+    {
+      "code": "4629",
+      "name": "CR-V EXL 2.0 16V 4WD/2.0 Flexone Aut."
+    },
+    {
+      "code": "6535",
+      "name": "CR-V EXL 2.0 Flexone 16V 2WD Aut."
+    },
+    {
+      "code": "5929",
+      "name": "CR-V LX 2.0 16V 2WD Mec."
+    },
+    {
+      "code": "4630",
+      "name": "CR-V LX 2.0 16V 2WD/2.0 Flexone Aut."
+    },
+    {
+      "code": "8282",
+      "name": "CR-V Touring 1.5 16V 4WD 5p Aut."
+    },
+    {
+      "code": "10985",
+      "name": "CR-V Touring 2.0 16V AWD Aut.(Híbrido)"
+    },
+    {
+      "code": "1249",
+      "name": "Civic CRX/ Targa VTi"
+    },
+    {
+      "code": "1248",
+      "name": "Civic Coupe EX/ EXS 1.6 16V 2p"
+    },
+    {
+      "code": "8281",
+      "name": "Civic Coupe Si 1.5 TB 16V 208cv Mec. 2p"
+    },
+    {
+      "code": "7036",
+      "name": "Civic Coupe Si 2.4 16V 206cv Mec. 2p"
+    },
+    {
+      "code": "1252",
+      "name": "Civic Hatch DX"
+    },
+    {
+      "code": "1253",
+      "name": "Civic Hatch LSi"
+    },
+    {
+      "code": "1254",
+      "name": "Civic Hatch LX Aut."
+    },
+    {
+      "code": "1255",
+      "name": "Civic Hatch Si"
+    },
+    {
+      "code": "1256",
+      "name": "Civic Hatch VTi"
+    },
+    {
+      "code": "4090",
+      "name": "Civic Sed LX 1.8 Aut 4p"
+    },
+    {
+      "code": "5149",
+      "name": "Civic Sed. LXL/ LXL SE 1.8 Flex 16V Aut."
+    },
+    {
+      "code": "5148",
+      "name": "Civic Sed. LXL/LXL SE 1.8 Flex 16V Mec."
+    },
+    {
+      "code": "10366",
+      "name": "Civic Sed.Touring 2.0 16V Aut. (Híbrido)"
+    },
+    {
+      "code": "1258",
+      "name": "Civic Sedan EX 1.6 16V Aut. 4p (nacion.)"
+    },
+    {
+      "code": "1259",
+      "name": "Civic Sedan EX 1.6 16V Mec. 4p (nacion.)"
+    },
+    {
+      "code": "1260",
+      "name": "Civic Sedan EX 1.7 16V 130cv Aut. 4p"
+    },
+    {
+      "code": "1261",
+      "name": "Civic Sedan EX 1.7 16v 130cv Mec. 4p"
+    },
+    {
+      "code": "7692",
+      "name": "Civic Sedan EX 2.0 Flex 16V Aut.4p"
+    },
+    {
+      "code": "1250",
+      "name": "Civic Sedan EX/ EXS 1.6 Mec. 4p"
+    },
+    {
+      "code": "1251",
+      "name": "Civic Sedan EX/ EXS Aut. 4p/ Del-Sol 2p"
+    },
+    {
+      "code": "7693",
+      "name": "Civic Sedan EXL 2.0 Flex 16V Aut.4p"
+    },
+    {
+      "code": "6325",
+      "name": "Civic Sedan EXR 2.0 Flexone 16V Aut. 4p"
+    },
+    {
+      "code": "4009",
+      "name": "Civic Sedan EXS 1.8/1.8 Flex 16V Aut. 4p"
+    },
+    {
+      "code": "1257",
+      "name": "Civic Sedan LX 1.5/1.6"
+    },
+    {
+      "code": "1262",
+      "name": "Civic Sedan LX 1.6 16V Aut. 4p"
+    },
+    {
+      "code": "1263",
+      "name": "Civic Sedan LX 1.6 16V Mec. 4p"
+    },
+    {
+      "code": "1264",
+      "name": "Civic Sedan LX 1.7 16V 115cv Mec. 4p"
+    },
+    {
+      "code": "8779",
+      "name": "Civic Sedan LX 2.0 Flex 16V Aut. 4p"
+    },
+    {
+      "code": "1265",
+      "name": "Civic Sedan LX/LXL 1.7 16V 115cv Aut. 4p"
+    },
+    {
+      "code": "1266",
+      "name": "Civic Sedan LXB 1.6 16V 4p"
+    },
+    {
+      "code": "1267",
+      "name": "Civic Sedan LXB 1.7 16V 115cv"
+    },
+    {
+      "code": "1268",
+      "name": "Civic Sedan LXL 1.7 16V 130cv Aut 4p"
+    },
+    {
+      "code": "1269",
+      "name": "Civic Sedan LXL 1.7 16V 130cv Mec 4p"
+    },
+    {
+      "code": "6326",
+      "name": "Civic Sedan LXR 2.0 Flexone 16V Aut. 4p"
+    },
+    {
+      "code": "4010",
+      "name": "Civic Sedan LXS 1.8/1.8 Flex 16V Aut. 4p"
+    },
+    {
+      "code": "4011",
+      "name": "Civic Sedan LXS 1.8/1.8 Flex 16V Mec. 4p"
+    },
+    {
+      "code": "7694",
+      "name": "Civic Sedan SPORT 2.0 Flex 16V Aut.4p"
+    },
+    {
+      "code": "7695",
+      "name": "Civic Sedan SPORT 2.0 Flex 16V Mec.4p"
+    },
+    {
+      "code": "4292",
+      "name": "Civic Sedan Si 2.0 16V  192cv 4p"
+    },
+    {
+      "code": "7696",
+      "name": "Civic Sedan TOURING 1.5 Turbo 16V Aut.4p"
+    },
+    {
+      "code": "10727",
+      "name": "Civic Type-R 2.0 Turbo 16V"
+    },
+    {
+      "code": "6613",
+      "name": "Fit CX 1.4 Flex 16V 5p Aut."
+    },
+    {
+      "code": "6614",
+      "name": "Fit CX 1.4 Flex 16V 5p Mec."
+    },
+    {
+      "code": "5468",
+      "name": "Fit DX 1.4 Flex 16V 5p Aut."
+    },
+    {
+      "code": "5469",
+      "name": "Fit DX 1.4 Flex 16V 5p Mec."
+    },
+    {
+      "code": "6779",
+      "name": "Fit DX 1.5 Flexone 16V 5p Aut."
+    },
+    {
+      "code": "6780",
+      "name": "Fit DX 1.5 Flexone 16V 5p Mec."
+    },
+    {
+      "code": "1274",
+      "name": "Fit EX/ S 1.5/ EX 1.5 Flex 16V 5p Mec."
+    },
+    {
+      "code": "10815",
+      "name": "Fit EX/S 1.5 Flex/Flexone 16V 5p Aut."
+    },
+    {
+      "code": "4800",
+      "name": "Fit EXL 1.5 Flex 16V 5p Mec"
+    },
+    {
+      "code": "4799",
+      "name": "Fit EXL 1.5 Flex/Flexone 16V 5p Aut"
+    },
+    {
+      "code": "1275",
+      "name": "Fit LX 1.4/ 1.4 Flex 8V/16V 5p Aut."
+    },
+    {
+      "code": "1276",
+      "name": "Fit LX 1.4/ 1.4 Flex 8V/16V 5p Mec."
+    },
+    {
+      "code": "6781",
+      "name": "Fit LX 1.5 Flexone 16V 5p Aut."
+    },
+    {
+      "code": "6782",
+      "name": "Fit LX 1.5 Flexone 16V 5p Mec."
+    },
+    {
+      "code": "1277",
+      "name": "Fit LXL 1.4/ 1.4 Flex 8V/16V 5p Aut."
+    },
+    {
+      "code": "1278",
+      "name": "Fit LXL 1.4/ 1.4 Flex 8V/16V 5p Mec."
+    },
+    {
+      "code": "8050",
+      "name": "Fit Personal 1.5 Flexone 16V 5p Aut."
+    },
+    {
+      "code": "6270",
+      "name": "Fit Twist 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "6271",
+      "name": "Fit Twist 1.5 Flex 16V 5p Mec."
+    },
+    {
+      "code": "10216",
+      "name": "HR-V Advance 1.5  Flex TB 16V 5p Aut."
+    },
+    {
+      "code": "10217",
+      "name": "HR-V EX 1.5 Flex Sensing 16V 5p Aut."
+    },
+    {
+      "code": "7150",
+      "name": "HR-V EX 1.8 Flexone 16V 5p Aut."
+    },
+    {
+      "code": "11726",
+      "name": "HR-V EXL 1.5 Flex Sensing 16V 5p Aut."
+    },
+    {
+      "code": "7151",
+      "name": "HR-V EXL 1.8 Flexone 16V 5p Aut."
+    },
+    {
+      "code": "7152",
+      "name": "HR-V LX 1.8 Flexone 16V 5p Aut."
+    },
+    {
+      "code": "7153",
+      "name": "HR-V LX 1.8 Flexone 16V 5p Mec."
+    },
+    {
+      "code": "10218",
+      "name": "HR-V Touring 1.5 Flex TB 16V 5p Aut."
+    },
+    {
+      "code": "7898",
+      "name": "HR-V Touring 1.8 Flexone 16V 5p Aut."
+    },
+    {
+      "code": "1279",
+      "name": "Odyssey EX Van Aut (6 lug.)"
+    },
+    {
+      "code": "1280",
+      "name": "Odyssey Van LX Aut (6 lug.)"
+    },
+    {
+      "code": "1281",
+      "name": "Passport EX"
+    },
+    {
+      "code": "1282",
+      "name": "Passport LX"
+    },
+    {
+      "code": "1283",
+      "name": "Passport PIck-Up 4x2"
+    },
+    {
+      "code": "12241",
+      "name": "Prelude Coupê 2.0 TB 16V Aut."
+    },
+    {
+      "code": "1284",
+      "name": "Prelude Coupê S 2.2"
+    },
+    {
+      "code": "1285",
+      "name": "Prelude Si"
+    },
+    {
+      "code": "7899",
+      "name": "WR-V EX 1.5 Flexone 16V 5p Aut."
+    },
+    {
+      "code": "7900",
+      "name": "WR-V EXL 1.5 Flexone 16V 5p Aut."
+    },
+    {
+      "code": "9195",
+      "name": "WR-V LX 1.5 Flexone 16V 5p Aut."
+    },
+    {
+      "code": "10894",
+      "name": "ZR-V Touring 2.0 16V 5p Aut."
+    }
+  ],
+  "/cars/brands/25/models/1275/years": [
+    {
+      "code": "2004-1",
+      "name": "2004 Gasolina"
+    },
+    {
+      "code": "2005-1",
+      "name": "2005 Gasolina"
+    },
+    {
+      "code": "2006-1",
+      "name": "2006 Gasolina"
+    },
+    {
+      "code": "2007-1",
+      "name": "2007 Gasolina"
+    },
+    {
+      "code": "2008-1",
+      "name": "2008 Gasolina"
+    },
+    {
+      "code": "2009-1",
+      "name": "2009 Gasolina"
+    },
+    {
+      "code": "2010-1",
+      "name": "2010 Gasolina"
+    },
+    {
+      "code": "2011-1",
+      "name": "2011 Gasolina"
+    },
+    {
+      "code": "2012-1",
+      "name": "2012 Gasolina"
+    },
+    {
+      "code": "2013-1",
+      "name": "2013 Gasolina"
+    },
+    {
+      "code": "2014-1",
+      "name": "2014 Gasolina"
+    }
+  ],
+  "/cars/brands/25/models/1275/years/2011-1": {
+    "vehicleType": 1,
+    "price": "R$ 43.851,00",
+    "brand": "Honda",
+    "model": "Fit LX 1.4/ 1.4 Flex 8V/16V 5p Aut.",
+    "modelYear": 2011,
+    "fuel": "Gasolina",
+    "codeFipe": "014040-6",
+    "referenceMonth": "dezembro de 2026",
+    "fuelAcronym": "G"
+  },
+  "lookup:honda|fit|lx flex|2011|1": {
+    "price": 43851.0,
+    "name": "Honda Fit LX 1.4/ 1.4 Flex 8V/16V 5p Aut. (2011)",
+    "code": "014040-6",
+    "ref_month": "dezembro de 2026"
+  },
+  "/cars/brands/43/models": [
+    {
+      "code": "1781",
+      "name": "350Z 3.5 V6 280cv/ 312cv 2p"
+    },
+    {
+      "code": "1782",
+      "name": "Altima GXE 2.4 16V"
+    },
+    {
+      "code": "1783",
+      "name": "Altima SE 2.4 16V"
+    },
+    {
+      "code": "6644",
+      "name": "ALTIMA SL 2.5 16V 4p Aut."
+    },
+    {
+      "code": "1784",
+      "name": "AX 6.5D Turbo Diesel"
+    },
+    {
+      "code": "1785",
+      "name": "D-21 Pick-Up CD 4x2/4x4 2.7 Diesel"
+    },
+    {
+      "code": "1786",
+      "name": "D-21 Pick-Up CS 4x2/4x4 2.7 Diesel"
+    },
+    {
+      "code": "8551",
+      "name": "Frontier ATTAC.CD 4x4 2.3 Bi-TB Die. Aut"
+    },
+    {
+      "code": "1787",
+      "name": "Frontier AX 3.2 CD Diesel"
+    },
+    {
+      "code": "1788",
+      "name": "Frontier AX CD 4x4 2.5 TB Interc. Diesel"
+    },
+    {
+      "code": "1789",
+      "name": "Frontier DX 3.2 CD Diesel"
+    },
+    {
+      "code": "5626",
+      "name": "Frontier LE ATTACK CD 4x4 2.5 TB Die.Aut"
+    },
+    {
+      "code": "7887",
+      "name": "Frontier LE CD 4x4 2.3 Bi-TB Diesel Aut."
+    },
+    {
+      "code": "4262",
+      "name": "Frontier LE CD 4x4 2.5 TB dies.(Import.)"
+    },
+    {
+      "code": "4775",
+      "name": "Frontier LE CD 4x4 2.5 TB Diesel Aut."
+    },
+    {
+      "code": "4776",
+      "name": "Frontier LE CD 4x4 2.5 TB Diesel Mec."
+    },
+    {
+      "code": "9832",
+      "name": "Frontier PLATI. CD  2.3 Bi-TB Dies.Aut."
+    },
+    {
+      "code": "6756",
+      "name": "Frontier PLATINUM CD 4x4 2.5 TB Diesel"
+    },
+    {
+      "code": "9792",
+      "name": "Frontier PRO4X CD 4x4 2.3 Bi-TB Die. Aut"
+    },
+    {
+      "code": "6394",
+      "name": "Frontier S CD 4x2 2.5 TB Diesel"
+    },
+    {
+      "code": "8636",
+      "name": "Frontier S CD 4x4 2.3 TB Diesel Mec."
+    },
+    {
+      "code": "6395",
+      "name": "Frontier S CD 4x4 2.5 TB Diesel"
+    },
+    {
+      "code": "5627",
+      "name": "Frontier SE ATTACK CD 4x2 2.5 TB Diesel"
+    },
+    {
+      "code": "5628",
+      "name": "Frontier SE ATTACK CD 4x4 2.5 TB Diesel"
+    },
+    {
+      "code": "8132",
+      "name": "Frontier SE CD 4x4 2.3 Bi-TB Diesel Aut."
+    },
+    {
+      "code": "1790",
+      "name": "Frontier SE Serrana CD 4x4 2.8 TB Dies"
+    },
+    {
+      "code": "4408",
+      "name": "Frontier SE Vibe CD 2.8 TDI Dies."
+    },
+    {
+      "code": "1792",
+      "name": "Frontier SE/ SE ONE CD 4x2 2.8 TDI Dies"
+    },
+    {
+      "code": "4777",
+      "name": "Frontier SE/SE Strik CD 4x2 2.5 TB Dies."
+    },
+    {
+      "code": "4778",
+      "name": "Frontier SE/SE Strik CD 4x4 2.5 TB Dies."
+    },
+    {
+      "code": "1791",
+      "name": "Frontier SE/SE Strik/ONE CD 4x4 2.8 Dies"
+    },
+    {
+      "code": "4519",
+      "name": "Frontier SEL CD 4x4 2.5 TB Diesel"
+    },
+    {
+      "code": "4520",
+      "name": "Frontier SEL CD 4x4 2.5 TB Diesel Aut."
+    },
+    {
+      "code": "6241",
+      "name": "Frontier SL CD 4x4 2.5TB Diesel Aut"
+    },
+    {
+      "code": "6967",
+      "name": "Frontier SV AT. CD 4x4 2.5 TB Dies. Aut."
+    },
+    {
+      "code": "6243",
+      "name": "Frontier SV AT.CD 4x4 2.5 TB Diesel Mec."
+    },
+    {
+      "code": "6242",
+      "name": "Frontier SV ATTACK CD 4x2 2.5 TB Diesel"
+    },
+    {
+      "code": "5135",
+      "name": "Frontier XE  CD 4x4 2.5 TB Diesel"
+    },
+    {
+      "code": "1793",
+      "name": "Frontier XE ATTACK CD 2.8 TDI Diesel"
+    },
+    {
+      "code": "4779",
+      "name": "Frontier XE CD 4x2 2.5 TB Diesel"
+    },
+    {
+      "code": "8552",
+      "name": "Frontier XE CD 4x4 2.3 Bi-TB Diesel Aut."
+    },
+    {
+      "code": "1794",
+      "name": "Frontier XE CS 4x2 2.8 TB Interc. Dies."
+    },
+    {
+      "code": "1795",
+      "name": "Frontier XE/ XE TIT. CD 4x2 2.8 TDI Dies"
+    },
+    {
+      "code": "1796",
+      "name": "Frontier XE/ XE TIT. CD 4x4 2.8 TDI Dies"
+    },
+    {
+      "code": "9632",
+      "name": "Frontier X-GEAR CD 4x4 2.3 Bi-TB Die.Aut"
+    },
+    {
+      "code": "7805",
+      "name": "GT-R 3.8 V6 BiTurbo Aut."
+    },
+    {
+      "code": "1797",
+      "name": "Infinit 3.0"
+    },
+    {
+      "code": "11795",
+      "name": "Kait Active 1.6 16v Aut."
+    },
+    {
+      "code": "11917",
+      "name": "Kait Advance 1.6 16v Aut."
+    },
+    {
+      "code": "11796",
+      "name": "Kait Advance Plus 1.6 16v Aut."
+    },
+    {
+      "code": "11797",
+      "name": "Kait Exclusive 1.6 16v Aut."
+    },
+    {
+      "code": "11918",
+      "name": "Kait Sense 1.6 16v Aut."
+    },
+    {
+      "code": "11798",
+      "name": "Kait Sense Plus 1.6 16v Aut."
+    },
+    {
+      "code": "10139",
+      "name": "KICKS Active 1.6 16V Flex Aut."
+    },
+    {
+      "code": "9334",
+      "name": "KICKS Active S 1.6 16V Flex Aut."
+    },
+    {
+      "code": "11499",
+      "name": "KICKS Advance 1.0 Turbo Flex Aut."
+    },
+    {
+      "code": "9335",
+      "name": "KICKS Advance 1.6 16V Flex Aut."
+    },
+    {
+      "code": "11799",
+      "name": "KICKS Exclusive 1.0 Turbo Flex Aut."
+    },
+    {
+      "code": "9336",
+      "name": "KICKS Exclusive 1.6 16V Flex Aut."
+    },
+    {
+      "code": "11501",
+      "name": "KICKS Platinum 1.0 Turbo Flex Aut."
+    },
+    {
+      "code": "11343",
+      "name": "KICKS Play Active Plus 1.6 16V Flex Aut."
+    },
+    {
+      "code": "11344",
+      "name": "KICKS Play Advance Plus 1.6 16V Flex Aut"
+    },
+    {
+      "code": "11345",
+      "name": "KICKS Play Sense 1.6 16V Flex Aut."
+    },
+    {
+      "code": "7669",
+      "name": "KICKS Rio 2016 1.6 16V FlexStar 5p Aut."
+    },
+    {
+      "code": "8020",
+      "name": "KICKS S 1.6 16V Flex 5p Aut."
+    },
+    {
+      "code": "7982",
+      "name": "KICKS S 1.6 16V FlexStar 5p Mec."
+    },
+    {
+      "code": "9594",
+      "name": "KICKS S Direct 1.6 16V Flex 5p Aut."
+    },
+    {
+      "code": "11502",
+      "name": "KICKS Sense 1.0 Turbo Flex Aut."
+    },
+    {
+      "code": "9337",
+      "name": "KICKS Sense 1.6 16V Flex Aut."
+    },
+    {
+      "code": "9338",
+      "name": "KICKS Sense 1.6 16V Flex Mec."
+    },
+    {
+      "code": "7670",
+      "name": "KICKS SL 1.6 16V FlexStar 5p Aut."
+    },
+    {
+      "code": "8867",
+      "name": "KICKS Special Ed. 1.6 16V Flex 5p Aut."
+    },
+    {
+      "code": "8927",
+      "name": "KICKS Special Ed.1.6 16V Flex 5p Mec."
+    },
+    {
+      "code": "7983",
+      "name": "KICKS SV 1.6 16V FlexStar 5p Aut."
+    },
+    {
+      "code": "7839",
+      "name": "KICKS SV Limited 1.6 16V Flex 5p Aut."
+    },
+    {
+      "code": "8637",
+      "name": "KICKS UCL 1.6 16V Flex 5p Aut."
+    },
+    {
+      "code": "9633",
+      "name": "KICKS XPlay 1.6 16V Flex Aut."
+    },
+    {
+      "code": "1798",
+      "name": "King-Cab SE 4x4 3.0 V6"
+    },
+    {
+      "code": "8754",
+      "name": "LEAF Aut. (Elétrico)"
+    },
+    {
+      "code": "4864",
+      "name": "LIVINA 1.6 16V Flex Fuel 5p"
+    },
+    {
+      "code": "4866",
+      "name": "LIVINA 1.8 16V Flex Fuel Aut."
+    },
+    {
+      "code": "4982",
+      "name": "LIVINA GRAND 1.8 16V Flex Fuel Aut."
+    },
+    {
+      "code": "4983",
+      "name": "LIVINA GRAND 1.8 16V Flex Fuel Mec."
+    },
+    {
+      "code": "5253",
+      "name": "LIVINA GRAND S 1.8 16V Flex Fuel Aut."
+    },
+    {
+      "code": "5254",
+      "name": "LIVINA GRAND S 1.8 16V Flex Fuel Mec."
+    },
+    {
+      "code": "4984",
+      "name": "LIVINA GRAND SL 1.8 16V Flex Fuel Aut."
+    },
+    {
+      "code": "4985",
+      "name": "LIVINA GRAND SL 1.8 16V Flex Fuel Mec"
+    },
+    {
+      "code": "5474",
+      "name": "LIVINA NIGHT&DAY 1.6 16V Flex Fuel Mec."
+    },
+    {
+      "code": "5255",
+      "name": "LIVINA S 1.6 16V Flex Fuel Mec."
+    },
+    {
+      "code": "5256",
+      "name": "LIVINA S 1.8 16V Flex Fuel Aut."
+    },
+    {
+      "code": "4865",
+      "name": "LIVINA SL 1.6 16V Flex Fuel 5p"
+    },
+    {
+      "code": "4867",
+      "name": "LIVINA SL 1.8 16V Flex Fuel Aut."
+    },
+    {
+      "code": "5036",
+      "name": "LIVINA X-GEAR 1.6 16V Flex Fuel Mec."
+    },
+    {
+      "code": "5257",
+      "name": "LIVINA X-GEAR S 1.6 16V Flex Fuel"
+    },
+    {
+      "code": "5037",
+      "name": "LIVINA X-GEAR SL 1.6 16V Flex Fuel Mec."
+    },
+    {
+      "code": "5038",
+      "name": "LIVINA X-GEAR SL/X-GEAR 1.8 Flex F. Aut."
+    },
+    {
+      "code": "7266",
+      "name": "MARCH 1.0 12V Flex 5p"
+    },
+    {
+      "code": "7622",
+      "name": "MARCH 1.0 12V FlexStart 5p"
+    },
+    {
+      "code": "5643",
+      "name": "MARCH 1.0 16V Flex Fuel 5p"
+    },
+    {
+      "code": "6302",
+      "name": "MARCH Rio2016 1.0 Flex Fuel 5p"
+    },
+    {
+      "code": "6303",
+      "name": "MARCH Rio2016 1.6 Flex Fuel 5p"
+    },
+    {
+      "code": "7164",
+      "name": "MARCH S 1.0 12V Flex 5p"
+    },
+    {
+      "code": "5644",
+      "name": "MARCH S 1.0 16V Flex Fuel 5p"
+    },
+    {
+      "code": "5691",
+      "name": "MARCH S 1.6 16V Flex Fuel 5p"
+    },
+    {
+      "code": "7709",
+      "name": "MARCH S 1.6 16V FlexStart 5p"
+    },
+    {
+      "code": "6841",
+      "name": "MARCH SL 1.6 16V Flex Fuel 5p"
+    },
+    {
+      "code": "7623",
+      "name": "MARCH SL 1.6 16V FlexStart 5p Aut."
+    },
+    {
+      "code": "7624",
+      "name": "MARCH SL 1.6 16V FlexStart 5p Mec."
+    },
+    {
+      "code": "5693",
+      "name": "MARCH SR 1.6 16V Flex Fuel 5p"
+    },
+    {
+      "code": "7165",
+      "name": "MARCH SV 1.0 12V Flex 5p"
+    },
+    {
+      "code": "6842",
+      "name": "MARCH SV 1.0 16V Flex Fuel 5p"
+    },
+    {
+      "code": "5692",
+      "name": "MARCH SV 1.6 16V Flex Fuel"
+    },
+    {
+      "code": "7625",
+      "name": "MARCH SV 1.6 16V FlexStart 5p Aut."
+    },
+    {
+      "code": "7626",
+      "name": "MARCH SV 1.6 16V FlexStart 5p Mec."
+    },
+    {
+      "code": "1799",
+      "name": "Maxima 30G/ GLE 3.0 V6 24V"
+    },
+    {
+      "code": "1800",
+      "name": "Maxima 30GV  Limited 3.0 V6 24V"
+    },
+    {
+      "code": "1801",
+      "name": "Maxima 30GV/30GV Aero/ GV 3.0 V6 24V"
+    },
+    {
+      "code": "1802",
+      "name": "Maxima 30J"
+    },
+    {
+      "code": "1803",
+      "name": "Maxima GXE 3.0"
+    },
+    {
+      "code": "1804",
+      "name": "Maxima SE 3.0 V6"
+    },
+    {
+      "code": "1805",
+      "name": "Micra 1.0"
+    },
+    {
+      "code": "4193",
+      "name": "MURANO SE 3.5 V6 24V 231cv Aut"
+    },
+    {
+      "code": "1806",
+      "name": "NX 2000"
+    },
+    {
+      "code": "1807",
+      "name": "NX 2000 Targa 2.0"
+    },
+    {
+      "code": "1808",
+      "name": "Pathfinder LE 2.5 16V TDI Diesel Aut"
+    },
+    {
+      "code": "1809",
+      "name": "Pathfinder LE 4.0 V6 24V 266cv Aut"
+    },
+    {
+      "code": "4577",
+      "name": "Pathfinder SE 2.5 16V TDI Diesel Aut."
+    },
+    {
+      "code": "1810",
+      "name": "Pathfinder SE 3.3 V6 12V"
+    },
+    {
+      "code": "4578",
+      "name": "Pathfinder SE 4.0 V6 24V 266cv Aut."
+    },
+    {
+      "code": "1811",
+      "name": "Pathfinder SE 4x4 3.0 12V Aut./Mec."
+    },
+    {
+      "code": "1812",
+      "name": "Pathfinder SE Luxo 3.3 V6 12V"
+    },
+    {
+      "code": "1813",
+      "name": "Pathfinder SE Luxo 3.5 V6 24V 243cv"
+    },
+    {
+      "code": "1814",
+      "name": "Pathfinder SE Titanium 3.3 V6 12V"
+    },
+    {
+      "code": "1815",
+      "name": "Pathfinder XE 2.7 TB Diesel"
+    },
+    {
+      "code": "1816",
+      "name": "Pathfinder XE 4x4"
+    },
+    {
+      "code": "1817",
+      "name": "Pick-Up CD AX/ DX 4x4 Diesel"
+    },
+    {
+      "code": "1818",
+      "name": "Pick-Up CS DX 4x4 Diesel"
+    },
+    {
+      "code": "1819",
+      "name": "Pick-Up King Cab DX 2.7 4x2 Diesel"
+    },
+    {
+      "code": "1820",
+      "name": "Primera GXE 2.0 16V"
+    },
+    {
+      "code": "1821",
+      "name": "Quest GXE/ GLE/ SER"
+    },
+    {
+      "code": "1822",
+      "name": "Quest XE 3.0 V6"
+    },
+    {
+      "code": "4294",
+      "name": "Sentra 2.0/ 2.0 Flex Fuel 16V Aut."
+    },
+    {
+      "code": "4295",
+      "name": "Sentra 2.0/ 2.0 Flex Fuel 16V Mec."
+    },
+    {
+      "code": "10570",
+      "name": "Sentra Advance 2.0 16V Aut."
+    },
+    {
+      "code": "10571",
+      "name": "Sentra Exclu. Int. Premium 2.0 16V Aut."
+    },
+    {
+      "code": "10572",
+      "name": "Sentra Exclusive 2.0 16V Aut."
+    },
+    {
+      "code": "1823",
+      "name": "Sentra GLE"
+    },
+    {
+      "code": "1824",
+      "name": "Sentra GSX/ EX"
+    },
+    {
+      "code": "1825",
+      "name": "Sentra GXE/ SER"
+    },
+    {
+      "code": "7595",
+      "name": "Sentra S 2.0 FlexStart 16V Aut."
+    },
+    {
+      "code": "4296",
+      "name": "Sentra S 2.0/ 2.0 Flex Fuel 16V Aut."
+    },
+    {
+      "code": "4297",
+      "name": "Sentra S 2.0/ 2.0 Flex Fuel 16V Mec."
+    },
+    {
+      "code": "6212",
+      "name": "Sentra SE 2.0 Flex 16V Aut."
+    },
+    {
+      "code": "7596",
+      "name": "Sentra SL 2.0 FlexStart 16V Aut."
+    },
+    {
+      "code": "4298",
+      "name": "Sentra SL 2.0/ 2.0 Flex Fuel 16V Aut."
+    },
+    {
+      "code": "5645",
+      "name": "Sentra SR 2.0 Flex Fuel 16V Aut."
+    },
+    {
+      "code": "5646",
+      "name": "Sentra SR 2.0 Flex Fuel 16V Mec."
+    },
+    {
+      "code": "6616",
+      "name": "Sentra SV 2.0 FlexStart 16V Aut."
+    },
+    {
+      "code": "5647",
+      "name": "Sentra UNIQUE 2.0 Flex Fuel 16V Aut."
+    },
+    {
+      "code": "1826",
+      "name": "Stanza XE 2.4 12V"
+    },
+    {
+      "code": "1827",
+      "name": "SX 240 2.4"
+    },
+    {
+      "code": "1828",
+      "name": "Terrano II SE 2.7 Diesel"
+    },
+    {
+      "code": "1829",
+      "name": "Terrano II SLX 2.7 Diesel"
+    },
+    {
+      "code": "4404",
+      "name": "TIIDA S 1.8/1.8 Flex 16V  Mec."
+    },
+    {
+      "code": "4405",
+      "name": "TIIDA S 1.8/1.8 Flex 16V Aut."
+    },
+    {
+      "code": "5311",
+      "name": "TIIDA Sedan 1.8 16V Flex Fuel 4p"
+    },
+    {
+      "code": "6188",
+      "name": "TIIDA Sedan 1.8 16V Flex Fuel 4p Aut."
+    },
+    {
+      "code": "4406",
+      "name": "TIIDA SL 1.8/1.8 Flex 16V  Mec."
+    },
+    {
+      "code": "4407",
+      "name": "TIIDA SL 1.8/1.8 Flex 16V Aut."
+    },
+    {
+      "code": "7166",
+      "name": "VERSA 1.0 12V FlexStart 4p Mec."
+    },
+    {
+      "code": "9231",
+      "name": "VERSA Advance 1.6 16V Flex Aut."
+    },
+    {
+      "code": "9232",
+      "name": "VERSA Exclusive 1.6 16V Flex Aut."
+    },
+    {
+      "code": "7167",
+      "name": "VERSA S 1.0 12V FlexStart 4p Mec."
+    },
+    {
+      "code": "5708",
+      "name": "VERSA S 1.6 16V Flex Fuel 4p Mec."
+    },
+    {
+      "code": "7627",
+      "name": "VERSA S 1.6 16V FlexStart 4p Mec."
+    },
+    {
+      "code": "9233",
+      "name": "VERSA Sense 1.6 16V Flex Aut."
+    },
+    {
+      "code": "9234",
+      "name": "VERSA Sense 1.6 16V Flex Mec."
+    },
+    {
+      "code": "5709",
+      "name": "VERSA SL 1.6 16V Flex Fuel 4p Mec."
+    },
+    {
+      "code": "7628",
+      "name": "VERSA SL 1.6 16V FlexStart 4p Aut."
+    },
+    {
+      "code": "7629",
+      "name": "VERSA SL 1.6 16V FlexStart 4p Mec."
+    },
+    {
+      "code": "9598",
+      "name": "VERSA SL Direct 1.6 16V Flex  Aut. "
+    },
+    {
+      "code": "9060",
+      "name": "VERSA Special Ed. 1.6 16V FlexStart Aut."
+    },
+    {
+      "code": "11086",
+      "name": "VERSA SR 1.6 16V Flex Aut."
+    },
+    {
+      "code": "5710",
+      "name": "VERSA SV 1.6 16V Flex Fuel 4p Mec."
+    },
+    {
+      "code": "7630",
+      "name": "VERSA SV 1.6 16V FlexStart 4p Aut."
+    },
+    {
+      "code": "7631",
+      "name": "VERSA SV 1.6 16V FlexStart 4p Mec."
+    },
+    {
+      "code": "7168",
+      "name": "VERSA UNIQUE 1.6 16V Flex 4p Mec."
+    },
+    {
+      "code": "7632",
+      "name": "VERSA UNIQUE 1.6 16V FlexStart 4p Aut."
+    },
+    {
+      "code": "9168",
+      "name": "VERSA V-DRIVE 1.0  12V Flex Mec."
+    },
+    {
+      "code": "9169",
+      "name": "VERSA V-DRIVE 1.6 16V Flex Mec."
+    },
+    {
+      "code": "9170",
+      "name": "VERSA V-DRIVE Esp.Ed. 1.6 16v Flex Aut."
+    },
+    {
+      "code": "9171",
+      "name": "VERSA V-DRIVE PLUS 1.6 16V Flex Aut."
+    },
+    {
+      "code": "9172",
+      "name": "VERSA V-DRIVE Premium 1.6 16v Flex Aut."
+    },
+    {
+      "code": "4120",
+      "name": "XTerra ECOTRIP 4x4 140cv 2.8 TB Int.Dies"
+    },
+    {
+      "code": "1830",
+      "name": "XTerra SE 4x4 2.8 132/140cv TB Int.Dies."
+    },
+    {
+      "code": "1831",
+      "name": "XTerra XE 4x4 2.8 132cv TB Int. Diesel"
+    },
+    {
+      "code": "1832",
+      "name": "X-TRAIL GX 2.5 16V 180cv 5p"
+    },
+    {
+      "code": "4736",
+      "name": "X-TRAIL LE 2.0 16V 138cv Aut."
+    },
+    {
+      "code": "4737",
+      "name": "X-TRAIL SE 2.0 16V 138cv Aut."
+    },
+    {
+      "code": "1833",
+      "name": "ZX 300 3.0 BI-Turbo"
+    }
+  ],
+  "/cars/brands/43/models/4294/years": [
+    {
+      "code": "2007-1",
+      "name": "2007 Gasolina"
+    },
+    {
+      "code": "2008-1",
+      "name": "2008 Gasolina"
+    },
+    {
+      "code": "2009-1",
+      "name": "2009 Gasolina"
+    },
+    {
+      "code": "2010-1",
+      "name": "2010 Gasolina"
+    },
+    {
+      "code": "2011-1",
+      "name": "2011 Gasolina"
+    },
+    {
+      "code": "2012-1",
+      "name": "2012 Gasolina"
+    },
+    {
+      "code": "2013-1",
+      "name": "2013 Gasolina"
+    }
+  ],
+  "/cars/brands/43/models/4294/years/2013-1": {
+    "vehicleType": 1,
+    "price": "R$ 38.820,00",
+    "brand": "Nissan",
+    "model": "Sentra 2.0/ 2.0 Flex Fuel 16V Aut.",
+    "modelYear": 2013,
+    "fuel": "Gasolina",
+    "codeFipe": "023061-8",
+    "referenceMonth": "dezembro de 2026",
+    "fuelAcronym": "G"
+  },
+  "lookup:nissan|sentra|20 s flex|2013|1": {
+    "price": 38820.0,
+    "name": "Nissan Sentra 2.0/ 2.0 Flex Fuel 16V Aut. (2013)",
+    "code": "023061-8",
+    "ref_month": "dezembro de 2026"
+  },
+  "/cars/brands/25/models/1275/years/2010-1": {
+    "vehicleType": 1,
+    "price": "R$ 42.781,00",
+    "brand": "Honda",
+    "model": "Fit LX 1.4/ 1.4 Flex 8V/16V 5p Aut.",
+    "modelYear": 2010,
+    "fuel": "Gasolina",
+    "codeFipe": "014040-6",
+    "referenceMonth": "dezembro de 2026",
+    "fuelAcronym": "G"
+  },
+  "lookup:honda|fit|lx flex|2010|1": {
+    "price": 42781.0,
+    "name": "Honda Fit LX 1.4/ 1.4 Flex 8V/16V 5p Aut. (2010)",
+    "code": "014040-6",
+    "ref_month": "dezembro de 2026"
+  },
+  "/cars/brands/56/models": [
+    {
+      "code": "2204",
+      "name": "Avalon XLS 3.0"
+    },
+    {
+      "code": "2205",
+      "name": "Band. Jipe 4x4 Sport 3.7 Diesel"
+    },
+    {
+      "code": "2206",
+      "name": "Band.Jipe Cap.de Aço Chas. Curto Diesel"
+    },
+    {
+      "code": "2207",
+      "name": "Band.Jipe Cap.de Aço Chas. Longo Diesel"
+    },
+    {
+      "code": "2208",
+      "name": "Band.Jipe Capota de Lona Diesel"
+    },
+    {
+      "code": "2209",
+      "name": "Band.Picape CD 2p Chassi Longo Diesel"
+    },
+    {
+      "code": "2210",
+      "name": "Band.Picape CD 4p Chassi Longo Diesel"
+    },
+    {
+      "code": "2211",
+      "name": "Band.Picape Chassi Curto Diesel"
+    },
+    {
+      "code": "2212",
+      "name": "Band.Picape Chassi Longo Diesel"
+    },
+    {
+      "code": "2213",
+      "name": "Camry LE"
+    },
+    {
+      "code": "2214",
+      "name": "Camry SW LE 2.2 16V"
+    },
+    {
+      "code": "2215",
+      "name": "Camry SW XLE 3.0 24V"
+    },
+    {
+      "code": "9969",
+      "name": "Camry XLE  2.5 16V Aut. (Híbrido)"
+    },
+    {
+      "code": "2216",
+      "name": "Camry XLE 3.0 24V 186cv"
+    },
+    {
+      "code": "4091",
+      "name": "Camry XLE 3.5 24V Aut."
+    },
+    {
+      "code": "2217",
+      "name": "Celica GT 2.2 16V"
+    },
+    {
+      "code": "2218",
+      "name": "Celica ST 1.8"
+    },
+    {
+      "code": "9300",
+      "name": "Corolla ALTIS/A.Premiu. 2.0 Flex 16V Aut"
+    },
+    {
+      "code": "9984",
+      "name": "Corolla Altis 1.8 16V Aut. (Híbrido)"
+    },
+    {
+      "code": "9985",
+      "name": "Corolla Altis Prem. 1.8 Aut. (Híbrido)"
+    },
+    {
+      "code": "9787",
+      "name": "Corolla Cross GR-S 2.0 16V Flex Aut."
+    },
+    {
+      "code": "9324",
+      "name": "Corolla Cross SE 1.8 16V Aut. (Híbrido)"
+    },
+    {
+      "code": "9325",
+      "name": "Corolla Cross XR 2.0 16V Flex Aut."
+    },
+    {
+      "code": "9326",
+      "name": "Corolla Cross XRE 2.0 16V Flex Aut."
+    },
+    {
+      "code": "9986",
+      "name": "Corolla Cross XRV 1.8 16V Aut. (Híbrido)"
+    },
+    {
+      "code": "9987",
+      "name": "Corolla Cross XRX 1.8 16V Aut. (Híbrido)"
+    },
+    {
+      "code": "10909",
+      "name": "Corolla Cross XRX 2.0 16V Flex Aut."
+    },
+    {
+      "code": "2220",
+      "name": "Corolla DX/ SW DX 1.6 16V"
+    },
+    {
+      "code": "7746",
+      "name": "Corolla Dynamic 2.0 Flex 16V Aut."
+    },
+    {
+      "code": "2221",
+      "name": "Corolla Fielder SW 1.8/1.8 XEi Flex Aut."
+    },
+    {
+      "code": "2222",
+      "name": "Corolla Fielder SW 1.8/1.8 XEi Flex Mec"
+    },
+    {
+      "code": "4166",
+      "name": "Corolla Fielder SW S  1.8 16V 136cv Aut"
+    },
+    {
+      "code": "4167",
+      "name": "Corolla Fielder SW S 1.8 16V 136cv Mec"
+    },
+    {
+      "code": "4348",
+      "name": "Corolla Fielder SW SE-G 1.8 Flex 16V Aut"
+    },
+    {
+      "code": "2219",
+      "name": "Corolla GLi 1.6 16V"
+    },
+    {
+      "code": "11635",
+      "name": "Corolla GLi 1.8 16V Aut."
+    },
+    {
+      "code": "5041",
+      "name": "Corolla GLi 1.8 Flex 16V  Aut."
+    },
+    {
+      "code": "5042",
+      "name": "Corolla GLi 1.8 Flex 16V Mec."
+    },
+    {
+      "code": "8839",
+      "name": "Corolla GLi 2.0 16V Flex Aut."
+    },
+    {
+      "code": "7214",
+      "name": "Corolla GLi Upper 1.8 Flex 16V Aut."
+    },
+    {
+      "code": "7558",
+      "name": "Corolla GLi Upper Black P. 1.8 Flex Aut."
+    },
+    {
+      "code": "12313",
+      "name": "Corolla GR 1.6 Turbo 4x4 Mec"
+    },
+    {
+      "code": "10751",
+      "name": "Corolla GR Circuit 1.6 Turbo 4x4 Mec"
+    },
+    {
+      "code": "10752",
+      "name": "Corolla GR Core 1.6 Turbo 4x4 Mec"
+    },
+    {
+      "code": "9301",
+      "name": "Corolla GR-Sport 2.0 Flex 16V Aut."
+    },
+    {
+      "code": "2223",
+      "name": "Corolla LE 1.8"
+    },
+    {
+      "code": "2224",
+      "name": "Corolla LE 2.2 16V"
+    },
+    {
+      "code": "4168",
+      "name": "Corolla S 1.8 16V 136cv Aut"
+    },
+    {
+      "code": "4169",
+      "name": "Corolla S 1.8 16V 136cv Mec"
+    },
+    {
+      "code": "2226",
+      "name": "Corolla SE-G 1.8 16V Mec."
+    },
+    {
+      "code": "2225",
+      "name": "Corolla SE-G 1.8/1.8 Flex 16V Aut."
+    },
+    {
+      "code": "2227",
+      "name": "Corolla SW LE 1.8/ XLi 1.6 16V"
+    },
+    {
+      "code": "2228",
+      "name": "Corolla WG"
+    },
+    {
+      "code": "2229",
+      "name": "Corolla XEi 1.8/1.8 Flex 16V Aut."
+    },
+    {
+      "code": "2230",
+      "name": "Corolla XEi 1.8/1.8 Flex 16V Mec."
+    },
+    {
+      "code": "5194",
+      "name": "Corolla XEi 2.0 Flex 16V Aut."
+    },
+    {
+      "code": "2231",
+      "name": "Corolla XLi 1.6 16V 110cv Aut."
+    },
+    {
+      "code": "2232",
+      "name": "Corolla XLi 1.6 16V 110cv Mec."
+    },
+    {
+      "code": "2233",
+      "name": "Corolla XLi 1.8/1.8 Flex 16V Aut."
+    },
+    {
+      "code": "2234",
+      "name": "Corolla XLi 1.8/1.8 Flex 16V Mec."
+    },
+    {
+      "code": "5939",
+      "name": "Corolla XRS 2.0 Flex 16V Aut."
+    },
+    {
+      "code": "2235",
+      "name": "Corona Aut."
+    },
+    {
+      "code": "2236",
+      "name": "Corona GLi Mec"
+    },
+    {
+      "code": "2237",
+      "name": "Corona Mec."
+    },
+    {
+      "code": "6245",
+      "name": "ETIOS 1.3 Flex 16V 5p Mec."
+    },
+    {
+      "code": "7559",
+      "name": "ETIOS CROSS 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "6651",
+      "name": "ETIOS CROSS 1.5 Flex 16V 5p Mec."
+    },
+    {
+      "code": "7711",
+      "name": "ETIOS PLATINUM 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "6872",
+      "name": "ETIOS PLATINUM 1.5 Flex 16V 5p Mec."
+    },
+    {
+      "code": "7712",
+      "name": "ETIOS PLATINUM Sed. 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "6873",
+      "name": "ETIOS PLATINUM Sed. 1.5 Flex 16V 4p Mec."
+    },
+    {
+      "code": "7747",
+      "name": "ETIOS READY! 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "7560",
+      "name": "ETIOS X 1.3 Flex 16V 5p Aut."
+    },
+    {
+      "code": "6246",
+      "name": "ETIOS X 1.3 Flex 16V 5p Mec."
+    },
+    {
+      "code": "8249",
+      "name": "ETIOS X Plus 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8250",
+      "name": "ETIOS X Plus 1.5 Flex 16V 5p Mec."
+    },
+    {
+      "code": "8251",
+      "name": "ETIOS X Plus Sedan 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "8252",
+      "name": "ETIOS X Plus Sedan 1.5 Flex 16V 4p Mec."
+    },
+    {
+      "code": "7561",
+      "name": "ETIOS X Sedan 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "6247",
+      "name": "ETIOS X Sedan 1.5 Flex 16V 4p Mec."
+    },
+    {
+      "code": "6248",
+      "name": "ETIOS XLS 1.5 Flex 16V 5p Mec."
+    },
+    {
+      "code": "7562",
+      "name": "ETIOS XLS 1.5 Flex 5p Aut."
+    },
+    {
+      "code": "7563",
+      "name": "ETIOS XLS Sedan 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "6249",
+      "name": "ETIOS XLS Sedan 1.5 Flex 16V 4p Mec."
+    },
+    {
+      "code": "6250",
+      "name": "ETIOS XS  1.3 Flex 16V 5p Mec."
+    },
+    {
+      "code": "7564",
+      "name": "ETIOS XS 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "6598",
+      "name": "ETIOS XS 1.5 Flex 16V 5p Mec."
+    },
+    {
+      "code": "7565",
+      "name": "ETIOS XS Sedan 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "6251",
+      "name": "ETIOS XS Sedan1.5 Flex 16V 4p Mec."
+    },
+    {
+      "code": "11849",
+      "name": "Hiace Furgão DX 2.8 TDI Aut."
+    },
+    {
+      "code": "11645",
+      "name": "Hiace Minibus DX 2.8 TDI 16L Aut."
+    },
+    {
+      "code": "2238",
+      "name": "Hilux 4x2 2.4 Diesel"
+    },
+    {
+      "code": "2239",
+      "name": "Hilux 4x2 2.8 Diesel"
+    },
+    {
+      "code": "2240",
+      "name": "Hilux CD 4x2 2.4 Diesel"
+    },
+    {
+      "code": "6310",
+      "name": "Hilux CD 4x4 2.7 16V Flex Mec."
+    },
+    {
+      "code": "11132",
+      "name": "Hilux CD 4x4 2.8  Diesel Aut."
+    },
+    {
+      "code": "2241",
+      "name": "Hilux CD 4x4 2.8 Diesel Mec."
+    },
+    {
+      "code": "10171",
+      "name": "Hilux CD Conquest 4x4 2.8  Die.Aut"
+    },
+    {
+      "code": "2242",
+      "name": "Hilux CD D4-D 4x2 2.5 16V 102cv TB Dies."
+    },
+    {
+      "code": "2243",
+      "name": "Hilux CD D4-D 4x4 2.5 16V 102cv TB Dies."
+    },
+    {
+      "code": "6076",
+      "name": "Hilux CD D4-D 4x4 3.0 TDI Dies. Mec."
+    },
+    {
+      "code": "2244",
+      "name": "Hilux CD DLX 4x2 2.8 Diesel"
+    },
+    {
+      "code": "2245",
+      "name": "Hilux CD DLX 4x4 2.8 Diesel"
+    },
+    {
+      "code": "2246",
+      "name": "Hilux CD DX 4x2 2.7 16V 142cv"
+    },
+    {
+      "code": "2247",
+      "name": "Hilux CD DX 4x2 3.0 8V 90cv Diesel"
+    },
+    {
+      "code": "2248",
+      "name": "Hilux CD DX 4x4 3.0 8V 90cv Diesel"
+    },
+    {
+      "code": "8554",
+      "name": "Hilux CD GR-S 4x4 2.8 TDI Dies. Aut."
+    },
+    {
+      "code": "9026",
+      "name": "Hilux CD GR-S 4x4 4.0 V6 234cv Aut."
+    },
+    {
+      "code": "7076",
+      "name": "Hilux CD Limited 4x4 3.0 TDI Diesel Aut."
+    },
+    {
+      "code": "5081",
+      "name": "Hilux CD SR 4x2 2.7 16V/2.7 Flex Aut."
+    },
+    {
+      "code": "4804",
+      "name": "Hilux CD SR 4x2 2.7 16V/2.7 Flex Mec."
+    },
+    {
+      "code": "7405",
+      "name": "Hilux CD SR 4x4 2.8 TDI Diesel Aut."
+    },
+    {
+      "code": "2249",
+      "name": "Hilux CD SR 4x4 3.0 8V 116cv TB Diesel"
+    },
+    {
+      "code": "2250",
+      "name": "Hilux CD SR 4x4 3.0 8V 90cv Diesel"
+    },
+    {
+      "code": "8110",
+      "name": "Hilux CD SR CHALL. 4x4 2.8 TDI Dies Aut."
+    },
+    {
+      "code": "2251",
+      "name": "Hilux CD SR D4-D 4x2 3.0 163cv TDI Dies."
+    },
+    {
+      "code": "2252",
+      "name": "Hilux CD SR D4-D 4x4 3.0  TDI Dies."
+    },
+    {
+      "code": "6036",
+      "name": "Hilux CD SR D4-D 4x4 3.0 TDI Dies Aut."
+    },
+    {
+      "code": "2253",
+      "name": "Hilux CD SR5 4x4 2.8 Diesel"
+    },
+    {
+      "code": "2254",
+      "name": "Hilux CD SRV 4x2 2.7 16V 142cv"
+    },
+    {
+      "code": "7046",
+      "name": "Hilux CD SRV 4x2 2.7 Flex 16V Aut."
+    },
+    {
+      "code": "2255",
+      "name": "Hilux CD SRV 4x2 3.0 8V 90cv Diesel"
+    },
+    {
+      "code": "5907",
+      "name": "Hilux CD SRV 4x4 2.7 Flex 16V Aut."
+    },
+    {
+      "code": "7406",
+      "name": "Hilux CD SRV 4x4 2.8 TDI Diesel Aut."
+    },
+    {
+      "code": "2256",
+      "name": "Hilux CD SRV 4x4 3.0 8V 116cv TB Diesel"
+    },
+    {
+      "code": "2257",
+      "name": "Hilux CD SRV D4-D 4x2 3.0 163cv TDI Dies"
+    },
+    {
+      "code": "2258",
+      "name": "Hilux CD SRV D4-D 4x4 3.0  TDI Dies"
+    },
+    {
+      "code": "2259",
+      "name": "Hilux CD SRV D4-D 4x4 3.0 TDI Diesel Aut"
+    },
+    {
+      "code": "7407",
+      "name": "Hilux CD SRX 4x4 2.8 TDI 16V Diesel Aut."
+    },
+    {
+      "code": "10172",
+      "name": "Hilux CD SRX Limited 4x4 2.8 TDI Die.Aut"
+    },
+    {
+      "code": "10926",
+      "name": "Hilux CD SRX Plus 4x4 2.8 TDI Die. Aut."
+    },
+    {
+      "code": "2261",
+      "name": "Hilux CS 4x4 2.4 Diesel"
+    },
+    {
+      "code": "11266",
+      "name": "Hilux CS 4x4 2.8 TDI Diesel Aut."
+    },
+    {
+      "code": "7409",
+      "name": "Hilux CS 4x4 2.8 TDI Diesel Mec."
+    },
+    {
+      "code": "2262",
+      "name": "Hilux CS D4-D 4x2 2.5 16V 102cv TB Dies."
+    },
+    {
+      "code": "2263",
+      "name": "Hilux CS D4-D 4x4 2.5 16V 102cv TB Dies."
+    },
+    {
+      "code": "6038",
+      "name": "Hilux CS D4-D 4x4 3.0 TDI Dies. Mec."
+    },
+    {
+      "code": "2264",
+      "name": "Hilux CS DLX 4x2 2.8 Diesel"
+    },
+    {
+      "code": "2265",
+      "name": "Hilux CS DLX 4x4 2.8 Diesel"
+    },
+    {
+      "code": "2266",
+      "name": "Hilux CS DX 4x2 2.7 16V 142cv"
+    },
+    {
+      "code": "2267",
+      "name": "Hilux CS DX 4x2 3.0 8V 90cv Diesel"
+    },
+    {
+      "code": "2268",
+      "name": "Hilux CS DX 4x4 3.0 8V 90cv Diesel"
+    },
+    {
+      "code": "2269",
+      "name": "Hilux CS SR5 4x4 2.8 Diesel"
+    },
+    {
+      "code": "2270",
+      "name": "Hilux CS SRV 4x2 2.7 16V 142cv"
+    },
+    {
+      "code": "11265",
+      "name": "Hilux Chassi 4x4 2.8 TDI Diesel Aut."
+    },
+    {
+      "code": "7408",
+      "name": "Hilux Chassi 4x4 2.8 TDI Diesel Mec."
+    },
+    {
+      "code": "2260",
+      "name": "Hilux Chassi D4-D 4x4 2.5 102cv TB Dies."
+    },
+    {
+      "code": "6037",
+      "name": "Hilux Chassi D4-D 4x4 3.0 TDI Dies. Mec."
+    },
+    {
+      "code": "2271",
+      "name": "Hilux SW4 2.7 16V"
+    },
+    {
+      "code": "2272",
+      "name": "Hilux SW4 3.4 V6"
+    },
+    {
+      "code": "2273",
+      "name": "Hilux SW4 4x4 2.4 8V"
+    },
+    {
+      "code": "2274",
+      "name": "Hilux SW4 4x4 2.8 Diesel"
+    },
+    {
+      "code": "2275",
+      "name": "Hilux SW4 4x4 3.0 12V V6"
+    },
+    {
+      "code": "2276",
+      "name": "Hilux SW4 4x4 3.0 24V V6"
+    },
+    {
+      "code": "2277",
+      "name": "Hilux SW4 4x4 3.0 8V TB Diesel"
+    },
+    {
+      "code": "9662",
+      "name": "Hilux SW4 Diamond 2.8 TB 4x4 Die. Aut."
+    },
+    {
+      "code": "9663",
+      "name": "Hilux SW4 GRS 2.8 TB 4x4 Diesel Aut."
+    },
+    {
+      "code": "4906",
+      "name": "Hilux SW4 SR 4x2 2.7/ 2.7 Flex 16V Aut."
+    },
+    {
+      "code": "4905",
+      "name": "Hilux SW4 SR 4x2 2.7/2.7 Flex 16V Mec."
+    },
+    {
+      "code": "6077",
+      "name": "Hilux SW4 SR D4-D 4x4 3.0 TDI Dies. Aut"
+    },
+    {
+      "code": "8111",
+      "name": "Hilux SW4 SRV 4x2 2.7 Flex 16V Aut."
+    },
+    {
+      "code": "4907",
+      "name": "Hilux SW4 SRV 4x4 4.0 V6 24V Aut."
+    },
+    {
+      "code": "3830",
+      "name": "Hilux SW4 SRV D4-D 4x4 3.0 TDI Dies. Aut"
+    },
+    {
+      "code": "3831",
+      "name": "Hilux SW4 SRV D4-D 4x4 3.0 TDI Dies. Mec"
+    },
+    {
+      "code": "7491",
+      "name": "Hilux SW4 SRX 4x4 2.8 TDI 16V Dies. Aut."
+    },
+    {
+      "code": "7492",
+      "name": "Hilux SW4 SRX 4x4 4.0 V6 24V Aut."
+    },
+    {
+      "code": "8299",
+      "name": "Hilux SW4 SRX Diamo. 4x4 2.8 TB Die Aut."
+    },
+    {
+      "code": "10927",
+      "name": "Hilux SW4 SRX Plat. 4x4 2.8 TB Die. Aut."
+    },
+    {
+      "code": "2278",
+      "name": "Land Cruiser 4WD 4.5 24V"
+    },
+    {
+      "code": "2279",
+      "name": "Land Cruiser Prado 3.0 4x4 TB Diesel Aut"
+    },
+    {
+      "code": "2280",
+      "name": "Land Cruiser Prado 3.0 4x4 TB Diesel Mec"
+    },
+    {
+      "code": "2281",
+      "name": "MR-2 Turbo 2.0"
+    },
+    {
+      "code": "10044",
+      "name": "PRIUS 1.8 16V 5p Aut. (Híbrido)"
+    },
+    {
+      "code": "2282",
+      "name": "Paseo"
+    },
+    {
+      "code": "2283",
+      "name": "Previa LE 2.4 16V"
+    },
+    {
+      "code": "2284",
+      "name": "Previa LX 2.5"
+    },
+    {
+      "code": "6470",
+      "name": "RAV4 2.0 4x2 16V Aut."
+    },
+    {
+      "code": "2285",
+      "name": "RAV4 2.0 4x4 16V Aut."
+    },
+    {
+      "code": "2286",
+      "name": "RAV4 2.0 4x4 16V Mec."
+    },
+    {
+      "code": "7124",
+      "name": "RAV4 2.0 HIGH 4x2 16V Aut."
+    },
+    {
+      "code": "7215",
+      "name": "RAV4 2.0 TOP 4x2 16V Aut."
+    },
+    {
+      "code": "5431",
+      "name": "RAV4 2.4 4x2 16V 170cv Aut."
+    },
+    {
+      "code": "3977",
+      "name": "RAV4 2.4 4x4 16V 170cv Aut."
+    },
+    {
+      "code": "6471",
+      "name": "RAV4 2.5 4x4 16V Aut."
+    },
+    {
+      "code": "11998",
+      "name": "RAV4 2.5 S 4x4  Aut. "
+    },
+    {
+      "code": "10057",
+      "name": "RAV4 2.5 S Connect 4x4  Aut. (Híbrido)"
+    },
+    {
+      "code": "11999",
+      "name": "RAV4 2.5 SX 4x4  Aut. "
+    },
+    {
+      "code": "10059",
+      "name": "RAV4 2.5 SX Connect 4x4  Aut. (Híbrido)"
+    },
+    {
+      "code": "11024",
+      "name": "RAV4 2.5 XSE 4x4 Aut. (Híbrido)"
+    },
+    {
+      "code": "2287",
+      "name": "Supra"
+    },
+    {
+      "code": "2288",
+      "name": "T-100 3.4 V6"
+    },
+    {
+      "code": "11888",
+      "name": "YARIS Cross XR 1.5 16V 5p Aut."
+    },
+    {
+      "code": "11855",
+      "name": "YARIS Cross XRE 1.5 16V 5p Aut."
+    },
+    {
+      "code": "11856",
+      "name": "YARIS Cross XRE 1.5 16V 5p Aut. (Híbrido)"
+    },
+    {
+      "code": "11857",
+      "name": "YARIS Cross XRX 1.5 16V 5p Aut."
+    },
+    {
+      "code": "11858",
+      "name": "YARIS Cross XRX 1.5 16V 5p Aut. (Híbrido)"
+    },
+    {
+      "code": "11933",
+      "name": "YARIS GR 1.6 Turbo 4x4 Aut."
+    },
+    {
+      "code": "11934",
+      "name": "YARIS GR 1.6 Turbo 4x4 Mec."
+    },
+    {
+      "code": "9216",
+      "name": "YARIS S 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8638",
+      "name": "YARIS X-WAY 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8942",
+      "name": "YARIS X-WAY Connect 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8358",
+      "name": "YARIS XL 1.3 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8359",
+      "name": "YARIS XL 1.3 Flex 16V 5p Mec."
+    },
+    {
+      "code": "9726",
+      "name": "YARIS XL 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8932",
+      "name": "YARIS XL Live 1.3 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8933",
+      "name": "YARIS XL Live 1.3 Flex 16V 5p Mec."
+    },
+    {
+      "code": "8934",
+      "name": "YARIS XL Live Sedan 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "8935",
+      "name": "YARIS XL Live Sedan 1.5 Flex 16V 4p Mec."
+    },
+    {
+      "code": "8936",
+      "name": "YARIS XL Plus Con. 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8937",
+      "name": "YARIS XL Plus Con. Sed. 1.5 Flex 16V Aut"
+    },
+    {
+      "code": "8360",
+      "name": "YARIS XL Plus T. Sed. 1.5 Flex 16V Aut."
+    },
+    {
+      "code": "8361",
+      "name": "YARIS XL Plus Tech 1.3 Flex 16V Aut."
+    },
+    {
+      "code": "8362",
+      "name": "YARIS XL Sedan 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "8363",
+      "name": "YARIS XL Sedan 1.5 Flex 16V 4p Mec."
+    },
+    {
+      "code": "8364",
+      "name": "YARIS XLS 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8938",
+      "name": "YARIS XLS Connect 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8939",
+      "name": "YARIS XLS Connect Sed. 1.5 Flex 16V Aut."
+    },
+    {
+      "code": "8365",
+      "name": "YARIS XLS Sedan 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "8366",
+      "name": "YARIS XS 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8940",
+      "name": "YARIS XS Connect 1.5 Flex 16V 5p Aut."
+    },
+    {
+      "code": "8941",
+      "name": "YARIS XS Connect Sedan 1.5 Flex 16V Aut."
+    },
+    {
+      "code": "8367",
+      "name": "YARIS XS Sedan 1.5 Flex 16V 4p Aut."
+    },
+    {
+      "code": "12108",
+      "name": "bZ4X AWD"
+    }
+  ],
+  "/cars/brands/56/models/9300/years": [
+    {
+      "code": "2010-5",
+      "name": "2010 Flex"
+    },
+    {
+      "code": "2011-5",
+      "name": "2011 Flex"
+    },
+    {
+      "code": "2012-5",
+      "name": "2012 Flex"
+    },
+    {
+      "code": "2013-5",
+      "name": "2013 Flex"
+    },
+    {
+      "code": "2014-5",
+      "name": "2014 Flex"
+    },
+    {
+      "code": "2015-5",
+      "name": "2015 Flex"
+    },
+    {
+      "code": "2016-5",
+      "name": "2016 Flex"
+    },
+    {
+      "code": "2017-5",
+      "name": "2017 Flex"
+    },
+    {
+      "code": "2018-5",
+      "name": "2018 Flex"
+    },
+    {
+      "code": "2019-5",
+      "name": "2019 Flex"
+    },
+    {
+      "code": "2020-5",
+      "name": "2020 Flex"
+    },
+    {
+      "code": "2021-5",
+      "name": "2021 Flex"
+    },
+    {
+      "code": "2022-5",
+      "name": "2022 Flex"
+    },
+    {
+      "code": "2023-5",
+      "name": "2023 Flex"
+    },
+    {
+      "code": "2024-5",
+      "name": "2024 Flex"
+    },
+    {
+      "code": "2025-5",
+      "name": "2025 Flex"
+    },
+    {
+      "code": "2026-5",
+      "name": "2026 Flex"
+    },
+    {
+      "code": "32000-5",
+      "name": "32000 Flex"
+    }
+  ],
+  "/cars/brands/56/models/7746/years": [
+    {
+      "code": "2017-5",
+      "name": "2017 Flex"
+    }
+  ],
+  "/cars/brands/56/models/11635/years": [
+    {
+      "code": "2026-6",
+      "name": "2026 Híbrido"
+    },
+    {
+      "code": "32000-6",
+      "name": "32000 Híbrido"
+    }
+  ],
+  "/cars/brands/56/models/5041/years": [
+    {
+      "code": "2010-5",
+      "name": "2010 Flex"
+    },
+    {
+      "code": "2011-5",
+      "name": "2011 Flex"
+    },
+    {
+      "code": "2012-5",
+      "name": "2012 Flex"
+    },
+    {
+      "code": "2013-5",
+      "name": "2013 Flex"
+    },
+    {
+      "code": "2014-5",
+      "name": "2014 Flex"
+    },
+    {
+      "code": "2015-5",
+      "name": "2015 Flex"
+    },
+    {
+      "code": "2016-5",
+      "name": "2016 Flex"
+    },
+    {
+      "code": "2017-5",
+      "name": "2017 Flex"
+    },
+    {
+      "code": "2018-5",
+      "name": "2018 Flex"
+    },
+    {
+      "code": "2019-5",
+      "name": "2019 Flex"
+    }
+  ],
+  "/cars/brands/56/models/8839/years": [
+    {
+      "code": "2020-5",
+      "name": "2020 Flex"
+    },
+    {
+      "code": "2021-5",
+      "name": "2021 Flex"
+    },
+    {
+      "code": "2022-5",
+      "name": "2022 Flex"
+    },
+    {
+      "code": "2023-5",
+      "name": "2023 Flex"
+    },
+    {
+      "code": "2024-5",
+      "name": "2024 Flex"
+    },
+    {
+      "code": "2025-5",
+      "name": "2025 Flex"
+    },
+    {
+      "code": "2026-5",
+      "name": "2026 Flex"
+    }
+  ],
+  "lookup:toyota|corolla|seg 18 vvt|2005|1": null,
+  "/cars/brands/26/models/7155/years": [
+    {
+      "code": "2015-5",
+      "name": "2015 Flex"
+    }
+  ],
+  "/cars/brands/26/models/7260/years": [
+    {
+      "code": "2015-5",
+      "name": "2015 Flex"
+    }
+  ],
+  "/cars/brands/26/models/8453/years": [
+    {
+      "code": "2019-5",
+      "name": "2019 Flex"
+    }
+  ],
+  "/cars/brands/26/models/8014/years": [
+    {
+      "code": "2018-5",
+      "name": "2018 Flex"
+    }
+  ],
+  "/cars/brands/26/models/7700/years": [
+    {
+      "code": "2017-5",
+      "name": "2017 Flex"
+    }
+  ],
+  "lookup:hyundai|hb 20 s|16 a fe.vis|2021|1": null,
+  "/cars/brands/56/models/8364/years": [
+    {
+      "code": "2019-5",
+      "name": "2019 Flex"
+    },
+    {
+      "code": "2020-5",
+      "name": "2020 Flex"
+    },
+    {
+      "code": "2023-5",
+      "name": "2023 Flex"
+    },
+    {
+      "code": "2024-5",
+      "name": "2024 Flex"
+    },
+    {
+      "code": "2025-5",
+      "name": "2025 Flex"
+    }
+  ],
+  "/cars/brands/56/models/8364/years/2019-5": {
+    "vehicleType": 1,
+    "price": "R$ 77.790,00",
+    "brand": "Toyota",
+    "model": "YARIS XLS 1.5 Flex 16V 5p Aut.",
+    "modelYear": 2019,
+    "fuel": "Flex",
+    "codeFipe": "002174-1",
+    "referenceMonth": "dezembro de 2026",
+    "fuelAcronym": "F"
+  },
+  "lookup:toyota|yaris|hb xls 15 at|2019|1": {
+    "price": 77790.0,
+    "name": "Toyota YARIS XLS 1.5 Flex 16V 5p Aut. (2019)",
+    "code": "002174-1",
+    "ref_month": "dezembro de 2026"
+  },
+  "/cars/brands/25/models/4630/years": [
+    {
+      "code": "2008-1",
+      "name": "2008 Gasolina"
+    },
+    {
+      "code": "2009-1",
+      "name": "2009 Gasolina"
+    },
+    {
+      "code": "2010-1",
+      "name": "2010 Gasolina"
+    },
+    {
+      "code": "2011-1",
+      "name": "2011 Gasolina"
+    },
+    {
+      "code": "2012-1",
+      "name": "2012 Gasolina"
+    },
+    {
+      "code": "2013-1",
+      "name": "2013 Gasolina"
+    },
+    {
+      "code": "2014-1",
+      "name": "2014 Gasolina"
+    },
+    {
+      "code": "2015-1",
+      "name": "2015 Gasolina"
+    }
+  ],
+  "/cars/brands/25/models/4630/years/2011-1": {
+    "vehicleType": 1,
+    "price": "R$ 53.755,00",
+    "brand": "Honda",
+    "model": "CR-V LX 2.0 16V 2WD/2.0 Flexone Aut.",
+    "modelYear": 2011,
+    "fuel": "Gasolina",
+    "codeFipe": "014054-6",
+    "referenceMonth": "dezembro de 2026",
+    "fuelAcronym": "G"
+  },
+  "lookup:honda|cr v|lx|2011|1": {
+    "price": 53755.0,
+    "name": "Honda CR-V LX 2.0 16V 2WD/2.0 Flexone Aut. (2011)",
+    "code": "014054-6",
+    "ref_month": "dezembro de 2026"
+  }
+}
