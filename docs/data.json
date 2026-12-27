@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T17:16:54Z",
+  "updated_at": "2026-12-27T22:46:36Z",
   "last_scan": {
-    "id": 5,
-    "ran_at": "2026-12-27T06:50:39Z",
+    "id": 6,
+    "ran_at": "2026-12-27T17:16:54Z",
     "collected_count": 24,
     "new_count": 0,
     "updated_count": 24,
-    "alerts_sent": 1,
+    "alerts_sent": 0,
     "notes": "fipe_hits=8;emails=0"
   },
   "stats": {
@@ -25,12 +25,12 @@
       "avg_total_fipe_pct": null
     },
     "ultima_varredura": {
-      "id": 5,
-      "ran_at": "2026-12-27T06:50:39Z",
+      "id": 6,
+      "ran_at": "2026-12-27T17:16:54Z",
       "collected_count": 24,
       "new_count": 0,
       "updated_count": 24,
-      "alerts_sent": 1,
+      "alerts_sent": 0,
       "notes": "fipe_hits=8;emails=0"
     }
   },
@@ -136,10 +136,10 @@
       "notified_at": "2026-12-26T16:46:30Z",
       "notified_lance": 14000.0,
       "close_alerted_at": null,
-      "last_seen_at": "2026-12-27T17:16:54Z",
+      "last_seen_at": "2026-12-27T22:46:36Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:55:58Z",
-      "updated_at": "2026-12-27T17:16:54Z",
+      "updated_at": "2026-12-27T22:46:36Z",
       "red_flags": [
         "Câmbio/modelo de atenção — orçamento de manutenção pode subir",
         "Confirmar no anúncio se este exemplar é realmente automático (modelo existe manual e AT)",
@@ -205,10 +205,10 @@
       "notified_at": null,
       "notified_lance": null,
       "close_alerted_at": null,
-      "last_seen_at": "2026-12-27T17:16:54Z",
+      "last_seen_at": "2026-12-27T22:46:36Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:55:58Z",
-      "updated_at": "2026-12-27T17:16:54Z",
+      "updated_at": "2026-12-27T22:46:36Z",
       "red_flags": [
         "Média monta (consta sinistro no documento e maior risco estrutural)",
         "Confirmar no anúncio se este exemplar é realmente automático (modelo existe manual e AT)",
@@ -273,10 +273,10 @@
       "notified_at": null,
       "notified_lance": null,
       "close_alerted_at": null,
-      "last_seen_at": "2026-12-27T17:16:54Z",
+      "last_seen_at": "2026-12-27T22:46:36Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:55:58Z",
-      "updated_at": "2026-12-27T17:16:54Z",
+      "updated_at": "2026-12-27T22:46:36Z",
       "red_flags": [
         "Média monta (consta sinistro no documento e maior risco estrutural)",
         "Confirmar no anúncio se este exemplar é realmente automático (modelo existe manual e AT)",
@@ -608,10 +608,10 @@
       "notified_at": null,
       "notified_lance": null,
       "close_alerted_at": null,
-      "last_seen_at": "2026-12-27T17:16:54Z",
+      "last_seen_at": "2026-12-27T22:46:36Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:55:58Z",
-      "updated_at": "2026-12-27T17:16:54Z",
+      "updated_at": "2026-12-27T22:46:36Z",
       "red_flags": [
         "Confirmar no anúncio se este exemplar é realmente automático (modelo existe manual e AT)",
         "Prazo de documento longo (40 dias)",
@@ -1509,10 +1509,10 @@
       "monta": "sem_sinistro",
       "fipe": 53755.0,
       "fipe_ajustada": 47304.4,
-      "margem_revenda": 21454.4,
+      "margem_revenda": 20929.4,
       "fipe_matched_name": "Honda CR-V LX 2.0 16V 2WD/2.0 Flexone Aut. (2011)",
-      "lance_atual": 19000.0,
-      "bid_trend": "estavel",
+      "lance_atual": 19500.0,
+      "bid_trend": "subindo",
       "bids_count": 0,
       "views_count": 0,
       "taxa_adm": 2400.0,
@@ -1529,28 +1529,28 @@
       "airbag_estourado": 1,
       "observacoes": "PARA BRISA DANIFICADO / SISTEMA DE AIR BAGS AVARIADO / FALTANDO ETIQ. DE IDENTIFICACAO REGULARIZACAO POR CONTA DO COMPRADOR / IPVA, DPVAT E LICENCIAMENTO 2027 P/C O COMPRADOR / VEICULO VENDIDO NO ESTADO / MECÂNICA SEM TESTE / SEM GARANTIAS QUANTO A ESTRUTURA, FUNCIONAMENTO, CARACTERÍSTICAS, REPAROS, REPOSIÇÕES, APROVEITAMENTO, SUBSTITUIÇÕES E/OU AUSÊNCIAS DE PEÇAS, DANOS E/OU NECESSIDADE DE COMPOSIÇÃO/SUBSTITUIÇÕES/R",
       "status": "monitorando",
-      "custo_total_atual": 25850.0,
+      "custo_total_atual": 26375.0,
       "lance_max_teto": 13428.57,
       "lance_max_esticado": 15333.33,
-      "desconto_fipe_pct": 51.9,
+      "desconto_fipe_pct": 50.9,
       "cambio_tier": "amarelo",
       "score": 28,
       "veredicto": "DESCARTAR",
       "notified_at": null,
       "notified_lance": null,
       "close_alerted_at": null,
-      "last_seen_at": "2026-12-27T17:16:54Z",
+      "last_seen_at": "2026-12-27T22:46:36Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:55:58Z",
-      "updated_at": "2026-12-27T17:16:54Z",
+      "updated_at": "2026-12-27T22:46:36Z",
       "red_flags": [
         "Airbag estourado (custo alto de reparo e dano estrutural provável)",
         "Câmbio/modelo de atenção — orçamento de manutenção pode subir",
         "Confirmar no anúncio se este exemplar é realmente automático (modelo existe manual e AT)",
-        "Acima do teto esticado (R$ 25,850 > R$ 22,000)"
+        "Acima do teto esticado (R$ 26,375 > R$ 22,000)"
       ],
       "bonus_notes": [
-        "Folga real pós-deságio estimada: R$ 21,454 abaixo da FIPE ajustada"
+        "Folga real pós-deságio estimada: R$ 20,929 abaixo da FIPE ajustada"
       ]
     },
     {
@@ -1607,10 +1607,10 @@
       "notified_at": null,
       "notified_lance": null,
       "close_alerted_at": null,
-      "last_seen_at": "2026-12-27T17:16:54Z",
+      "last_seen_at": "2026-12-27T22:46:36Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:55:58Z",
-      "updated_at": "2026-12-27T17:16:54Z",
+      "updated_at": "2026-12-27T22:46:36Z",
       "red_flags": [
         "Enchente/incêndio ou dano grave (ex.: motor desmontado/peças faltando)",
         "Confirmar no anúncio se este exemplar é realmente automático (modelo existe manual e AT)",
@@ -1674,10 +1674,10 @@
       "notified_at": null,
       "notified_lance": null,
       "close_alerted_at": null,
-      "last_seen_at": "2026-12-27T17:16:54Z",
+      "last_seen_at": "2026-12-27T22:46:36Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:55:58Z",
-      "updated_at": "2026-12-27T17:16:54Z",
+      "updated_at": "2026-12-27T22:46:36Z",
       "red_flags": [
         "Airbag estourado (custo alto de reparo e dano estrutural provável)",
         "Média monta (consta sinistro no documento e maior risco estrutural)",
@@ -1742,10 +1742,10 @@
       "notified_at": null,
       "notified_lance": null,
       "close_alerted_at": null,
-      "last_seen_at": "2026-12-27T17:16:54Z",
+      "last_seen_at": "2026-12-27T22:46:36Z",
       "is_demo": 0,
       "created_at": "2026-12-26T02:55:58Z",
-      "updated_at": "2026-12-27T17:16:54Z",
+      "updated_at": "2026-12-27T22:46:36Z",
       "red_flags": [
         "Enchente/incêndio ou dano grave (ex.: motor desmontado/peças faltando)",
         "Média monta (consta sinistro no documento e maior risco estrutural)",
@@ -1811,6 +1811,10 @@
       {
         "lance": 19000.0,
         "at": "2026-12-26T02:55:58Z"
+      },
+      {
+        "lance": 19500.0,
+        "at": "2026-12-27T22:46:36Z"
       }
     ],
     "10": [
